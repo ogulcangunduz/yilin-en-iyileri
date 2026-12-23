@@ -1,0 +1,54 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "votes": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        "$kat": {
+          "$tur": {
+            ".write": "auth != null && auth.uid === $uid && $kat.length < 24 && $tur.length < 40 && (newData.exists() || data.exists()) && newData.child('i').val() !== data.child('i').val() && (!data.exists() || newData.parent().parent().parent().parent().child('counts').child($kat).child($tur).child(data.child('i').val()).val() === root.child('counts').child($kat).child($tur).child(data.child('i').val()).val() - 1) && (!newData.exists() || (!root.child('counts').child($kat).child($tur).child(newData.child('i').val()).exists() && newData.parent().parent().parent().parent().child('counts').child($kat).child($tur).child(newData.child('i').val()).val() === 1) || (root.child('counts').child($kat).child($tur).child(newData.child('i').val()).exists() && newData.parent().parent().parent().parent().child('counts').child($kat).child($tur).child(newData.child('i').val()).val() === root.child('counts').child($kat).child($tur).child(newData.child('i').val()).val() + 1))",
+            ".validate": "newData.hasChildren(['i', 't'])",
+            "i": {
+              ".validate": "newData.isString() && newData.val().matches(/^[a-z0-9]{2,60}$/)"
+            },
+            "t": {
+              ".validate": "newData.val() === now"
+            },
+            "$diger": {
+              ".validate": false
+            }
+          }
+        }
+      }
+    },
+    "counts": {
+      "$kat": {
+        ".read": true,
+        "$tur": {
+          "$id": {
+            ".write": "auth != null && newData.isNumber() && newData.val() >= 0 && ((((!data.exists() && newData.val() === 1) || (data.exists() && newData.val() === data.val() + 1)) && newData.parent().parent().parent().parent().child('votes').child(auth.uid).child($kat).child($tur).child('i').val() === $id && root.child('votes').child(auth.uid).child($kat).child($tur).child('i').val() !== $id) || (data.exists() && newData.val() === data.val() - 1 && root.child('votes').child(auth.uid).child($kat).child($tur).child('i').val() === $id && newData.parent().parent().parent().parent().child('votes').child(auth.uid).child($kat).child($tur).child('i').val() !== $id))"
+          }
+        }
+      }
+    },
+    "lib": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        "$id": {
+          ".write": "auth != null && auth.uid === $uid",
+          ".validate": "$id.matches(/^[a-z0-9]{2,60}$/) && newData.hasChildren(['s', 't'])",
+          "s": {
+            ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 2"
+          },
+          "t": {
+            ".validate": "newData.isNumber() && newData.val() <= now + 600000"
+          },
+          "$diger": {
+            ".validate": false
+          }
+        }
+      }
+    }
+  }
+}
