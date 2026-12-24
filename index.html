@@ -372,9 +372,11 @@ img.ok{opacity:1!important}
 </section>
 
 <section id="vBil" class="ana" hidden>
-  <div class="rail"><div class="brand"><button class="btn back" data-back><svg viewBox="0 0 24 24"><path d="M19 12H5M11 5l-7 7 7 7"/></svg>Geri</button>Bilgi Yarışması</div><nav class="nav" id="bNav" aria-label="Kategoriler"></nav><p class="bnot">Her tur 10 soru, her soru 20 saniye.</p></div>
+  <div class="rail"><div class="brand"><button class="btn back" data-back><svg viewBox="0 0 24 24"><path d="M19 12H5M11 5l-7 7 7 7"/></svg>Geri</button>Bilgi Yarışması</div><button class="btn" id="bOda" hidden><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.4c2.1.9 3.5 2.9 3.5 5.6"/></svg>Arkadaşlarla oyna</button><nav class="nav" id="bNav" aria-label="Kategoriler"></nav><p class="bnot">Her tur 10 soru, her soru 20 saniye.</p></div>
   <div class="subs" id="bPan"></div>
 </section>
+
+<section id="vOda" hidden></section>
 
 <section id="vSoru" hidden>
   <div id="sP" aria-hidden="true"></div>
@@ -2964,14 +2966,14 @@ $("#pan").addEventListener("pointerover",e=>{const b=e.target.closest(".pn[data-
 $("#bRnd").onclick=()=>{const L=MAIN.flatMap(m=>m[2]).filter(k=>k!=="direk"),k=L[Math.random()*L.length|0],w=(LS.get(sk(k),{win:{}})||{}).win||{},Y=Object.keys(ALL[k]),E=Y.filter(y=>!w[y]),P=E.length?E:Y;openCat(k);show(P[Math.random()*P.length|0]);toast(CATS[k].ad)};
 $$("[data-home]").forEach(b=>b.onclick=home);
 /* Geri: her ekranda bir önceki ekrana */
-function back(){const m=$(".modal.show");if(m){m.classList.remove("show");au.pause();cur=null;return}if(fo)return closeF();if(trans)return;if(view==="lib")return home();if(view==="home"||view==="bil")return sec();if(view==="soru"||view==="son")return bil();if(view==="ch"||view==="dm")results();else if(view==="res"&&K!=="arena")show(S.year);else if(view!=="home")home()}
+function back(){const m=$(".modal.show");if(m){m.classList.remove("show");au.pause();cur=null;return}if(fo)return closeF();if(trans)return;if(window.ODA&&ODA.geri())return;if(view==="lib")return home();if(view==="home"||view==="bil")return sec();if(view==="soru"||view==="son")return bil();if(view==="ch"||view==="dm")results();else if(view==="res"&&K!=="arena")show(S.year);else if(view!=="home")home()}
 $$("[data-back]").forEach(b=>b.onclick=back);
 let trap=false;const arm=()=>{if(!trap){try{history.pushState({y:1},"");trap=true}catch(e){}}};
 addEventListener("popstate",()=>{trap=false;if(view!=="sec"){back();if(view!=="sec")arm()}});
 
 /* ---------- YIL EKRANI ---------- */
 let view="sec";
-function go(v){foDrop();view=v;if(v!=="sec")arm();stop();for(const[i,n]of[["vSec","sec"],["vBil","bil"],["vSoru","soru"],["vSon","son"]])$("#"+i).hidden=v!==n;if(v!=="soru"&&bA){bA.cancel();bA=null;clearInterval(bT)}$("#vHome").hidden=v!=="home";$("#vYear").hidden=v!=="year";$("#vRes").hidden=v!=="res";$("#dm").hidden=v!=="dm";$("#ch").hidden=v!=="ch";$("#vLib").hidden=v!=="lib";cancelAnimationFrame(cfR);if(v!=="year")clearInterval(pfT);scrollTo(0,0)}
+function go(v){foDrop();view=v;if(v!=="sec")arm();stop();for(const[i,n]of[["vSec","sec"],["vBil","bil"],["vOda","oda"],["vSoru","soru"],["vSon","son"]])$("#"+i).hidden=v!==n;if(v!=="soru"&&bA){bA.cancel();bA=null;clearInterval(bT)}$("#vHome").hidden=v!=="home";$("#vYear").hidden=v!=="year";$("#vRes").hidden=v!=="res";$("#dm").hidden=v!=="dm";$("#ch").hidden=v!=="ch";$("#vLib").hidden=v!=="lib";cancelAnimationFrame(cfR);if(v!=="year")clearInterval(pfT);scrollTo(0,0)}
 function show(y){
   S.year=y=String(y);save();go("year");
   $("#tl").innerHTML=YEARS.map(x=>`<button class="tl${S.win[x]?" done":""}${x===y?" on":""}" data-y="${x}">${x}</button>`).join("");
@@ -3323,20 +3325,21 @@ function soru(){
   const q=B.q[B.i];$("#sK").textContent=BK[B.k][1];$("#sI").textContent=`${BZ[B.z]} · Soru ${B.i+1} / ${B.q.length}`;$("#sS").textContent=q.s;$("#sS").focus({preventScroll:true});$("#sA").textContent="";$("#sG").hidden=true;bCiz();stop();bCal();
   $("#sO").innerHTML=q.o.map((o,i)=>`<button class="sk" data-o="${i}"><u>${"ABCD"[i]}</u>${esc(o)}</button>`).join("");
   /* Kalan süre: arkadaki renkli perde sola kayar, bitince süre dolar */
-  if(bA)bA.cancel();bA=$("#sP").animate([{transform:"translateX(0) skewX(-12deg)"},{transform:"translateX(-100%) skewX(-12deg)"}],{duration:BSN*1000,fill:"both"});const A=bA;A.onfinish=()=>{if(bA===A)cevap(-1)};if(trans||document.hidden)A.pause();
+  if(bA)bA.cancel();bA=$("#sP").animate([{transform:"translateX(0) skewX(-12deg)"},{transform:"translateX(-100%) skewX(-12deg)"}],{duration:BSN*1000,fill:"both"});const A=bA;A.onfinish=()=>{if(bA===A)cevap(-1)};if(trans||document.hidden&&!B.oda)A.pause();
   clearInterval(bT);bT=setInterval(bSay,200);bSay();
   if(!trans)[$("#sS"),...$$("#sO .sk")].forEach((e,i)=>e.animate([{opacity:0,translate:"90px 0"},{opacity:1,translate:"0 0"}],{duration:420,delay:i*45,easing:"cubic-bezier(.2,.9,.2,1)",fill:"backwards"}));
 }
 const bCiz=()=>$("#sL").innerHTML=B.q.map((q,i)=>`<i class="${i<B.c.length?(B.c[i]===q.d?"d":"y"):i===B.i?"on":""}"></i>`).join("");
 function bSay(){if(!bA)return;const n=Math.max(0,Math.ceil(BSN-(bA.currentTime||0)/1000)),e=$("#sN");e.textContent=n;e.classList.toggle("az",n<=5)}
-function cevap(n){
-  if(view!=="soru"||!B||B.c.length>B.i)return;const q=B.q[B.i],v=n<0?null:q.o[n],ok=v===q.d,son=B.i===B.q.length-1;bA.pause();clearInterval(bT);if(n<0)$("#sN").textContent=0;B.c.push(v);bCiz();
+function cevap(n){if(view!=="soru"||!B||B.c.length>B.i)return;B.oda?ODA.cevap(n):bAcik(n)}
+function bAcik(n){
+  const q=B.q[B.i],v=n<0?null:q.o[n],ok=v===q.d,son=B.i===B.q.length-1;bA.pause();clearInterval(bT);if(n<0)$("#sN").textContent=0;B.c.push(v);bCiz();
   $$("#sO .sk").forEach((e,i)=>{e.disabled=true;const d=q.o[i]===q.d;e.classList.add(d?"dg":i===n?"yn":"sn0");if(d||i===n)e.insertAdjacentHTML("beforeend",d?TIK:CARPI)});
   $("#sA").innerHTML=`<b>${n<0?"Süre doldu.":ok?"Doğru.":"Yanlış."}</b> ${esc(q.a)}`;bAd();const g=$("#sG");g.textContent=son?"Sonucu gör":"Sonraki soru";g.hidden=false;g.focus({preventScroll:true});g.scrollIntoView({block:"nearest"});
 }
 $("#sO").onclick=e=>{const b=e.target.closest("[data-o]");if(b)cevap(+b.dataset.o)};
-$("#sG").onclick=()=>{if(trans||!B||B.c.length<=B.i)return;if(B.i<B.q.length-1){B.i++;scrollTo(0,0);soru()}else{const n=B.q.filter((q,i)=>B.c[i]===q.d).length;perde(`${n} / ${B.q.length}`,()=>sonuc(n))}};
-document.addEventListener("visibilitychange",()=>{if(view!=="soru"||!bA)return;if(B.c.length===B.i)document.hidden?bA.pause():trans||bA.play();if(!document.hidden)bCal()});
+$("#sG").onclick=()=>{if(trans||!B||B.c.length<=B.i)return;if(B.oda)return ODA.ileri();if(B.i<B.q.length-1){B.i++;scrollTo(0,0);soru()}else{const n=B.q.filter((q,i)=>B.c[i]===q.d).length;perde(`${n} / ${B.q.length}`,()=>sonuc(n))}};
+document.addEventListener("visibilitychange",()=>{if(view!=="soru"||!bA)return;if(B.c.length===B.i&&!B.oda)document.hidden?bA.pause():trans||bA.play();if(!document.hidden)bCal()});
 function sonuc(n){
   const t=B.q.length,a=BK[B.k][0]+B.z,R=bRek(),e=R[a],y=e===undefined||n>e;if(y){R[a]=n;LS.set("bil_rekor",R)}
   go("son");$("#nK").textContent=`${BK[B.k][1]} · ${BZ[B.z]}`;$("#nN").innerHTML=`${n}<small>/ ${t}</small>`;
@@ -3361,5 +3364,6 @@ document.addEventListener("securitypolicyviolation",e=>{if(/^(img|media|connect|
 setTimeout(()=>{if(!navigator.onLine)return;const U=["https://images.metahub.space/poster/medium/tt0111161/img","https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Wikipedia-logo-v2.svg/120px-Wikipedia-logo-v2.svg.png","https://cdn.myanimelist.net/images/anime/4/19644l.jpg"];let bad=0;U.forEach(u=>{const i=new Image();i.onerror=()=>{if(++bad===U.length)warn()};i.src=u})},1500);
 volUI();sec();
 </script>
+<script src="oda.js"></script>
 </body>
 </html>
