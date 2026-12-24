@@ -88,7 +88,7 @@ function adAl(){const a=adTem($("#oAd").value);if(!a){durum("Önce bir takma ad 
 /* Bekleme odası */
 const link=()=>location.href.split("#")[0]+"#oda="+O.kod;
 function lobi(){
-  const a=O;a.du="lobi";if(view!=="oda")go("oda");$("#vSon").classList.remove("oda");seritSil();renk(a.k);stage(FILM[BK[a.k][3]]?BK[a.k][3]:"");
+  const a=O;a.du="lobi";if(view!=="oda")go("oda");$("#vSon").classList.remove("oda");seritSil();renk(a.k);donen(a.k);
   V0.innerHTML=ust("Bilgi Yarışması odası")+`<div class="ol"><div class="kd"><span class="oet">Oda kodu</span><div class="okod">${esc(a.kod)}</div><button class="btn gold" type="button" id="oPay">${navigator.share&&phone()?"Linki gönder":"Linki kopyala"}</button></div>
   <div>${a.kur?`<span class="oet">Kategori</span><div class="ltab" id="oK" role="group" aria-label="Kategori">${BK.map((k,i)=>`<button type="button" data-k="${i}">${k[1]}</button>`).join("")}</div><span class="oet">Zorluk</span><div class="ltab" id="oZ" role="group" aria-label="Zorluk">${BZ.map((z,i)=>`<button type="button" data-z="${i}">${z}</button>`).join("")}</div>`:`<div class="osec" id="oS2"></div>`}
   <span class="oet" id="oSy"></span><ul class="oy" id="oOy"></ul><div class="oalt" style="margin-top:20px">${a.kur?`<button class="btn gold" type="button" id="oBas">Başlat</button>`:""}<p id="oDu" role="status"></p></div></div></div>`;

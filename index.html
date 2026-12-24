@@ -19,7 +19,7 @@ svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke
 [hidden]{display:none!important}
 .stage{position:fixed;inset:0;z-index:-1;overflow:hidden;background:var(--bg)}
 .stage i{position:absolute;inset:-40px;background:center/cover;opacity:0;transition:opacity .7s;filter:brightness(.34)}
-.stage i.on{opacity:1}
+.stage i.on{opacity:1}.stage.yav i{transition-duration:2.4s}
 .stage::after{content:"";position:absolute;inset:0;background:linear-gradient(#0a0a0cd9,transparent 26%,transparent 60%,#0a0a0c99)}
 .stage i.bl{filter:brightness(.34) blur(30px)}
 #dm .side>i.bl,#ch>i.bl{filter:brightness(.4) blur(28px);inset:-40px}
@@ -2802,10 +2802,12 @@ function paint(id,force){$$(`[data-id="${id}"]`).forEach(el=>{
   const im=el.querySelector("img");if(im&&(force||!im.getAttribute("src")))setImg(im,id);
   const s=el.querySelector("[data-tr]"),tr=alt(id);if(s)s.textContent=tr})}
 function alt(id){const f=FILM[id],k=T(id);if(k==="ses"){const m=OWNM[id]||MUS[id],s=(SONG[id]||"").split("¦")[0].split("|")[0];return m&&m.t?"♪ "+m.t:s?"♪ "+s:""}if(k==="anime")return f[6]||"";const tr=isF(id)&&META[id]&&META[id].tr;return tr&&norm(tr)!==norm(f[0])?tr:""}
-let stg=0,stT;
-function stage(id){clearTimeout(stT);stT=setTimeout(()=>{const L=$$(".stage i");if(!id){L.forEach(x=>x.classList.remove("on"));return}
-  const u=wide(id),im=new Image(),put=u=>{const n=L[stg^=1];if(!n)return;n.style.backgroundImage=`url("${u}")`;n.className="on"+(wide(id)&&u!==GOOD[id]?"":" bl");L[stg^1].classList.remove("on")};
+let stg=0,stT,dnY=-1,dnT;
+function stage(id){stage.dur();stT=setTimeout(()=>{const L=$$(".stage i");if(!id){L.forEach(x=>x.classList.remove("on"));return}
+  const u=wide(id),im=new Image(),put=u=>{const n=L[stg^=1];if(!n)return;n.style.backgroundImage=`url("${u}")`;n.style.backgroundPosition="";n.className="on"+(wide(id)&&u!==GOOD[id]?"":" bl");L[stg^1].classList.remove("on")};
   if(!u)return GOOD[id]&&put(GOOD[id]);im.onload=()=>put(u);im.onerror=()=>GOOD[id]&&put(GOOD[id]);im.src=u},120)}
+stage.dur=()=>{clearTimeout(stT);clearTimeout(dnT);dnY=-1;$(".stage").classList.remove("yav")};
+stage.koy=(u,x)=>{const L=$$(".stage i"),n=L[stg^=1];n.style.backgroundImage=`url("${u}")`;n.style.backgroundPosition=x?x+"% 50%":"";n.className="on";L[stg^1].classList.remove("on")};
 const setBg=(el,id)=>{const w=wide(id);el.className=w?"":"bl";el.style.backgroundImage=w?`url("${w}")`+(GOOD[id]?`,url("${GOOD[id]}")`:""):GOOD[id]?`url("${GOOD[id]}")`:"none"};
 const getJ=async u=>{const r=await fetch(u);if(!r.ok)throw 0;return r.json()};
 const busy=new Set();
@@ -3295,15 +3297,24 @@ async function perde(t,ara){
   try{ws.forEach(T("110%","0",420,100));await wait(640);ara();await wait(380);ws.reverse().forEach(T("0","-110%",460,80));await wait(640)}finally{o.remove();trans=false}
 }
 
-/* ---------- BİLGİ YARIŞMASI ---------- Sorular sorular.js içinde. [kod, ad, renk, arka plan filmi] */
-const BK=[["film","Sinema","#ff5a3c","tt0120737"],["dizi","Diziler","#f5dc3d","tt0903747"],["anime","Anime","#ff5fa8","tt0245429"],["oyun","Oyunlar","#9d7bff","tt1677720"],["muzik","Müzik","#2fdc8c","tt2582802"],["edebiyat","Edebiyat","#ffb938","tt0414387"],["tarih","Tarih","#e9cda4","tt0172495"],["cografya","Coğrafya","#46b6ff","tt0359950"],["bilim","Bilim","#5fe8dc","tt0816692"],["spor","Spor","#b9f04a","tt1950186"]];
+/* ---------- BİLGİ YARIŞMASI ---------- Sorular sorular.js içinde. [kod, ad, renk, arkada dönen görseller]
+   Görsel: tt… film ya da dizi (IMDb numarası), s… oyun (Steam numarası). @ sonrası telefonda ortalanacak yatay yer (yüzde). */
+const BK=[["film","Sinema","#ff5a3c","tt0120737 tt0468569 tt1375666"],["dizi","Diziler","#f5dc3d","tt0903747 tt4574334 tt2442560"],["anime","Anime","#ff5fa8","tt0245429 tt0347149 tt9335498"],["oyun","Oyunlar","#9d7bff","s1245620 s1174180@74 s1593500"],["muzik","Müzik","#2fdc8c","tt2582802 tt1727824@36 tt3783958"],["edebiyat","Edebiyat","#ffb938","tt0414387 tt1343092 tt0241527"],["tarih","Tarih","#e9cda4","tt0172495 tt0332452 tt8579674@63"],["cografya","Coğrafya","#46b6ff","tt2719848 tt0359950 tt0454876"],["bilim","Bilim","#5fe8dc","tt0816692@15 tt3659388@74 tt2084970"],["spor","Spor","#b9f04a","tt1950186 tt3076658@68 tt0082158@16"]];
 const BZ=["Kolay","Orta","Zor"],BTUR=10,BSN=20,SORU=window.SORULAR||{};
+/* Kategorinin görselleri arkada yavaşça döner. Hareketi azalt açıksa yalnız ilki durur. */
+function donen(i){if(dnY===i)return;stage.dur();const L=BK[i][3].split(" "),az=matchMedia("(prefers-reduced-motion:reduce)").matches;let n=0,hata=0;dnY=i;
+  const uy=()=>dnY===i&&["bil","oda","soru","son"].includes(view);
+  const sira=()=>{if(!uy()){if(dnY===i)dnY=-1;return}if(document.hidden&&n){dnT=setTimeout(sira,3000);return}
+    const[id,x]=L[n%L.length].split("@"),U=id[0]==="s"?["_2x",""].map(e=>`${ST}${id.slice(1)}/library_hero${e}.jpg`):[MH("background","big",id)];
+    const yukle=()=>{const im=new Image(),u=U.shift();im.onload=()=>{if(!uy())return;hata=0;$(".stage").classList.toggle("yav",n>0);stage.koy(u,x);n++;if(!az)dnT=setTimeout(sira,9000)};
+      im.onerror=()=>{if(!uy())return;if(U.length)return yukle();n++;if(++hata<L.length)sira()};im.src=u};yukle()};
+  dnT=setTimeout(sira,120)}
 let B=null,bA=null,bT,bi=-1,bM,bGel=0;
 const bRek=()=>LS.get("bil_rekor",{}),bSec=i=>$$("#bNav>button")[i];
 function bil(){go("bil");bi=-1;bGel=Date.now();if(!$("#bNav").children.length)$("#bNav").innerHTML=BK.map(k=>`<button style="--mc:${k[2]}">${k[1]}</button>`).join("");const i=LS.get("bil_kat",0);bAc(BK[i]?i:0)}
 function bAc(i,elle){
   const P=$("#bPan");if(i===bi&&elle){if(phone()){bi=-1;P.hidden=true;bSec(i).classList.remove("on");bSec(i).setAttribute("aria-expanded",false)}return}
-  bi=i;const[k,,c,bg]=BK[i],R=bRek();LS.set("bil_kat",i);P.hidden=false;document.documentElement.style.setProperty("--acc",c);stage(FILM[bg]?bg:"");
+  bi=i;const[k,,c]=BK[i],R=bRek();LS.set("bil_kat",i);P.hidden=false;document.documentElement.style.setProperty("--acc",c);donen(i);
   $$("#bNav>button").forEach((b,j)=>{b.classList.toggle("on",j===i);b.setAttribute("aria-expanded",j===i)});
   if(phone())bSec(i).after(P);else if(P.parentNode!==$("#vBil"))$("#vBil").append(P);
   P.style.setProperty("--n",3);P.innerHTML=BZ.map((z,j)=>`<button class="pn zp in2" style="--i:${j}" data-z="${j}"><i></i><div><b>${z}</b><span>${k+j in R?`En iyi: ${R[k+j]} / ${BTUR}`:"Oynanmadı"}</span></div></button>`).join("");
