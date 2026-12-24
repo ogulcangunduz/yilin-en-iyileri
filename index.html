@@ -200,7 +200,7 @@ img.ok{opacity:1!important}
 .sk{position:relative;overflow:hidden;display:flex;align-items:center;min-height:clamp(58px,11.5vh,112px);padding:10px 58px 10px 0;border-radius:14px;background:#1f1f24eb;text-align:left;font-weight:800;font-size:clamp(17px,1.65vw,28px);line-height:1.2;transition:background .15s,color .15s,opacity .25s}
 .sk u{align-self:stretch;flex:none;display:grid;place-items:center;width:clamp(54px,5.4vw,92px);margin:-10px clamp(12px,1.2vw,22px) -10px 0;text-decoration:none;font:900 clamp(19px,1.9vw,32px)/1 var(--D);color:#0a0a0c;background:var(--acc);clip-path:polygon(0 0,100% 0,78% 100%,0 100%)}
 .sk svg{position:absolute;right:18px;top:50%;width:26px;height:26px;margin-top:-13px;stroke-width:3}
-.sk:not(:disabled):hover{background:#fff;color:#0a0a0c}.sk:disabled{cursor:default}
+.sk:not(:disabled):hover{background:#fff;color:#0a0a0c}.sk:disabled{cursor:default}.sk:disabled .tik{pointer-events:none}
 .sk.dg{background:#2fdc8c;color:#0a0a0c}.sk.dg u{background:#0a0a0c;color:#2fdc8c}
 .sk.yn{background:var(--red);color:#0a0a0c}.sk.yn u{background:#0a0a0c;color:var(--red)}
 .sk.sn0{opacity:.38}
@@ -2773,6 +2773,13 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
 const pt=f=>f[1]==null?"":f[1]>10?(/%/.test(CATS[KOF[f[3]]].src)?"%":"")+Math.round(f[1]):f[1].toFixed(/anime|kitap/.test(T(f[3]))?2:1).replace(".",",");
 const puan=f=>f[1]==null?"":`${CATS[KOF[f[3]]].src.replace(" %","")} ${pt(f)}`;
 const oy=n=>n>=1e6?(n/1e6).toFixed(1).replace(".",",")+" mn oy":n>=1000?Math.round(n/1000)+" bin oy":n+" oy";
+/* Titreşim. Android'de istediğimiz anda çalışır. iPhone'da yalnız parmak değdiği anda olur: tikla(düğme) üstüne görünmez bir
+   anahtar koyar, dokununca iOS kendi küçük tık hissini verir (iOS 17.4+). sonra(düğme,iş) o tık bitsin diye işi bir an bekletir. */
+const titre=p=>{try{if(navigator.vibrate)navigator.vibrate(p)}catch(e){}};
+const tikla=b=>{const s=document.createElement("input");s.type="checkbox";s.setAttribute("switch","");if(!IOS||!("switch"in s)||b.querySelector(".tik"))return;
+  const l=document.createElement("label");l.className="tik";l.setAttribute("aria-hidden",true);l.style.cssText="position:absolute;inset:0;touch-action:manipulation;-webkit-tap-highlight-color:transparent";s.style.cssText="position:absolute;margin:0;width:1px;height:1px;visibility:hidden";s.tabIndex=-1;s.onclick=e=>e.stopPropagation();
+  if(getComputedStyle(b).position==="static")b.style.position="relative";l.append(s);b.append(l)};
+const sonra=(b,f)=>b.querySelector(".tik")?setTimeout(f,0):f();
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 const norm=s=>s.toLowerCase().normalize("NFD").replace(/[^a-z0-9]/g,"");
 function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(t.h);t.h=setTimeout(()=>t.classList.remove("show"),2600)}
@@ -3035,7 +3042,7 @@ function openF(src,id,pick,txt,info,acik){
   e.innerHTML=`<div class="dim"></div><div class="fw"><div class="fc"><span class="ph">${esc(f[0])}</span><img alt=""><div class="cap"><b>${esc(f[0])}</b><span>${esc(alt(id))}</span><small>${esc(info)}</small><div class="bi" role="status"><p></p></div><div class="song"><div class="eq"><u></u><u></u><u></u></div><span></span></div><button class="ip" aria-expanded="false" hidden><svg viewBox="0 0 24 24"><path d="M5 15l7-7 7 7"/></svg><span></span></button></div></div><div class="fb"><button class="btn li" data-lb="${id}"></button><button class="btn gold">${txt}</button></div></div>`;
   document.body.append(e);const me=fo={el:e,src,card:e.querySelector(".fc"),t:Date.now()};setImg(e.querySelector("img"),id);
   const go=()=>{if(fo!==me||me.shut||Date.now()-me.t<450)return;pick(me)};
-  bilKur(me,id,go,acik);e.querySelector(".btn.gold").onclick=go;const li=e.querySelector(".li"),lt=()=>{lDug(li,id);li.textContent=lOn(id)?"✓ Listemde":LTUR[lTur(id)][1]};if(T(id)==="direk")li.remove();else{lt();li.onclick=()=>{lDegis(id);lt()}}e.onclick=x=>{if(!x.target.closest(".fc,.btn"))closeF()};e.addEventListener("touchmove",x=>x.preventDefault(),{passive:false});
+  bilKur(me,id,go,acik);const gb=e.querySelector(".btn.gold");gb.onclick=()=>sonra(gb,go);if(view==="year")tikla(gb);const li=e.querySelector(".li"),lt=()=>{lDug(li,id);li.textContent=lOn(id)?"✓ Listemde":LTUR[lTur(id)][1]};if(T(id)==="direk")li.remove();else{lt();li.onclick=()=>{lDegis(id);lt()}}e.onclick=x=>{if(!x.target.closest(".fc,.btn"))closeF()};e.addEventListener("touchmove",x=>x.preventDefault(),{passive:false});
   me.card.animate([{transform:foFrom(me,src.getBoundingClientRect())},{transform:"none"}],{duration:420,easing:"cubic-bezier(.2,.9,.25,1)"});src.style.visibility="hidden";
   e.querySelector(".dim").animate([{opacity:0},{opacity:1}],{duration:300});e.querySelector(".fb").animate([{opacity:0,transform:"translateY(24px)"},{opacity:1,transform:"none"}],{duration:300,delay:180,easing:"ease-out",fill:"backwards"});
   if(view==="year")stage(id);play(id,me.card);
@@ -3087,14 +3094,14 @@ async function advance(id,card){
   f.animate([px(R.left,R.top,R.width,R.height),px(L,T,W,h)],{duration:600,easing:"cubic-bezier(.2,.9,.2,1)",fill:"forwards"});
   o.querySelector(".tx").style.top=T+h+18+"px";o.classList.add("s1");await w(1500);
   const ws=[...o.querySelectorAll(".wipe")];ws.forEach((e,i)=>e.animate([{transform:"translateX(110%) skewX(-12deg)"},{transform:"translateX(0) skewX(-12deg)"}],{duration:450,delay:i*110,easing:"cubic-bezier(.7,0,.2,1)",fill:"both"}));
-  await wait(690);f.remove();o.querySelector(".tx").remove();o.querySelector(".dim").remove();nx?show(nx):results();
+  await wait(690);f.remove();o.querySelector(".tx").remove();o.querySelector(".dim").remove();nx?(titre(18),show(nx)):results();
   await w(450);ws.reverse().forEach((e,i)=>e.animate([{transform:"translateX(0) skewX(-12deg)"},{transform:"translateX(-110%) skewX(-12deg)"}],{duration:480,delay:i*90,easing:"cubic-bezier(.7,0,.2,1)",fill:"both"}));
   if(nx)$$("#grid .card").forEach((c,i)=>c.animate([{opacity:0,translate:"120px 0"},{opacity:1,translate:"0 0"}],{duration:480,delay:220+i*45,easing:"cubic-bezier(.2,.9,.2,1)",fill:"backwards"}));
   await wait(680);o.remove();trans=false;
 }
 $("#tl").onclick=e=>{const b=e.target.closest("[data-y]");if(b)show(b.dataset.y)};
-const step=d=>{const i=YEARS.indexOf(S.year)+d;if(i<0)return;i<YEARS.length?show(YEARS[i]):results()};
-$("#bPrev").onclick=()=>step(-1);$("#bNext").onclick=()=>step(1);$("#bRes").onclick=()=>results();
+const step=d=>{const i=YEARS.indexOf(S.year)+d;if(i<0)return;i<YEARS.length?(titre(18),show(YEARS[i])):results()};
+$("#bPrev").onclick=()=>step(-1);$("#bNext").onclick=()=>step(1);tikla($("#bPrev"));tikla($("#bNext"));$("#bRes").onclick=()=>results();
 const fs=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen().catch(()=>{});$$("[data-fs]").forEach(b=>{b.onclick=fs;b.innerHTML='<svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>'});
 
 /* ---------- DÜZENLE ---------- */
@@ -3323,7 +3330,7 @@ async function bCal(){
 }
 function soru(){
   const q=B.q[B.i];$("#sK").textContent=BK[B.k][1];$("#sI").textContent=`${BZ[B.z]} · Soru ${B.i+1} / ${B.q.length}`;$("#sS").textContent=q.s;$("#sS").focus({preventScroll:true});$("#sA").textContent="";$("#sG").hidden=true;bCiz();stop();bCal();
-  $("#sO").innerHTML=q.o.map((o,i)=>`<button class="sk" data-o="${i}"><u>${"ABCD"[i]}</u>${esc(o)}</button>`).join("");
+  $("#sO").innerHTML=q.o.map((o,i)=>`<button class="sk" data-o="${i}"><u>${"ABCD"[i]}</u>${esc(o)}</button>`).join("");if(!B.oda)$$("#sO .sk").forEach((e,i)=>q.o[i]!==q.d&&tikla(e));
   /* Kalan süre: arkadaki renkli perde sola kayar, bitince süre dolar */
   if(bA)bA.cancel();bA=$("#sP").animate([{transform:"translateX(0) skewX(-12deg)"},{transform:"translateX(-100%) skewX(-12deg)"}],{duration:BSN*1000,fill:"both"});const A=bA;A.onfinish=()=>{if(bA===A)cevap(-1)};if(trans||document.hidden&&!B.oda)A.pause();
   clearInterval(bT);bT=setInterval(bSay,200);bSay();
@@ -3333,11 +3340,11 @@ const bCiz=()=>$("#sL").innerHTML=B.q.map((q,i)=>`<i class="${i<B.c.length?(B.c[
 function bSay(){if(!bA)return;const n=Math.max(0,Math.ceil(BSN-(bA.currentTime||0)/1000)),e=$("#sN");e.textContent=n;e.classList.toggle("az",n<=5)}
 function cevap(n){if(view!=="soru"||!B||B.c.length>B.i)return;B.oda?ODA.cevap(n):bAcik(n)}
 function bAcik(n){
-  const q=B.q[B.i],v=n<0?null:q.o[n],ok=v===q.d,son=B.i===B.q.length-1;bA.pause();clearInterval(bT);if(n<0)$("#sN").textContent=0;B.c.push(v);bCiz();
+  const q=B.q[B.i],v=n<0?null:q.o[n],ok=v===q.d,son=B.i===B.q.length-1;if(n>=0&&!ok)titre([40,50,40]);bA.pause();clearInterval(bT);if(n<0)$("#sN").textContent=0;B.c.push(v);bCiz();
   $$("#sO .sk").forEach((e,i)=>{e.disabled=true;const d=q.o[i]===q.d;e.classList.add(d?"dg":i===n?"yn":"sn0");if(d||i===n)e.insertAdjacentHTML("beforeend",d?TIK:CARPI)});
   $("#sA").innerHTML=`<b>${n<0?"Süre doldu.":ok?"Doğru.":"Yanlış."}</b> ${esc(q.a)}`;bAd();const g=$("#sG");g.textContent=son?"Sonucu gör":"Sonraki soru";g.hidden=false;g.focus({preventScroll:true});g.scrollIntoView({block:"nearest"});
 }
-$("#sO").onclick=e=>{const b=e.target.closest("[data-o]");if(b)cevap(+b.dataset.o)};
+$("#sO").onclick=e=>{const b=e.target.closest("[data-o]");if(b)sonra(b,()=>cevap(+b.dataset.o))};
 $("#sG").onclick=()=>{if(trans||!B||B.c.length<=B.i)return;if(B.oda)return ODA.ileri();if(B.i<B.q.length-1){B.i++;scrollTo(0,0);soru()}else{const n=B.q.filter((q,i)=>B.c[i]===q.d).length;perde(`${n} / ${B.q.length}`,()=>sonuc(n))}};
 document.addEventListener("visibilitychange",()=>{if(view!=="soru"||!bA)return;if(B.c.length===B.i&&!B.oda)document.hidden?bA.pause():trans||bA.play();if(!document.hidden)bCal()});
 function sonuc(n){
