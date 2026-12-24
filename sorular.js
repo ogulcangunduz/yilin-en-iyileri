@@ -604,7 +604,7 @@ spor:[[
 ["Futbolda bir takım sahaya kaç oyuncuyla çıkar?","11","10","9","12","Bir takım 7 kişinin altına düşerse maç oynanmaz.","Wavin' Flag|K'NAAN|6125481"],
 ["Basketbolda yayın gerisinden atılan basket kaç sayıdır?","3","1","2","4","Üç sayı çizgisi NBA'e 1979'da geldi.","Sweet Georgia Brown|Brother Bones|2081222"],
 ["Lionel Messi hangi ülkenin millî takımında oynar?","Arjantin","İspanya","Brezilya","Uruguay","2022'de Katar'da Dünya Kupası'nı kaldırdı.","Muchachos|La Mosca|3025750671"],
-["Fenerbahçe'nin renkleri hangileridir?","Sarı ve lacivert","Sarı ve kırmızı","Siyah ve beyaz","Bordo ve mavi","Sırayla diğerleri Galatasaray, Beşiktaş ve Trabzonspor'undur.","Yaşa Fenerbahçe|Fenerbahçe Taraftar Korosu|73214157"],
+["Fenerbahçe'nin renkleri hangileridir?","Sarı ve lacivert","Sarı ve kırmızı","Siyah ve beyaz","Bordo ve mavi","Sarı kırmızı Galatasaray'ın, siyah beyaz Beşiktaş'ın renkleridir.","Yaşa Fenerbahçe|Fenerbahçe Taraftar Korosu|73214157"],
 ["Formula 1'de yarışın bittiğini hangi bayrak gösterir?","Damalı","Kırmızı","Yeşil","Mavi","Kırmızı bayrak yarışı durdurur, mavi ise yol ver demektir.","Formula 1 Theme|Brian Tyler|475644542"],
 ["Yaz Olimpiyatları kaç yılda bir yapılır?","4","2","3","5","Tokyo 2020 salgın yüzünden bir yıl geç yapıldı.","Summon the Heroes|John Williams|7436397"],
 ["Teniste sıfır puana ne denir?","Love","Deuce","Ace","Set","Deuce, 40-40 beraberliğidir.","Love Is in the Air|John Paul Young|3818296301"],
