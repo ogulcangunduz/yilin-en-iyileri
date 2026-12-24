@@ -3306,7 +3306,7 @@ function donen(i){if(dnY===i)return;stage.dur();const L=BK[i][3].split(" "),az=m
   const uy=()=>dnY===i&&["bil","oda","soru","son"].includes(view);
   const sira=()=>{if(!uy()){if(dnY===i)dnY=-1;return}if(document.hidden&&n){dnT=setTimeout(sira,3000);return}
     const[id,x]=L[n%L.length].split("@"),U=id[0]==="s"?["_2x",""].map(e=>`${ST}${id.slice(1)}/library_hero${e}.jpg`):[MH("background","big",id)];
-    const yukle=()=>{const im=new Image(),u=U.shift();im.onload=()=>{if(!uy())return;hata=0;$(".stage").classList.toggle("yav",n>0);stage.koy(u,x);n++;if(!az)dnT=setTimeout(sira,9000)};
+    const yukle=()=>{const im=new Image(),u=U.shift();im.onload=()=>{if(!uy())return;hata=0;$(".stage").classList.toggle("yav",n>0);stage.koy(u,x);n++;if(!az)dnT=setTimeout(sira,15000)};
       im.onerror=()=>{if(!uy())return;if(U.length)return yukle();n++;if(++hata<L.length)sira()};im.src=u};yukle()};
   dnT=setTimeout(sira,120)}
 let B=null,bA=null,bT,bi=-1,bM,bGel=0;
