@@ -15,7 +15,17 @@ film:[[
 ["Kayıp Balık Nemo'da Nemo hangi tür balıktır?","Palyaço balığı","Japon balığı","Melek balığı","Balon balığı","Babası Marlin onu bulmak için Sidney'e kadar gider.","Nemo Egg (Main Title)|Thomas Newman|5167350"],
 ["Babam ve Oğlum'u kim yönetti?","Çağan Irmak","Ferzan Özpetek","Yavuz Turgul","Nuri Bilge Ceylan","2005 yapımı film, 12 Eylül 1980 darbesinin bir ailede bıraktığı izleri anlatır.","Anlamazdın|Ayla Dikmen|120129214"],
 ["Harry Potter'da Hogwarts trenine hangi perondan binilir?","Dokuz üç çeyrek","Yedi buçuk","On bir çeyrek","On iki buçuk","Londra'daki King's Cross garında bugün duvara gömülü bir bagaj arabası durur.","Hedwig's Theme|John Williams|661779"],
-["Karayip Korsanları'nda Jack Sparrow'un gemisinin adı nedir?","Siyah İnci","Uçan Hollandalı","Sessiz Mary","Kraliçe Anne'in İntikamı","Uçan Hollandalı, Davy Jones'un gemisidir.","He's a Pirate|Klaus Badelt|24206451"]
+["Karayip Korsanları'nda Jack Sparrow'un gemisinin adı nedir?","Siyah İnci","Uçan Hollandalı","Sessiz Mary","Kraliçe Anne'in İntikamı","Uçan Hollandalı, Davy Jones'un gemisidir.","He's a Pirate|Klaus Badelt|24206451"],
+["Buz Devri'nde palamudunun peşinden koşan hayvanın adı nedir?","Scrat","Sid","Manny","Diego","Sid tembel hayvan, Manny mamut, Diego ise kılıç dişli kaplandır.","Send Me on My Way|Rusted Root|7375715"],
+["Örümcek Adam'ın gerçek adı nedir?","Peter Parker","Bruce Wayne","Clark Kent","Tony Stark","Karakteri 1962'de Stan Lee ile Steve Ditko yarattı.","Spider-Man 2 Main Title|Danny Elfman|586314"],
+["Yıldız Savaşları'nda Luke Skywalker'ın babası kimdir?","Darth Vader","Obi-Wan Kenobi","Yoda","Han Solo","Filmdeki söz \"Luke, ben senin babanım\" değil, \"Hayır, ben senin babanım\"dır.","The Imperial March|John Williams|493842012"],
+["Evde Tek Başına'da Kevin'ın ailesi tatil için hangi şehre uçar?","Paris","Londra","Roma","Miami","İkinci filmde aile Miami'ye gider, Kevin kendini New York'ta bulur.","Somewhere in My Memory|John Williams|3669257072"],
+["E.T.'de küçük uzaylının en büyük isteği nedir?","Evine dönmek","Dünyayı yönetmek","Okula gitmek","İnsana dönüşmek","Ay'ın önünden geçen bisiklet, Spielberg'in şirketi Amblin'in logosu oldu.","Flying Theme From E.T.|John Williams|8146535"],
+["Şrek'in yol arkadaşı olan konuşkan hayvan hangisidir?","Eşek","Kurt","Ejderha","Kurbağa","Eşek'i özgün sürümde Eddie Murphy seslendirir. Çizmeli Kedi ikinci filmde gelir.","All Star|Smash Mouth|917717"],
+["Forrest Gump'ın annesi hayatı neye benzetir?","Bir kutu çikolataya","Uzun bir koşuya","Uçan bir tüye","Bir otobüs yolculuğuna","Sözün devamı: \"İçinden ne çıkacağını asla bilemezsin.\"","Forrest Gump Suite|Alan Silvestri|17479922"],
+["Rocky Balboa hangi sporu yapar?","Boks","Güreş","Judo","Halter","Senaryoyu yazan Sylvester Stallone, başrolü de kendisi oynamakta diretti.","Gonna Fly Now|Bill Conti|3169788"],
+["Woody ile Buzz Lightyear hangi filmin kahramanlarıdır?","Oyuncak Hikâyesi","Arabalar","Yukarı Bak","Sevimli Canavarlar","1995'te çıkan film, tamamı bilgisayarla yapılan ilk uzun metrajlı filmdir.","You've Got a Friend in Me|Randy Newman|696962792"],
+["Selvi Boylum Al Yazmalım'da Asya'yı kim canlandırdı?","Türkan Şoray","Hülya Koçyiğit","Fatma Girik","Filiz Akın","Film, Cengiz Aytmatov'un bir öyküsünden uyarlandı.","Selvi Boylum Al Yazmalım|Cahit Berkay|10924322"]
 ],[
 ["Yüzüklerin Efendisi: Kralın Dönüşü kaç Oscar kazandı?","11","7","9","13","Aday olduğu 11 dalın hepsini aldı. Rekoru Ben-Hur ve Titanic'le paylaşıyor.","Concerning Hobbits|Howard Shore|14628816"],
 ["Ucuz Roman'ın (Pulp Fiction) yönetmeni kimdir?","Quentin Tarantino","Guy Ritchie","David Fincher","Martin Scorsese","Film 1994'te Cannes'da Altın Palmiye kazandı.","Misirlou|Dick Dale|1582164192"],
@@ -26,7 +36,17 @@ film:[[
 ["Nuri Bilge Ceylan hangi filmiyle Altın Palmiye kazandı?","Kış Uykusu","Uzak","Ahlat Ağacı","Bir Zamanlar Anadolu'da","Ödül 2014'te geldi. Türkiye'nin ilk Altın Palmiye'sini 1982'de Yol almıştı.","Piano Sonata No. 20 in a Major, D. 959 - II. Andantino|Franz Schubert|410625422"],
 ["Esaretin Bedeli ile Yeşil Yol'un ortak noktası nedir?","İkisi de Stephen King uyarlaması","İkisinde de Tom Hanks oynuyor","İkisini de Spielberg yönetti","İkisi de en iyi film Oscar'ı aldı","İkisini de Frank Darabont yönetti.","Shawshank Prison (Stoic Theme)|Thomas Newman|4273195"],
 ["Duş sahnesiyle ünlü Sapık'ı (Psycho) kim yönetti?","Alfred Hitchcock","Orson Welles","Stanley Kubrick","Billy Wilder","Sahne birkaç dakika sürer ama çekimi yedi gün tuttu.","The Murder|Bernard Herrmann|123818686"],
-["Eşkıya'da Baran'ı kim canlandırdı?","Şener Şen","Uğur Yücel","Haluk Bilginer","Çetin Tekindor","Yavuz Turgul'un 1996 yapımı filmi, seyirciyi yeniden yerli filmlere çekti.","Fırat Ağıtı|Erkan Ogur|1405745"]
+["Eşkıya'da Baran'ı kim canlandırdı?","Şener Şen","Uğur Yücel","Haluk Bilginer","Çetin Tekindor","Yavuz Turgul'un 1996 yapımı filmi, seyirciyi yeniden yerli filmlere çekti.","Fırat Ağıtı|Erkan Ogur|1405745"],
+["Baba'da (The Godfather) Don Vito Corleone'yi kim canlandırdı?","Marlon Brando","Al Pacino","Robert De Niro","James Caan","De Niro ikinci filmde aynı karakterin gençliğini oynadı. İkisi de Oscar aldı.","The Godfather Waltz|Nino Rota|3040783"],
+["Dövüş Kulübü'nün birinci kuralı nedir?","Kulüpten söz etmemek","Kavgadan kaçmamak","Gömleksiz dövüşmek","Kimseye acımamak","İkinci kural da birincinin aynısıdır.","Where Is My Mind?|Pixies|936899"],
+["Joker rolüyle, ölümünden sonra Oscar kazanan oyuncu kimdir?","Heath Ledger","Jack Nicholson","Joaquin Phoenix","Jared Leto","Joaquin Phoenix de 2020'de Joker rolüyle Oscar aldı.","Why So Serious?|Hans Zimmer|904628"],
+["Avatar'da olayların geçtiği uydunun adı nedir?","Pandora","Arrakis","Endor","Tatooine","Arrakis Dune'dan, Endor ile Tatooine Yıldız Savaşları'ndandır.","I See You|Leona Lewis|4828165"],
+["The Truman Show'da Truman ne olduğunu fark eder?","Bir TV programının yıldızı","Gelecekten gelen biri","Laboratuvarda üretilen bir robot","Yıllar önce ölmüş biri","Truman'ı Jim Carrey oynadı, film 1998'de çıktı.","Truman Sleeps|Philip Glass|1166571922"],
+["Gladyatör'de Maximus'u kim canlandırdı?","Russell Crowe","Mel Gibson","Gerard Butler","Brad Pitt","Crowe bu rolle en iyi erkek oyuncu Oscar'ını aldı.","Barbarian Horde|Hans Zimmer|3055971"],
+["Vizontele'de kasabaya ilk kez ne gelir?","Televizyon","Telefon","Elektrik","Sinema","Filmi Yılmaz Erdoğan ile Ömer Faruk Sorak birlikte yönetti.","Leyla|Kardeş Türküler|64365715"],
+["Yıldızlararası'nda dalgalı gezegende geçen 1 saat, Dünya'da kaç yıla denktir?","7","3","12","50","Cooper gemiye döndüğünde orada 23 yıldan fazla geçmiştir.","Cornfield Chase|Hans Zimmer|1137370842"],
+["Amélie hangi şehirde geçer?","Paris","Brüksel","Marsilya","Cenevre","Amélie'nin çalıştığı kafe gerçekten var: Montmartre'daki Café des Deux Moulins.","Comptine d'un autre été|Yann Tiersen|1412033732"],
+["WALL-E'nin Dünya'daki işi nedir?","Çöpleri sıkıştırmak","Bitki yetiştirmek","İnsanları korumak","Köprü yapmak","Adı, İngilizcede çöp taşıma robotu anlamına gelen sözlerin baş harfleridir.","Down to Earth|Peter Gabriel|602440142"]
 ],[
 ["Yurttaş Kane'de Kane'in son sözü olan \"Rosebud\" nedir?","Çocukluğundaki kızak","Annesinin adı","İlk gazetesi","Bir yarış atı","Filmde kimse cevabı bulamaz, yalnızca seyirci öğrenir.","Citizen Kane: Prelude|Bernard Herrmann|1703284887"],
 ["Kurosawa'nın Yedi Samuray'ı hangi western'e uyarlandı?","The Magnificent Seven","The Wild Bunch","High Noon","A Fistful of Dollars","A Fistful of Dollars da Kurosawa'dan gelir ama onun kaynağı Yojimbo'dur.","Seven Samurai|Fumio Hayasaka|1171041032"],
@@ -37,7 +57,17 @@ film:[[
 ["Hangi aktör üç kez en iyi erkek oyuncu Oscar'ı kazandı?","Daniel Day-Lewis","Marlon Brando","Tom Hanks","Dustin Hoffman","Ödüller Sol Ayağım, Kan Dökülecek ve Lincoln ile geldi.","There's No Business Like Show Business|Ethel Merman|124191938"],
 ["Bergman'ın Yedinci Mühür'ünde şövalye, Ölüm ile ne oynar?","Satranç","Zar","Tavla","Kâğıt","Şövalye oyunu uzatarak ölümünü geciktirmeye çalışır.","Requiem: IIa. Dies irae|Berliner Philharmoniker|65370678"],
 ["Oscar kazanan ilk siyah oyuncu kimdir?","Hattie McDaniel","Sidney Poitier","Dorothy Dandridge","Paul Robeson","Rüzgâr Gibi Geçti ile kazandı. Törende ayrımcılık yüzünden ayrı bir masada oturtuldu.","Summertime|Billie Holiday & Her Orchestra|7511777"],
-["Sesli sinema çağını başlattığı kabul edilen 1927 yapımı film hangisidir?","Caz Şarkıcısı","Metropolis","Şafak","Altına Hücum","Filmin büyük bölümü yine de sessizdir, eşzamanlı ses yalnızca bazı sahnelerde vardır.","Rhapsody in Blue|George Gershwin|1130688"]
+["Sesli sinema çağını başlattığı kabul edilen 1927 yapımı film hangisidir?","Caz Şarkıcısı","Metropolis","Şafak","Altına Hücum","Filmin büyük bölümü yine de sessizdir, eşzamanlı ses yalnızca bazı sahnelerde vardır.","Rhapsody in Blue|George Gershwin|1130688"],
+["Hangisi Stanley Kubrick'in filmi değildir?","Taksi Şoförü","Cinnet","Otomatik Portakal","Barry Lyndon","Taksi Şoförü'nü 1976'da Martin Scorsese yönetti.","Taxi Driver Main Title|Bernard Herrmann|958971"],
+["1929'daki ilk Oscar töreninde en iyi film seçilen yapım hangisidir?","Wings","Metropolis","Casablanca","Cimarron","Tören yaklaşık 15 dakika sürdü, kazananlar üç ay önceden açıklanmıştı.","Puttin' on the Ritz|Fred Astaire|5755701"],
+["Kurosawa'nın Rashomon'unda aynı olay nasıl anlatılır?","Farklı kişilerin ağzından","Sondan başa doğru","Tek bir kesintisiz planla","Hiç konuşma olmadan","\"Rashomon etkisi\" deyimi buradan gelir.","Boléro|Maurice Ravel|6058080"],
+["Tarkovski'nin Solaris'i hangi yazarın romanından uyarlandı?","Stanisław Lem","Isaac Asimov","Arkadi Strugatski","Ray Bradbury","Strugatski kardeşlerin romanından uyarlanan filmi ise Stalker'dır.","Ich ruf zu dir, Herr Jesu Christ|J. S. Bach|396595212"],
+["Fritz Lang'ın Metropolis'i hangi yıl gösterime girdi?","1927","1915","1936","1945","UNESCO'nun Dünya Belleği listesine alınan ilk filmdir.","Radio Ga Ga|Queen|4092326601"],
+["Hangi yönetmen Altın Palmiye'yi iki kez kazandı?","Michael Haneke","Quentin Tarantino","Martin Scorsese","Roman Polanski","Haneke, Beyaz Bant ile 2009'da, Aşk ile 2012'de kazandı.","Moments musicaux No. 3|Alexandre Tharaud|1466659462"],
+["Yeni Dalga'nın simge filmi Serseri Âşıklar'ı kim yönetti?","Jean-Luc Godard","François Truffaut","Jean Renoir","Robert Bresson","Filmin öyküsü Truffaut'nundur.","A bout de souffle|Martial Solal|982025"],
+["İlk sesli Türk filmi hangisidir?","İstanbul Sokaklarında","Bir Millet Uyanıyor","Ateşten Gömlek","Leblebici Horhor","1931 yapımı filmi Muhsin Ertuğrul yönetti.","Üsküdar'a Giderken|Safiye Ayla|1222098802"],
+["Kubrick'in Cinnet'inde Danny'ye girmemesi söylenen oda hangisidir?","237","217","1408","666","Stephen King'in romanında oda 217'dir. Otelin isteğiyle değiştirildi.","The Shining Main Title|Wendy Carlos|1105410342"],
+["Tek planda çekilen Rus Hazine Sandığı hangi müzede geçer?","Hermitage","Louvre","Prado","Tretyakov","Bir buçuk saati aşan film kesintisiz, tek seferde kaydedildi.","Valse-Fantaisie|Mihail Glinka|107705856"]
 ]],
 
 dizi:[[
@@ -50,7 +80,17 @@ dizi:[[
 ["Sherlock'ta Holmes ile Watson'ın evi hangi sokaktadır?","Baker Street","Oxford Street","Downing Street","Abbey Road","Kapı numarası 221B'dir. Sokakta bugün bir Sherlock Holmes Müzesi var.","The Game is On|David Arnold|3507519751"],
 ["Squid Game'de oynanan ilk oyun hangisidir?","Kırmızı ışık, yeşil ışık","Halat çekme","Misket","Cam köprü","Oyundaki dev bebek, Kore'nin eski ders kitaplarındaki Younghee'den esinlendi.","Way Back then|jung jaeil|1744505937"],
 ["Kurtlar Vadisi'nde Polat Alemdar'ı kim canlandırdı?","Necati Şaşmaz","Oktay Kaynarca","Kenan Çoban","Kenan İmirzalıoğlu","Oktay Kaynarca Süleyman Çakır'ı, Kenan Çoban Abdülhey'i oynadı.","Cendere 2001|Gökhan Kırdar|4151998292"],
-["The Simpsons'ta Homer nerede çalışır?","Nükleer santralde","Bira fabrikasında","Donut dükkânında","Otobüs garajında","Patronu Bay Burns, Homer'ın adını yıllardır aklında tutamaz.","Main Title Theme|Danny Elfman|2786250902"]
+["The Simpsons'ta Homer nerede çalışır?","Nükleer santralde","Bira fabrikasında","Donut dükkânında","Otobüs garajında","Patronu Bay Burns, Homer'ın adını yıllardır aklında tutamaz.","Main Title Theme|Danny Elfman|2786250902"],
+["Game of Thrones'ta \"Kış geliyor\" hangi ailenin sözüdür?","Stark","Lannister","Targaryen","Baratheon","Lannister'ların resmî sözü \"Kükreyişimi duy\"dur.","Light of the Seven|Ramin Djawadi|647842202"],
+["Muhteşem Yüzyıl hangi padişahın dönemini anlatır?","Kanuni Sultan Süleyman","Fatih Sultan Mehmet","Yavuz Sultan Selim","Sultan II. Abdülhamid","Kanuni'yi Halit Ergenç, Hürrem'i ilk sezonlarda Meryem Uzerli oynadı.","Muhteşem Yüzyıl Jenerik|Aytekin Ataş|67254586"],
+["Netflix'in Wednesday'i hangi ailenin kızıdır?","Addams","Munster","Simpson","Bridgerton","Aileyi 1938'de karikatürcü Charles Addams yarattı.","Goo Goo Muck|The Cramps|3105075"],
+["Çocuklar Duymasın'da Haluk'u kim canlandırdı?","Tamer Karadağlı","Haluk Bilginer","Mehmet Ali Erbil","Şevket Çoruh","Haluk'un eşi Meltem'i Pınar Altuğ oynadı.","Çocuklar Duymasın Jenerik|Burcu Güven|1024875212"],
+["The Walking Dead'de hayatta kalanlar nelerden kaçar?","Zombilerden","Uzaylılardan","Vampirlerden","Robotlardan","Dizide \"zombi\" sözü neredeyse hiç geçmez, onlara \"aylak\" denir.","The Walking Dead Main Title|Bear McCreary|414308332"],
+["SüngerBob'un çalıştığı lokantanın sahibi kimdir?","Bay Yengeç","Plankton","Squidward","Patrick","Plankton, karşıdaki rakip lokantanın sahibidir.","SpongeBob SquarePants Theme|Painty the Pirate|2242664"],
+["The Big Bang Theory'de Sheldon Cooper hangi alanda çalışır?","Teorik fizik","Nörobiyoloji","Organik kimya","Makine mühendisliği","Grubun nörobiyoloğu Amy, mühendisi Howard'dır.","Big Bang Theory Theme|Barenaked Ladies|13805986"],
+["Prison Break'te Michael hapse girmek için ne yapar?","Banka soyar","Araba çalar","Polise saldırır","Kimlik değiştirir","Hapishanenin planı, vücudundaki dövmelerde gizlidir.","Prison Break Main Title|Ramin Djawadi|118207582"],
+["Gibi dizisinde Yılmaz'ı kim canlandırır?","Feyyaz Yiğit","Kıvanç Kılınç","Engin Günaydın","Şahan Gökbakar","Yılmaz'ın yakın arkadaşı İlkkan'ı Kıvanç Kılınç oynar.","Arkadaş|Melike Demirağ|62826715"],
+["Mr. Bean'in yanından ayırmadığı oyuncağı nedir?","Oyuncak ayı","Oyuncak araba","El kuklası","Lastik ördek","Mr. Bean'i Rowan Atkinson oynar. Arabası fıstık yeşili bir Mini'dir.","Mr. Bean Theme|Howard Goodall|1901720177"]
 ],[
 ["The Office'in (ABD) geçtiği kâğıt şirketinin adı nedir?","Dunder Mifflin","Initech","Sterling Cooper","Vandelay Industries","Vandelay Seinfeld'den, Sterling Cooper Mad Men'den.","The Office (Main Theme)|The Office Band|11967189"],
 ["Lost'ta adaya düşen Oceanic uçağının sefer sayısı kaçtır?","815","316","108","777","8 ve 15, dizinin ünlü sayılarının da arasındadır: 4, 8, 15, 16, 23, 42.","Life And Death|Michael Giacchino|119872742"],
@@ -61,7 +101,17 @@ dizi:[[
 ["Peaky Blinders hangi şehirde geçer?","Birmingham","Manchester","Liverpool","Londra","Çetenin adı, kasketlere saklandığı söylenen jiletlere bağlanır. Tarihçiler bu hikâyeye şüpheyle bakıyor.","Red Right Hand|Nick Cave & The Bad Seeds|3782900242"],
 ["Black Mirror'ın adı neye gönderme yapar?","Kapalı bir ekrana","Kırık bir gözlüğe","Bir kara deliğe","Eski bir büyü kitabına","Yaratıcısı Charlie Brooker, kapanan ekranların soğuk ve kara bir aynaya benzediğini söyler.","Anyone Who Knows What Love Is (Will Understand)|Irma Thomas|11219974"],
 ["Ezel hangi klasik romandan esinlendi?","Monte Kristo Kontu","Sefiller","Suç ve Ceza","Kırmızı ve Siyah","İhanete uğrayan Ömer, yeni bir yüz ve isimle intikam için geri döner.","Eyşan Unutamıyorum|Toygar Işıklı|17999590"],
-["Saul Goodman'ın gerçek adı nedir?","Jimmy McGill","Howard Hamlin","Mike Ehrmantraut","Ted Beneke","Takma ad, \"It's all good, man\" sözünün okunuşundan gelir.","Better Call Saul Main Title Theme (Extended)|Little Barrie|134797774"]
+["Saul Goodman'ın gerçek adı nedir?","Jimmy McGill","Howard Hamlin","Mike Ehrmantraut","Ted Beneke","Takma ad, \"It's all good, man\" sözünün okunuşundan gelir.","Better Call Saul Main Title Theme (Extended)|Little Barrie|134797774"],
+["Dr. House hangi ağrı kesiciye bağımlıdır?","Vicodin","Morfin","Aspirin","Metadon","Karakter Sherlock Holmes'tan esinlenmiştir, kapı numarası da 221B'dir.","Teardrop|Massive Attack|3129748"],
+["How I Met Your Mother'da grubun buluştuğu barın adı nedir?","MacLaren's","Moe's","Cheers","Paddy's","Moe's, Simpsonlar'ın barıdır.","Hey Beautiful|The Solids|923204312"],
+["Vikings'te Ragnar Lothbrok'u kim canlandırdı?","Travis Fimmel","Alexander Skarsgård","Gustaf Skarsgård","Clive Standen","Gustaf Skarsgård Floki'yi, Clive Standen Rollo'yu oynadı.","If I Had a Heart|Fever Ray|1855670247"],
+["Narcos'un ilk iki sezonu kimin peşine düşer?","Pablo Escobar","El Chapo","Al Capone","Griselda Blanco","Escobar'ı Brezilyalı Wagner Moura canlandırdı.","Tuyo|Rodrigo Amarante|585426702"],
+["Westworld'deki parkta ziyaretçileri kimler ağırlar?","İnsana benzeyen robotlar","Klonlanmış dinozorlar","Eğitimli maymunlar","Üç boyutlu hologramlar","Dizi, Michael Crichton'ın 1973 tarihli filminden uyarlandı.","Main Title Theme Westworld|Ramin Djawadi|647367982"],
+["Şahsiyet'te Agâh Beyoğlu'nu kim canlandırdı?","Haluk Bilginer","Şener Şen","Çetin Tekindor","Erkan Can","Bilginer bu rolle 2019'da Uluslararası Emmy kazandı.","A Perfect Plan|Sertaç Özgümüş|478970012"],
+["The Queen's Gambit'in kahramanı Beth hangi oyunda ustadır?","Satranç","Poker","Briç","Go","Dizinin adı, \"vezir gambiti\" denen bir açılıştan gelir.","Venus|Shocking Blue|60703394"],
+["Succession'daki aile şirketi asıl hangi alandadır?","Medya","Petrol","Moda","İlaç","Şirketin adı Waystar Royco'dur.","Succession Main Title Theme|Nicholas Britell|890421312"],
+["Yaprak Dökümü dizisi hangi yazarın romanından uyarlandı?","Reşat Nuri Güntekin","Halid Ziya Uşaklıgil","Orhan Kemal","Peyami Safa","Aşk-ı Memnu ise Halid Ziya Uşaklıgil'indir.","Yaprak Dökümü|Toygar Işıklı|64956837"],
+["\"Hiçbir şey hakkında dizi\" diye anılan yapım hangisidir?","Seinfeld","Frasier","Cheers","ALF","Dizide Jerry ile George da kanala \"hiçbir şey hakkında\" bir dizi önerir.","Seinfeld Theme|Jonathan Wolff|1405392672"]
 ],[
 ["David Lynch, Twin Peaks'i kiminle birlikte yarattı?","Mark Frost","Chris Carter","Rod Serling","Angelo Badalamenti","Badalamenti dizinin müziklerini yaptı. Chris Carter The X-Files'ın yaratıcısıdır.","Twin Peaks Theme (Instrumental)|Angelo Badalamenti|7337260"],
 ["Chernobyl'de anlatılan Valeriy Legasov'un asıl uzmanlık alanı neydi?","Kimya","Nükleer fizik","Tıp","Jeoloji","Ulana Khomyuk ise gerçekte yoktu. Kazada çalışan birçok bilim insanını temsil ediyordu.","Bridge of Death|Hildur Guðnadóttir|685828172"],
@@ -72,7 +122,17 @@ dizi:[[
 ["Mad Men'de Don Draper'ın gerçek adı nedir?","Dick Whitman","Pete Campbell","Roger Sterling","Bert Cooper","Adını Kore Savaşı'nda ölen üsteğmeninden aldı.","A Beautiful Mine|RJD2|1885522"],
 ["Doctor Who ilk kez hangi yıl yayımlandı?","1963","1955","1971","1980","İlk bölüm, Kennedy suikastının ertesi günü ekrana geldi.","The Doctor's Theme|Murray Gold|3507373811"],
 ["The X-Files'ta Mulder'ın ofisindeki posterde ne yazar?","I Want to Believe","Trust No One","The Truth Is Out There","Deny Everything","The Truth Is Out There ise jeneriğin sonunda çıkan cümledir.","Materia Primoris: The X-Files Theme (Main Title)|Mark Snow|3910006"],
-["Severance'taki şirketin adı nedir?","Lumon","Hooli","Delos","Massive Dynamic","Hooli Silicon Valley'den, Delos Westworld'den, Massive Dynamic Fringe'den.","Main Titles|Theodore Shapiro|1644141492"]
+["Severance'taki şirketin adı nedir?","Lumon","Hooli","Delos","Massive Dynamic","Hooli Silicon Valley'den, Delos Westworld'den, Massive Dynamic Fringe'den.","Main Titles|Theodore Shapiro|1644141492"],
+["Breaking Bad'in Ozymandias bölümü adını hangi şairin şiirinden alır?","Percy Shelley","Lord Byron","John Keats","William Blake","Şiir, çölde yıkılmış bir kral heykelini anlatır.","Baby Blue|Badfinger|7346242"],
+["Band of Brothers hangi bölüğü anlatır?","Easy","Able","Baker","Charlie","Easy, ABD'nin 101. Hava İndirme Tümeni'nin E bölüğüdür.","Band of Brothers Main Titles|Michael Kamen|70784948"],
+["M*A*S*H hangi savaşta geçer?","Kore Savaşı","Vietnam Savaşı","İkinci Dünya Savaşı","Körfez Savaşı","1983'teki son bölümü ABD'de 100 milyondan fazla kişi izledi.","Suicide Is Painless|Johnny Mandel|2766878181"],
+["Alacakaranlık Kuşağı'nı (The Twilight Zone) yaratıp sunan kimdir?","Rod Serling","Alfred Hitchcock","Gene Roddenberry","Ray Bradbury","Roddenberry, Uzay Yolu'nun yaratıcısıdır.","Twilight Zone / Twilight Tone|The Manhattan Transfer|1444372982"],
+["Uzay Yolu'nda Kaptan Kirk'ün gemisinin sicil numarası nedir?","NCC-1701","THX-1138","LV-426","DS-9","THX 1138, George Lucas'ın ilk uzun metrajlı filmidir.","Star Trek Theme|Alexander Courage|5741011"],
+["Six Feet Under'daki Fisher ailesi ne işletir?","Cenaze evi","Butik otel","Avukatlık bürosu","Çiçekçi dükkânı","Yaratıcısı Alan Ball, American Beauty'nin de senaristidir.","Breathe Me|Sia|1002712012"],
+["Alman dizisi Dark hangi kasabada geçer?","Winden","Hawkins","Broadchurch","Derry","Hawkins, Stranger Things'in kasabasıdır.","Goodbye|Apparat|721562812"],
+["Hangisi Monty Python ekibinden değildir?","Rowan Atkinson","John Cleese","Michael Palin","Terry Gilliam","Gilliam ekibin Amerika doğumlu üyesiydi, animasyonları o yapardı.","The Liberty Bell|John Philip Sousa|12411833"],
+["1974'te TRT'de başlayan Kaynanalar'da Nuri Kantar'ı kim oynadı?","Tekin Akmansoy","Erol Günaydın","Münir Özkul","Zeki Alasya","Kaynanalar, Türk televizyonunun en uzun ömürlü dizilerindendir.","Gesi Bağları|Barış Manço|74279328"],
+["The Leftovers'ta dünya nüfusunun yüzde kaçı bir anda kaybolur?","2","10","25","50","Bu, yaklaşık 140 milyon kişi demektir.","The Departure|Max Richter|647285422"]
 ]],
 
 anime:[[
@@ -85,7 +145,17 @@ anime:[[
 ["Ruhların Kaçışı'nda Chihiro'nun anne babası neye dönüşür?","Domuza","Kurbağaya","Kargaya","Taşa","Miyazaki'nin filmi 2003'te en iyi animasyon Oscar'ını aldı.","One Summer's Day|Joe Hisaishi|879780582"],
 ["Fullmetal Alchemist'te Elric kardeşler neyi geri kazanmak ister?","Bedenlerini","Anılarını","Krallıklarını","Çalınan kitaplarını","Annelerini diriltmeye çalışırken Edward kolunu ve bacağını, Alphonse bütün bedenini kaybetti.","Again|yui|975952742"],
 ["Demon Slayer'da Tanjiro'nun iblise dönüşen kız kardeşi kimdir?","Nezuko","Kanao","Shinobu","Mitsuri","Ağzındaki bambu, birini ısırmasını önlemek içindir.","Gurenge|LiSA|1093334492"],
-["Komşum Totoro'nun yönetmeni kimdir?","Hayao Miyazaki","Makoto Shinkai","Satoshi Kon","Akira Toriyama","Totoro o kadar sevildi ki Studio Ghibli'nin logosuna girdi.","My Neighbour TOTORO|Joe Hisaishi|879780702"]
+["Komşum Totoro'nun yönetmeni kimdir?","Hayao Miyazaki","Makoto Shinkai","Satoshi Kon","Akira Toriyama","Totoro o kadar sevildi ki Studio Ghibli'nin logosuna girdi.","My Neighbour TOTORO|Joe Hisaishi|879780702"],
+["Naruto'nun en büyük hayali nedir?","Hokage olmak","Korsanlar kralı olmak","Dünyayı gezmek","En zengin olmak","Korsanlar kralı olmak, One Piece'teki Luffy'nin hayalidir.","GO!!!|FLOW|1124776602"],
+["One Piece'te Zoro kaç kılıçla dövüşür?","3","1","2","4","Üçüncü kılıcı dişlerinin arasında tutar.","New Genesis|Ado|1849821957"],
+["Pokémon'da Ash'in ilk Pokémon'u hangisidir?","Pikachu","Charmander","Bulbasaur","Squirtle","Diğer üçü, ilk oyunlarda seçilebilen başlangıç Pokémon'larıdır.","Gotta Catch 'Em All!|Pokémon|3503990451"],
+["One Punch Man'de Saitama rakiplerini genelde nasıl yener?","Tek yumrukla","Uzun kılıcıyla","Büyü yaparak","Konuşup ikna ederek","Gücünü şınav, mekik, çömelme ve her gün 10 kilometre koşuya bağlar.","THE HERO!!|JAM Project|4293128972"],
+["My Hero Academia'da insanların çoğunda doğuştan ne vardır?","Özel bir güç","Koruyucu bir ruh","Sihirli bir değnek","Robot bir kol","Bu güçlere \"quirk\" denir. Kahramanımız Deku güçsüz doğmuştur.","Peace Sign|Kenshi Yonezu|1355416752"],
+["Kaptan Tsubasa hangi sporu yapar?","Futbol","Basketbol","Beyzbol","Tenis","Seri, Japonya'da çocukların futbola ilgisini çok artırdı.","Moete Hero|Hiroyuki Okita|1663960622"],
+["Heidi, dedesiyle hangi dağlarda yaşar?","Alpler","Himalayalar","And Dağları","Karpatlar","1974 yapımı animenin ekibinde Takahata ile Miyazaki de vardı.","Heidi|Gitti & Erika|520508232"],
+["Jujutsu Kaisen'de Yuji neyi yutunca lanetlenir?","Bir parmağı","Bir gözü","Bir yüzüğü","Bir taşı","Parmak, Lanetlerin Kralı Sukuna'ya aittir.","Kaikai Kitan|Eve|1143848452"],
+["Yürüyen Şato'da Sophie neye dönüşür?","Yaşlı bir kadına","Kara bir kediye","Beyaz bir kuşa","Bir korkuluğa","Film, Diana Wynne Jones'un romanından uyarlandı.","Merry-Go-Round of Life|Joe Hisaishi|2206549457"],
+["Ay Savaşçısı'nda Usagi'nin konuşan kedisinin adı nedir?","Luna","Kiki","Jiji","Meowth","Jiji, Küçük Cadı Kiki'nin kedisidir.","Moonlight Densetsu|LiSA|2413507195"]
 ],[
 ["Akira Toriyama hangi serinin yaratıcısıdır?","Dragon Ball","Bleach","Naruto","One Piece","Bleach Tite Kubo'nun, Naruto Masashi Kishimoto'nun, One Piece Eiichiro Oda'nın eseri.","Chrono Trigger|Yasunori Mitsuda|2192149297"],
 ["Cowboy Bebop'ta \"Bebop\" nedir?","Bir uzay gemisi","Bir barın adı","Ekibin köpeği","Bir gezegen","Ekibin köpeğinin adı Ein'dir.","Tank!|Seatbelts|1006888182"],
@@ -96,7 +166,17 @@ anime:[[
 ["JoJo'nun Tuhaf Macerası'nda ruhsal gücün görünür hâline ne denir?","Stand","Nen","Bankai","Chakra","Nen Hunter x Hunter'dan, bankai Bleach'ten, chakra Naruto'dan.","Roundabout|Yes|716219"],
 ["Tokyo Ghoul'da ghoul'lar sudan başka hangi içeceği içebilir?","Kahve","Süt","Yeşil çay","Portakal suyu","Hikâyenin merkezindeki Anteiku bu yüzden bir kafedir.","Unravel|TK from Ling tosite sigure|975968052"],
 ["Haikyuu!! hangi sporu anlatır?","Voleybol","Basketbol","Hentbol","Badminton","Haikyuu zaten Japoncada voleybol demektir.","Imagination|Spyair|1439536642"],
-["Steins;Gate'te geçmişe mesaj gönderen makine hangi ev aletinden yapılmıştır?","Mikrodalga fırın","Buzdolabı","Çamaşır makinesi","Elektrikli süpürge","Geçmişe giden bu mesajlara D-Mail denir.","Hacking to the Gate|Kanako Ito|3584685331"]
+["Steins;Gate'te geçmişe mesaj gönderen makine hangi ev aletinden yapılmıştır?","Mikrodalga fırın","Buzdolabı","Çamaşır makinesi","Elektrikli süpürge","Geçmişe giden bu mesajlara D-Mail denir.","Hacking to the Gate|Kanako Ito|3584685331"],
+["Attack on Titan'da Keşif Birliği'nin armasında ne vardır?","Kanatlar","Güller","At başı","Kılıçlar","Armaya \"Özgürlük Kanatları\" denir.","Shinzo wo Sasageyo!|Linked Horizon|2122215167"],
+["Slam Dunk'ta Hanamichi Sakuragi hangi lisenin takımında oynar?","Shohoku","Kainan","Ryonan","Sannoh","Diğer üçü rakip okullardır.","Dai Zero Kan|10-FEET|2302266155"],
+["Bleach'te ölüm tanrılarının kılıçlarına ne denir?","Zanpakuto","Nichirin","Kunai","Shuriken","Nichirin, Demon Slayer'daki kılıçların adıdır.","Asterisk|ORANGE RANGE|975900332"],
+["Prenses Mononoke'yi hangi hayvanlar büyütmüştür?","Kurtlar","Yaban domuzları","Geyikler","Maymunlar","Asıl adı San'dır. \"Mononoke\" öfkeli ruh anlamına gelir.","Princess Mononoke|Joe Hisaishi|1120333772"],
+["Vinland Saga'daki Vinland neresidir?","Kuzey Amerika","İzlanda","Grönland","İngiltere","Vikingler oraya Kolomb'dan yaklaşık 500 yıl önce ulaştı.","MUKANJYO|Survive Said The Prophet|975899312"],
+["Chainsaw Man'de Denji'nin testereli iblis dostunun adı nedir?","Pochita","Akamaru","Ein","Iggy","Akamaru Naruto'dan, Ein Cowboy Bebop'tan, Iggy JoJo'dandır.","KICK BACK|Kenshi Yonezu|1946911957"],
+["Death Note'ta Light'ın peşindeki dedektif hangi adla bilinir?","L","K","M","X","Near ile Mello onun yerine yetiştirilen iki gençtir.","Alumina|Nightmare|2665292562"],
+["Spy x Family'de küçük Anya'nın gizli yeteneği nedir?","Düşünce okumak","Geleceği görmek","Görünmez olmak","Zamanı durdurmak","Geleceği gören, ailenin köpeği Bond'dur.","Mixed Nuts|Official HIGE DANdism|1701852587"],
+["Violet Evergarden savaştan sonra ne iş yapar?","Başkaları için mektup yazar","Hastalara bakar","Çocuklara ders verir","Elbise diker","Bu işi yapanlara \"Otomatik Anı Bebeği\" denir.","Sincerely|TRUE|3198922411"],
+["Satoshi Kon'un Paprika'sında çalınan aygıt ne işe yarar?","Rüyalara girmeye","Zamanı durdurmaya","Anıları silmeye","İnsan kopyalamaya","Başlangıç (Inception) sık sık bu filmle karşılaştırılır.","Sweet Dreams (Are Made of This)|Eurythmics|1022285"]
 ],[
 ["1988 yapımı Akira hangi yılda geçer?","2019","1999","2049","2077","Filmde kent 2020 Olimpiyatları'na hazırlanır. Tokyo yıllar sonra gerçekten 2020'ye seçildi.","KANEDA Remixed by Makoto Kubota|Geinoh Yamashirogumi|2929898311"],
 ["Ghost in the Shell'de Binbaşı Kusanagi nerede görev yapar?","9. Şube","4. Şube","6. Şube","13. Şube","1995 yapımı film, Matrix'in yaratıcılarına doğrudan ilham verdi.","Utai IV: Reawakening|Kenji Kawai|1899980287"],
@@ -107,7 +187,17 @@ anime:[[
 ["Monster'da Dr. Tenma'nın kurtardığı ve sonra peşine düştüğü çocuk kimdir?","Johan","Klaus","Viktor","Dieter","Hikâye, Almanya'nın Düsseldorf kentindeki bir hastanede başlar.","Kryptic|Kuniaki Haishima|1250023182"],
 ["Ateş Böceklerinin Mezarı'nı kim yönetti?","Isao Takahata","Hayao Miyazaki","Mamoru Hosoda","Satoshi Kon","Film Japonya'da Komşum Totoro ile birlikte, çift film olarak gösterime girdi.","When I Remember This Life|Joe Hisaishi|1120335202"],
 ["Cowboy Bebop ile Samurai Champloo'nun ortak yönetmeni kimdir?","Shinichiro Watanabe","Hideaki Anno","Mamoru Oshii","Masaaki Yuasa","İlkinin ruhunu caz, ikincisininkini hip hop belirler.","battlecry|Nujabes|2593430612"],
-["Code Geass'ta Lelouch'un maskeli kimliğinin adı nedir?","Zero","Kira","Alucard","Char","Kira Death Note'tan, Char Gundam'dan, Alucard Hellsing'den.","Colors|Flow|976202432"]
+["Code Geass'ta Lelouch'un maskeli kimliğinin adı nedir?","Zero","Kira","Alucard","Char","Kira Death Note'tan, Char Gundam'dan, Alucard Hellsing'den.","Colors|Flow|976202432"],
+["Studio Ghibli'nin adı nereden gelir?","Bir İtalyan uçağından","Küçük bir Japon adasından","Bir Fransız romanından","Miyazaki'nin kedisinden","Uçak da adını Sahra'dan esen sıcak bir rüzgârdan almıştı.","A Town with an Ocean View|Joe Hisaishi|1120345702"],
+["Akira'nın hem mangasını çizen hem filmini yöneten kimdir?","Katsuhiro Otomo","Mamoru Oshii","Satoshi Kon","Masamune Shirow","Shirow, Ghost in the Shell'in mangasını çizdi.","KANEDA Remixed by Kuniaki Haishima|Geinoh Yamashirogumi|2929898471"],
+["En iyi animasyon Oscar'ını kazanan ilk anime hangisidir?","Ruhların Kaçışı","Akira","Prenses Mononoke","Yürüyen Şato","İkincisi 2024'te Çocuk ve Balıkçıl oldu. İkisi de Miyazaki'nin.","Always With Me|Youmi Kimura|1120336172"],
+["Neon Genesis Evangelion'un yaratıcısı ve yönetmeni kimdir?","Hideaki Anno","Mamoru Oshii","Kunihiko Ikuhara","Yoshiyuki Tomino","Tomino, Gundam'ın yaratıcısıdır.","The Cruel Angel's Thesis|Yoko Takahashi|889803782"],
+["Miyazaki'nin yönettiği ilk uzun metrajlı film hangisidir?","Cagliostro'nun Şatosu","Rüzgârlı Vadi","Gökteki Kale","Kırmızı Kanatlar","1979 tarihli film, Lupin III serisindendir.","Theme from Lupin III '80|Yuji Ohno|2665339642"],
+["Mushishi'deki \"mushi\"ler nedir?","Çoğu kişinin göremediği canlılar","Eski savaşçıların ruhları","Büyülü silahlar","Dağda yaşayan cüceler","Ginko, köy köy dolaşıp onların yol açtığı dertleri çözer.","The Sore Feet Song|Ally Kerr|10956841"],
+["Serial Experiments Lain'de herkesin bağlandığı ağın adı nedir?","Wired","Matrix","OASIS","Grid","Dizi 1998'de, internetin yeni yayıldığı yıllarda çıktı.","Duvet|Bôa|1557745322"],
+["Rurouni Kenshin'in kılıcının özelliği nedir?","Keskin yanı terstedir","Ağaçtan yapılmıştır","Ortasından kırıktır","Kınından hiç çıkmaz","Kenshin bir daha kimseyi öldürmemeye yemin etmiştir.","Sobakasu|JUDY AND MARY|975993252"],
+["Galaktik Kahramanlar Efsanesi'nde Yang Wen-li aslında ne olmak ister?","Tarihçi","Doktor","Müzisyen","Tüccar","Askerî okula, parasız tarih okuyabilmek için girer.","Symphony No. 9 \"From the New World\"|Antonín Dvořák|4157104"],
+["1917 yapımı Namakura Gatana kimi anlatır?","Kör kılıç alan bir samurayı","Ay'a giden bir tavşanı","Ejderha avlayan bir balıkçıyı","Deniz altına inen bir çocuğu","Dört dakikalık film, günümüze ulaşan en eski animelerdendir.","Sakura Sakura|Shakuhachi Sakano|1092083882"]
 ]],
 
 oyun:[[
@@ -120,7 +210,17 @@ oyun:[[
 ["God of War'ın kahramanı Kratos nerelidir?","Sparta","Atina","Truva","Roma","2018'deki oyunla Yunan mitolojisinden İskandinav mitolojisine geçti.","God of War|Bear McCreary|484077812"],
 ["The Last of Us'ta salgına ne yol açar?","Bir mantar","Bir virüs","Bir bakteri","Radyasyon","Cordyceps gerçekten var ve karıncaların davranışlarını ele geçiriyor.","The Last of Us|Gustavo Santaolalla|67770820"],
 ["Angry Birds'te kuşlar domuzlara neden kızgındır?","Yumurtalarını çaldıkları için","Yuvalarını yaktıkları için","Yemlerini yedikleri için","Şarkılarıyla alay ettikleri için","2009'da çıkan oyun, telefon oyunlarını herkese sevdiren yapımlardan oldu.","Angry Birds Theme|Ari Pulkkinen|1899511177"],
-["Red Dead Redemption 2 hangi dönemde geçer?","Vahşi Batı'nın son yıllarında","İkinci Dünya Savaşı'nda","Orta Çağ'da","Yakın gelecekte","Hikâye 1899'da başlar.","Unshaken|D'Angelo|688442482"]
+["Red Dead Redemption 2 hangi dönemde geçer?","Vahşi Batı'nın son yıllarında","İkinci Dünya Savaşı'nda","Orta Çağ'da","Yakın gelecekte","Hikâye 1899'da başlar.","Unshaken|D'Angelo|688442482"],
+["Fortnite'ta oyuncular haritaya hangi araçtan atlar?","Uçan otobüsten","Helikopterden","Uzay gemisinden","Uçan trenden","Otobüsü kocaman bir sıcak hava balonu taşır.","Happier|Marshmello|2441318935"],
+["Among Us'ta mürettebatın arasına gizlenen katile ne denir?","Impostor","Creeper","Headcrab","Slender","Oyun 2018'de çıktı ama asıl ününe 2020'de kavuştu.","Seek|Innersloth|2067053397"],
+["Sonic hangi hayvandır?","Kirpi","Tilki","Kedi","Sincap","Tilki olan, iki kuyruklu arkadaşı Tails'tir.","Green Hill Zone|Masato Nakamura|1402032692"],
+["EA'in FIFA serisi 2023'te hangi adı aldı?","EA Sports FC","eFootball","Pro Evolution","Football Manager","eFootball, Konami'nin eski adıyla PES olan serisidir.","Song 2|Blur|3102130"],
+["Mario'nun yeşil giyen kardeşinin adı nedir?","Luigi","Wario","Toad","Yoshi","Luigi's Mansion serisinde başrol onundur.","Superstars|Brian Tyler|2208355587"],
+["The Sims'te karakterlerin konuştuğu uydurma dilin adı nedir?","Simlish","Esperanto","Klingon","Dothraki","Katy Perry gibi ünlüler oyun için şarkılarını Simlish söyledi.","Buying Lumber|Jerry Martin|826995302"],
+["GTA: San Andreas'ın kahramanı kimdir?","CJ","Tommy","Niko","Trevor","Tommy Vice City'nin, Niko GTA IV'ün kahramanıdır.","San Andreas Theme Song|Michael Hunter|2461610925"],
+["Tomb Raider'ın kahramanı kimdir?","Lara Croft","Jill Valentine","Aloy","Ellie","Jill Resident Evil'dan, Aloy Horizon'dan, Ellie The Last of Us'tandır.","Tomb Raider|Nathan McCree|1930578607"],
+["Street Fighter'da Ryu'nun fırlattığı enerji topunun adı nedir?","Hadouken","Kamehameha","Rasengan","Fatality","Kamehameha Dragon Ball'dan, Rasengan Naruto'dandır.","Ryu's Theme|Capcom Sound Team|2705684182"],
+["Candy Crush'ta patlatmak için aynı renkten en az kaç şeker dizilir?","3","2","4","5","Dört ya da beş şeker dizince özel şekerler çıkar.","Sugar Rush|Sebastian Aav|2959908381"]
 ],[
 ["Tetris hangi ülkede geliştirildi?","Sovyetler Birliği","Japonya","Polonya","ABD","Aleksey Pajitnov oyunu 1984'te Moskova'da yazdı.","Connected (Yours Forever)|Hydelic|976896152"],
 ["Portal'da oyuncuya söz verilen ama yalan çıkan ödül nedir?","Pasta","Para","Tatil","Terfi","\"The cake is a lie\" internetin en bilinen şakalarından oldu.","Still Alive|Aperture Science Psychoacoustic Laboratories|3947010221"],
@@ -131,7 +231,17 @@ oyun:[[
 ["Mount & Blade'i yapan TaleWorlds hangi şehirde kuruldu?","Ankara","İzmir","İstanbul","Bursa","Seriyi Armağan Yavuz ile İpek Yavuz başlattı.","Camps Ready|Jan Valta|621681122"],
 ["Silent Hill 2'de James kasabaya neden gelir?","Ölmüş eşinden mektup aldığı için","Kızı kaybolduğu için","Miras kaldığı için","Bir cinayeti çözmek için","Kaybolan kızını arayan, ilk oyunun kahramanı Harry'dir.","Theme of Laura|Akira Yamaoka|621145402"],
 ["Cyberpunk 2077'de Johnny Silverhand'i kim canlandırır?","Keanu Reeves","Idris Elba","Norman Reedus","Mads Mikkelsen","Idris Elba, Phantom Liberty'de Solomon Reed rolündedir.","Never Fade Away|SAMURAI|718232982"],
-["FromSoftware, Elden Ring'in dünyasını kurarken hangi yazarla çalıştı?","George R. R. Martin","Neil Gaiman","Brandon Sanderson","Andrzej Sapkowski","Martin, oyunun geçmişini ve mitolojisini yazdı.","Elden Ring|Tsukasa Saitoh|1892294737"]
+["FromSoftware, Elden Ring'in dünyasını kurarken hangi yazarla çalıştı?","George R. R. Martin","Neil Gaiman","Brandon Sanderson","Andrzej Sapkowski","Martin, oyunun geçmişini ve mitolojisini yazdı.","Elden Ring|Tsukasa Saitoh|1892294737"],
+["Skyrim'de ejderha diliyle bağırabilen kahramana ne denir?","Dragonborn","Witcher","Tarnished","Nerevarine","Tarnished, Elden Ring'in kahramanına verilen addır.","Dragonborn|Jeremy Soule|3627500332"],
+["Hollow Knight hangi yıkılmış krallıkta geçer?","Hallownest","Hyrule","Lordran","Tamriel","Lordran Dark Souls'un, Hyrule Zelda'nın diyarıdır.","Hollow Knight|Christopher Larkin|3495446801"],
+["Resident Evil'da salgına yol açan şirket hangisidir?","Umbrella","Abstergo","Aperture","Vault-Tec","Abstergo Assassin's Creed'in, Vault-Tec Fallout'un şirketidir.","Secure Place|Capcom Sound Team|2705726932"],
+["Fallout serisinde alışveriş neyle yapılır?","Şişe kapağıyla","Mermiyle","Altın sikkeyle","Pille","Kapaklar, ünlü Nuka-Cola şişelerinden gelir.","I Don't Want to Set the World on Fire|The Ink Spots|538691532"],
+["Undertale'i neredeyse tek başına yapan kimdir?","Toby Fox","Eric Barone","Markus Persson","Jonathan Blow","Barone Stardew Valley'yi, Persson Minecraft'ı yaptı.","Megalovania|Toby Fox|413935242"],
+["Mass Effect'te Shepard'ın gemisinin adı nedir?","Normandy","Enterprise","Nostromo","Serenity","Nostromo, Yaratık filmindeki gemidir.","Suicide Mission|Jack Wall|996956002"],
+["Civilization'da nükleer silah düşkünlüğüyle şakalara konu olan lider kimdir?","Gandi","Kleopatra","Napolyon","Lincoln","Bunun bir yazılım hatası olduğu söylenir, Sid Meier ise yalanladı.","Baba Yetu|Christopher Tin|1046366092"],
+["Celeste'te Madeline neye tırmanır?","Bir dağa","Bir kuleye","Dev bir ağaca","Bir gökdelene","Oyun, kaygı ve öz güven üzerine de bir hikâye anlatır.","Resurrections|Lena Raine|1177977552"],
+["Final Fantasy VII'nin uzun saçlı, uzun kılıçlı kötüsü kimdir?","Sephiroth","Kefka","Ganondorf","Cloud","Kefka, Final Fantasy VI'nın kötüsüdür.","One-Winged Angel|Nobuo Uematsu|998526552"],
+["It Takes Two'da boşanmak üzere olan çift neye dönüşür?","Oyuncak bebeğe","Böceğe","Kuşa","Fareye","Oyun 2021'de The Game Awards'ta yılın oyunu seçildi.","Wake-up Call|Gustaf Grefberg|2217441287"]
 ],[
 ["Evler için üretilen ilk ticari oyun konsolu hangisidir?","Magnavox Odyssey","Atari 2600","ColecoVision","Famicom","1972'de çıktı. Renk katmak için televizyona şeffaf plastik levhalar yapıştırılıyordu.","Popcorn|Hot Butter|108312306"],
 ["Ünlü Konami kodu nasıl başlar?","Yukarı, yukarı","Sol, sağ","Aşağı, aşağı","A, B","Kodu, Gradius'u denerken zorlanan geliştirici Kazuhisa Hashimoto ekledi.","Vampire Killer|Konami Kukeiha Club|621145862"],
@@ -142,7 +252,17 @@ oyun:[[
 ["Doom'un yaratıcılarından John Carmack'in ortağı olan diğer John kimdir?","John Romero","John Tobias","John Riccitiello","John Marston","John Tobias, Mortal Kombat'ın iki yaratıcısından biridir.","Bfg Division|Mick Gordon|3905421581"],
 ["Atari'nin Adventure oyunundaki gizli odada ne vardı?","Programcının adı","Altın bir kılıç","İkinci bir ejderha","Bir telefon numarası","Atari geliştiricilerin adını yazmadığı için Warren Robinett imzasını gizlice bıraktı.","Computer Game \"Theme from The Circus\"|Yellow Magic Orchestra|413316672"],
 ["Nintendo 1889'da ne üretmek için kuruldu?","Oyun kâğıdı","Oyuncak tren","Radyo","Şemsiye","El yapımı hanafuda kartlarıyla işe başladı.","Press Start|Brian Tyler|2208355267"],
-["Müziğiyle Grammy'de filmlerle aynı dalda yarışan ilk oyun hangisidir?","Journey","Halo 3","Final Fantasy VII","The Last of Us","Austin Wintory'nin müzikleri 2013 ödüllerinde Kara Şövalye Yükseliyor ile aynı dalda adaydı.","Nascence|Austin Wintory|1240919852"]
+["Müziğiyle Grammy'de filmlerle aynı dalda yarışan ilk oyun hangisidir?","Journey","Halo 3","Final Fantasy VII","The Last of Us","Austin Wintory'nin müzikleri 2013 ödüllerinde Kara Şövalye Yükseliyor ile aynı dalda adaydı.","Nascence|Austin Wintory|1240919852"],
+["Satılmayan kartuşları çöle gömülen Atari oyunu hangisidir?","E.T.","Pong","Pitfall!","Asteroids","Kartuşlar 2014'te New Mexico'daki bir çöplükten çıkarıldı.","Video Killed the Radio Star|The Buggles|2449584"],
+["Atari'nin kurucularından biri kimdir?","Nolan Bushnell","Ralph Baer","Shigeru Miyamoto","Steve Wozniak","Baer, ilk ev konsolu Odyssey'in tasarımcısıdır.","Pocket Calculator|Kraftwerk|75632504"],
+["1962'de yazılan Spacewar! hangi üniversitede doğdu?","MIT","Oxford","Harvard","Yale","Steve Russell ve arkadaşları PDP-1 adlı bilgisayar için yazdı.","Major Tom (Coming Home)|Peter Schilling|14683660"],
+["NieR: Automata'nın yönetmeni kimdir?","Yoko Taro","Hideo Kojima","Hidetaka Miyazaki","Fumito Ueda","Söyleşilere çoğunlukla kocaman bir maskeyle çıkar.","Weight of the World|J'Nique Nicole|2192597917"],
+["Outer Wilds'ta zaman döngüsü kaç dakika sürer?","22","10","45","60","Sürenin sonunda güneş patlar ve her şey başa döner.","Outer Wilds|Andrew Prahlow|1563909472"],
+["Pac-Man'in yaratıcısı kimdir?","Toru Iwatani","Shigeru Miyamoto","Tomohiro Nishikado","Satoru Iwata","Nishikado, Space Invaders'ın tasarımcısıdır.","Pac-Man Fever|Buckner & Garcia|1259394"],
+["Tetris'in ünlü müziği hangi Rus şarkısından gelir?","Korobeiniki","Kalinka","Katyuşa","Podmoskovniye Veçera","Şarkı, gezgin bir satıcı ile bir kızı anlatır.","Korobeiniki|Red Army Choir|62860212"],
+["2000 yapımı Deus Ex'in yönetmeni kimdir?","Warren Spector","Ken Levine","Peter Molyneux","Tim Schafer","Levine BioShock'un, Molyneux Fable'ın yaratıcısıdır.","So It Begins (Deus Ex Main Title)|Alexander Brandon|1402729332"],
+["Chrono Trigger'ın karakterlerini hangi manga çizeri tasarladı?","Akira Toriyama","Eiichiro Oda","Kentaro Miura","Masashi Kishimoto","Oyun 1995'te Super Nintendo için çıktı.","Frog's Theme|Yasunori Mitsuda|2192149467"],
+["Türk yapımı İstanbul Efsaneleri oyununun alt başlığı nedir?","Lale Savaşçıları","Galata Şövalyeleri","Boğazın Kartalları","Surların Bekçileri","1990'larda çıkan oyun, ilk Türk rol yapma oyunlarındandır.","Lale Devri|Sezen Aksu|3518890001"]
 ]],
 
 muzik:[[
@@ -155,7 +275,17 @@ muzik:[[
 ["Smells Like Teen Spirit hangi grubun şarkısıdır?","Nirvana","Pearl Jam","Radiohead","Metallica","Teen Spirit bir deodorant markasıydı. Kurt Cobain bunu şarkıyı yazdığında bilmiyordu.","Smells Like Teen Spirit|Nirvana|13693497"],
 ["Standart bir gitarda kaç tel vardır?","6","4","8","12","Dört telli olan standart bas gitardır.","Entre Dos Aguas|Paco de Lucía|90270219"],
 ["Adele albümlerine neye göre ad verir?","Yaşına","Çıkış yılına","Şarkı sayısına","Ev numarasına","19, 21, 25 ve 30, albümleri yazdığı dönemdeki yaşlarıdır.","Rolling in the Deep|Adele|1174602992"],
-["Beethoven Dokuzuncu Senfoni'yi yazarken hangi duyusunu neredeyse yitirmişti?","İşitme","Görme","Koku","Tat","İlk seslendirilişte alkışı duymadı, bir şarkıcı onu seyirciye doğru çevirdi.","Ode to Joy|Ludwig van Beethoven|5734759"]
+["Beethoven Dokuzuncu Senfoni'yi yazarken hangi duyusunu neredeyse yitirmişti?","İşitme","Görme","Koku","Tat","İlk seslendirilişte alkışı duymadı, bir şarkıcı onu seyirciye doğru çevirdi.","Ode to Joy|Ludwig van Beethoven|5734759"],
+["Michael Jackson'ın geriye kayarak yaptığı ünlü dansın adı nedir?","Moonwalk","Breakdance","Twist","Charleston","1983'te bir televizyon gösterisinde Billie Jean'i söylerken yaptı.","Billie Jean|Michael Jackson|4603408"],
+["Despacito'yu Daddy Yankee ile birlikte kim söyledi?","Luis Fonsi","Enrique Iglesias","Ricky Martin","Marc Anthony","\"Despacito\" İspanyolcada \"yavaşça\" demektir.","Despacito|Luis Fonsi|623698142"],
+["\"Minik Serçe\" diye anılan sanatçı kimdir?","Sezen Aksu","Ajda Pekkan","Nilüfer","Sertab Erener","Ajda Pekkan'ın lakabı Süperstar'dır.","Firuze|Sezen Aksu|3518891051"],
+["Gangnam Style hangi ülkeden çıktı?","Güney Kore","Japonya","Çin","Tayland","YouTube'da 1 milyar izlenmeyi geçen ilk video oldu.","Gangnam Style|PSY|60726278"],
+["Bob Marley hangi müzik türüyle tanınır?","Reggae","Caz","Blues","Country","Jamaika'nın reggae'si 2018'de UNESCO'nun kültürel miras listesine girdi.","Could You Be Loved|Bob Marley|530300631"],
+["Mozart'ın doğduğu Salzburg bugün hangi ülkededir?","Avusturya","Almanya","İtalya","İsviçre","Mozart ilk bestelerini beş yaşında yaptı.","Eine kleine Nachtmusik|Mozart|62393606"],
+["Hangisi vurmalı bir çalgıdır?","Davul","Keman","Klarnet","Bağlama","Klarnet üflemeli, keman yaylı, bağlama ise telli bir çalgıdır.","In the Air Tonight|Phil Collins|134036212"],
+["\"Sanat Güneşi\" diye anılan sanatçı kimdir?","Zeki Müren","Müslüm Gürses","İbrahim Tatlıses","Orhan Gencebay","Müslüm Gürses \"Baba\", İbrahim Tatlıses \"İmparator\" diye anılır.","Şimdi Uzaklardasın|Zeki Müren|1799664467"],
+["Taylor Swift 1989 albümünün adını nereden aldı?","Doğduğu yıldan","Kapı numarasından","Eski bir filmden","Annesinin plağından","1989, onun country'den popa tam geçiş yaptığı albümdür.","Shake It Off|Taylor Swift|602092492"],
+["Barış Manço, Cem Karaca ve Erkin Koray hangi türün öncüleridir?","Anadolu rock","Arabesk","Fantezi","Türkçe rap","Tür, halk ezgilerini rock çalgılarıyla buluşturur.","Tamirci Çırağı|Cem Karaca|67821030"]
 ],[
 ["Bohemian Rhapsody hangi Queen albümündedir?","A Night at the Opera","News of the World","The Game","Jazz","Albüm adını bir Marx Kardeşler filminden alır.","Bohemian Rhapsody|Queen|4091937401"],
 ["The Dark Side of the Moon'un kapağında ne vardır?","Işığı ayıran bir prizma","Uçan bir domuz","Tarlada bir inek","Yanan bir adam","Domuz Animals'ın, inek Atom Heart Mother'ın, yanan adam Wish You Were Here'ın kapağında.","Time|Pink Floyd|116914022"],
@@ -166,7 +296,17 @@ muzik:[[
 ["Hip hop hangi şehirde doğdu?","New York","Chicago","Los Angeles","Atlanta","Başlangıcı, DJ Kool Herc'in 1973'te Bronx'ta çaldığı bir parti kabul edilir.","Rapper's Delight|The Sugarhill Gang|3783071992"],
 ["\"Bozkırın Tezenesi\" diye anılan ozan kimdir?","Neşet Ertaş","Âşık Veysel","Mahzuni Şerif","Arif Sağ","Tezene, bağlama çalarken kullanılan mızraptır.","Gönül Dağı|Neset Ertas|1860658"],
 ["Hangisi üflemeli bir çalgı değildir?","Viyola","Obua","Fagot","Klarnet","Viyola yaylıdır. Kemandan biraz büyüktür ve daha kalın ses verir.","Peter ve Kurt: Ördek|Prokofyev|7593203"],
-["Hotel California hangi grubun şarkısıdır?","Eagles","The Doors","Fleetwood Mac","The Beach Boys","Sondaki çift gitar solosunu Don Felder ile Joe Walsh çalar.","Hotel California|Eagles|426703682"]
+["Hotel California hangi grubun şarkısıdır?","Eagles","The Doors","Fleetwood Mac","The Beach Boys","Sondaki çift gitar solosunu Don Felder ile Joe Walsh çalar.","Hotel California|Eagles|426703682"],
+["Nirvana'nın Nevermind kapağındaki bebek neye doğru yüzer?","Bir dolara","Bir balığa","Bir oyuncağa","Bir biberona","Kapaktaki bebek Spencer Elden büyüyünce gruba dava açtı.","Come as You Are|Nirvana|13693499"],
+["Stairway to Heaven hangi grubun şarkısıdır?","Led Zeppelin","Deep Purple","Black Sabbath","The Who","Smoke on the Water ise Deep Purple'ındır.","Stairway to Heaven|Led Zeppelin|88003859"],
+["Radiohead adını hangi grubun şarkısından aldı?","Talking Heads","Pink Floyd","R.E.M.","The Smiths","Grubun önceki adı On a Friday'di.","Karma Police|Radiohead|138539981"],
+["Purple Rain kimin şarkısıdır?","Prince","David Bowie","Stevie Wonder","George Michael","Aynı adlı filmin müzikleri ona Oscar kazandırdı.","Purple Rain|Prince|2806039702"],
+["Kuğu Gölü balesini kim besteledi?","Çaykovski","Stravinsky","Prokofyev","Rahmaninov","Fındıkkıran ile Uyuyan Güzel de onundur.","Swan Lake: Waltz|Çaykovski|7563607"],
+["Ziggy Stardust hangi müzisyenin sahne kimliğiydi?","David Bowie","Elton John","Mick Jagger","Marc Bolan","Bowie, karakteri 1973'te Londra'daki bir konserde emekliye ayırdı.","Starman|David Bowie|107471926"],
+["maNga 2010 Eurovision'unu kaçıncı bitirdi?","İkinci","Birinci","Dördüncü","Yedinci","We Could Be the Same, Almanya'nın hemen ardından geldi.","We Could Be the Same|maNga|68055748"],
+["Bir oktavda kaç yarım ses vardır?","12","7","8","10","Piyanoda yedisi beyaz, beşi siyah tuşa denk gelir.","Prelude in C Major|J. S. Bach|646298592"],
+["Elektronik müziğin öncülerinden Kraftwerk hangi ülkedendir?","Almanya","İsveç","Hollanda","İngiltere","Grup 1970'te Düsseldorf'ta kuruldu.","The Model|Kraftwerk|1006811632"],
+["Müslüm Gürses'in de söylediği Paramparça aslında kimin şarkısıdır?","Teoman","Tarkan","Kenan Doğulu","Mazhar Alanson","Gürses'in hayatı 2018'de Müslüm adlı filme konu oldu.","Paramparça|Müslüm Gürses|3409784911"]
 ],[
 ["Kind of Blue hangi caz ustasının albümüdür?","Miles Davis","John Coltrane","Charlie Parker","Dave Brubeck","John Coltrane bu albümde saksofon çalar.","So What|Miles Davis|2711778"],
 ["Stravinsky'nin hangi eseri 1913'teki ilk gösteriminde olay çıkardı?","Bahar Ayini","Ateş Kuşu","Petruşka","Pulcinella","Gürültü öyle büyüdü ki dansçılar müziği duymakta zorlandı.","The Soldier's Tale Suite: VI. Three Dances: Tango - Waltz - Ragtime|Igor Stravinsky|71918426"],
@@ -177,7 +317,17 @@ muzik:[[
 ["Fela Kuti hangi türün öncüsüdür?","Afrobeat","Reggae","Bossa nova","Ska","Nijeryalı müzisyen cazı ve funk'ı Yoruba ritimleriyle birleştirdi.","Zombie|Fela Kuti|59693491"],
 ["Gymnopédie'leri kim besteledi?","Erik Satie","Claude Debussy","Maurice Ravel","Frédéric Chopin","Debussy üç parçanın ikisini orkestraya uyarladı.","Gymnopédie No. 1|Erik Satie|75009998"],
 ["Aldırma Gönül'ün sözleri hangi yazarın şiiridir?","Sabahattin Ali","Nâzım Hikmet","Orhan Veli","Ahmed Arif","Sabahattin Ali şiiri 1933'te Sinop Cezaevi'nde yazdı.","Aldırma Gönül|Edip Akbayram|76812275"],
-["Yaylı çalgılarda \"pizzicato\" ne demektir?","Telleri parmakla çekmek","Giderek hızlanmak","Çok hafif çalmak","Notaları bağlayarak çalmak","Hızlanmaya accelerando, çok hafife pianissimo, bağlı çalmaya legato denir.","Neue Pizzicato-Polka, Op.449|Wiener Johann Strauss Orchester|3218979"]
+["Yaylı çalgılarda \"pizzicato\" ne demektir?","Telleri parmakla çekmek","Giderek hızlanmak","Çok hafif çalmak","Notaları bağlayarak çalmak","Hızlanmaya accelerando, çok hafife pianissimo, bağlı çalmaya legato denir.","Neue Pizzicato-Polka, Op.449|Wiener Johann Strauss Orchester|3218979"],
+["1969'da Woodstock'ta ABD marşını elektrogitarla çalan kimdir?","Jimi Hendrix","Eric Clapton","Carlos Santana","Jimmy Page","Santana da aynı festivalde sahneye çıktı.","Purple Haze|Jimi Hendrix|4952885"],
+["Kış Yolculuğu (Winterreise) şarkı dizisini kim besteledi?","Schubert","Schumann","Brahms","Liszt","24 şarkının sözleri Wilhelm Müller'in şiirleridir.","Der Lindenbaum|Franz Schubert|2699986442"],
+["A Love Supreme hangi cazcının albümüdür?","John Coltrane","Charlie Parker","Thelonious Monk","Sonny Rollins","Coltrane, Miles Davis'in Kind of Blue'sunda da çaldı.","A Love Supreme: Acknowledgement|John Coltrane|2155111"],
+["On iki ton tekniğiyle anılan besteci kimdir?","Arnold Schönberg","Béla Bartók","Claude Debussy","Gustav Mahler","Öğrencileri Berg ile Webern de bu tekniği kullandı.","Verklärte Nacht|Arnold Schönberg|6590715"],
+["Buena Vista Social Club hangi ülkenin müzisyenlerini bir araya getirdi?","Küba","Meksika","Arjantin","Brezilya","Belgeselini Wim Wenders çekti.","Chan Chan|Buena Vista Social Club|3750650202"],
+["Nevâ Kâr'ın bestecisi kimdir?","Itri","Dede Efendi","Hacı Arif Bey","Tanburi Cemil Bey","Itri'nin portresi 100 liralık banknotun arkasındadır.","Nevâ Kâr|Ahmet Özhan|67072977"],
+["Orkestra için Köçekçe'yi kim besteledi?","Ulvi Cemal Erkin","Ahmed Adnan Saygun","Cemal Reşit Rey","Necil Kâzım Akses","Yunus Emre Oratoryosu ise Saygun'undur.","Köçekçe|Ulvi Cemal Erkin|2788456582"],
+["Binlerce şarkıda kullanılan \"Amen Break\" nedir?","Kısa bir davul solosu","Bir gitar melodisi","Bir koro kaydı","Bir bas gitar yürüyüşü","The Winstons'ın 1969 tarihli bir plağından gelir.","Amen, Brother|The Winstons|353470861"],
+["The Velvet Underground albümünün kapağındaki muz kimin eseridir?","Andy Warhol","Roy Lichtenstein","Salvador Dalí","Keith Haring","İlk baskılarda muzun kabuğu soyulabiliyordu.","Sunday Morning|The Velvet Underground|61292499"],
+["Philip Glass'ın Einstein on the Beach'i ne tür bir eserdir?","Opera","Senfoni","Bale","Oratoryo","Yaklaşık beş saat sürer, seyirci istediği zaman girip çıkabilir.","Knee Play 5|Philip Glass|998713972"]
 ]],
 
 edebiyat:[[
@@ -190,7 +340,17 @@ edebiyat:[[
 ["1984'te herkesi izleyen liderin adı nedir?","Büyük Birader","Napolyon","Winston","O'Brien","Napolyon, Orwell'in Hayvan Çiftliği'ndeki domuzdur.","1984|David Bowie|141819829"],
 ["Kürk Mantolu Madonna'nın yazarı kimdir?","Sabahattin Ali","Peyami Safa","Reşat Nuri Güntekin","Ahmet Hamdi Tanpınar","Raif Efendi ile Maria Puder Berlin'de tanışır.","Ich Bin Von Kopf Bis Fuss Auf Liebe Eingestellt|Marlene Dietrich|3344176"],
 ["Romanda \"Frankenstein\" aslında kimin adıdır?","Canavarı yaratan kişinin","Canavarın","Kasabanın","Anlatıcı kaptanın","Canavarın adı yoktur. Mary Shelley kitaba başladığında 18 yaşındaydı.","Frankenstein|Edgar Winter|858196"],
-["Nasreddin Hoca göle ne çalar?","Yoğurt mayası","Tuz","Un","Şeker","Tutmaz diyenlere cevabı hazırdır: Ya tutarsa?","Nazar Eyle|Barış Manço|66133759"]
+["Nasreddin Hoca göle ne çalar?","Yoğurt mayası","Tuz","Un","Şeker","Tutmaz diyenlere cevabı hazırdır: Ya tutarsa?","Nazar Eyle|Barış Manço|66133759"],
+["Harry Potter serisini kim yazdı?","J. K. Rowling","J. R. R. Tolkien","C. S. Lewis","Roald Dahl","C. S. Lewis, Narnia Günlükleri'nin yazarıdır.","Harry's Wondrous World|John Williams|661749"],
+["Sherlock Holmes'u kim yarattı?","Arthur Conan Doyle","Agatha Christie","Edgar Allan Poe","Charles Dickens","Doyle aslında doktordu.","Discombobulate|Hans Zimmer|647838712"],
+["İstiklal Marşı'nın şairi kimdir?","Mehmet Akif Ersoy","Yahya Kemal Beyatlı","Namık Kemal","Tevfik Fikret","Kazandığı 500 liralık ödülü bir hayır kurumuna bağışladı.","Çanakkale Türküsü|Bursa Mehter Takımı|2543380821"],
+["Alice, Harikalar Diyarı'na nereden düşer?","Tavşan deliğinden","Kuyudan","Bacadan","Ağaç kovuğundan","İkinci kitapta ise bir aynanın içinden geçer.","White Rabbit|Jefferson Airplane|614593"],
+["Pinokyo yalan söyleyince ne olur?","Burnu uzar","Kulakları büyür","Boyu kısalır","Sesi kısılır","Kitabın yazarı İtalyan Carlo Collodi'dir.","When You Wish Upon a Star|Cliff Edwards|677778432"],
+["Robinson Crusoe adadaki arkadaşına hangi adı verir?","Cuma","Pazar","Mayıs","Şubat","Adını, karşılaştıkları günden alır.","Kokomo|The Beach Boys|3091987"],
+["Ünlü masalda ağustos böceği yazı nasıl geçirir?","Şarkı söyleyerek","Uyuyarak","Yuva yaparak","Yiyecek taşıyarak","Ezop'tan gelen masalı La Fontaine yeniden yazdı.","In the Summertime|Mungo Jerry|1138095052"],
+["Seksen Günde Devriâlem'in yazarı kimdir?","Jules Verne","H. G. Wells","Alexandre Dumas","Mark Twain","Dünyayı dolaşan kahramanın adı Phileas Fogg'dur.","Come Fly with Me|Frank Sinatra|71483060"],
+["Çalıkuşu romanının kahramanı kimdir?","Feride","Bihter","Zeynep","Nihal","Bihter ile Nihal, Aşk-ı Memnu'nun kahramanlarıdır.","Çalıkuşu Jenerik|Aytekin Ataş|78378202"],
+["Simyacı'nın yazarı kimdir?","Paulo Coelho","Gabriel García Márquez","Umberto Eco","José Saramago","Kitapta genç bir çoban, piramitlerin yanındaki hazineyi arar.","Lawrence of Arabia Overture|Maurice Jarre|2095901837"]
 ],[
 ["Suç ve Ceza'da Raskolnikov kimi öldürür?","Tefeci bir kadını","Ev sahibini","Üniversite hocasını","Bir polis müfettişini","O sırada eve gelen kız kardeşi Lizaveta'yı da öldürür.","Prelude in C-Sharp Minor|Vladimir Ashkenazy|398513932"],
 ["Dönüşüm'de Gregor Samsa bir sabah ne olarak uyanır?","Dev bir böcek","Bir kurt","Bir karga","Bir fare","Kafka, kapakta böceğin çizilmemesini istemişti.","Metamorphosis : One|Philip Glass|1071280"],
@@ -201,7 +361,17 @@ edebiyat:[[
 ["Agatha Christie'nin Belçikalı dedektifi kimdir?","Hercule Poirot","Jules Maigret","Auguste Dupin","Tommy Beresford","Poirot'nun ölümü 1975'te The New York Times'ta haber oldu.","Justice|Patrick Doyle|418164392"],
 ["Hangisi Garip akımının şairlerinden değildir?","Cemal Süreya","Orhan Veli","Oktay Rifat","Melih Cevdet Anday","Cemal Süreya, İkinci Yeni'nin öncülerindendir.","Anlatamıyorum|Akın|414065102"],
 ["Cesur Yeni Dünya'da insanları mutlu tutan hapın adı nedir?","Soma","Melanj","Nektar","Lotus","Melanj, Dune evrenindeki baharatın öteki adıdır.","Brave New World|Iron Maiden|3772057812"],
-["Hamlet hangi ülkenin prensidir?","Danimarka","Norveç","İskoçya","İngiltere","Shakespeare'in İskoçya'da geçen oyunu Macbeth'tir.","In Pace|Plácido Domingo|13230367"]
+["Hamlet hangi ülkenin prensidir?","Danimarka","Norveç","İskoçya","İngiltere","Shakespeare'in İskoçya'da geçen oyunu Macbeth'tir.","In Pace|Plácido Domingo|13230367"],
+["Drakula'nın yazarı kimdir?","Bram Stoker","Mary Shelley","Edgar Allan Poe","Robert Louis Stevenson","Stevenson, Dr. Jekyll ile Bay Hyde'ın yazarıdır.","Vampire Hunters|Wojciech Kilar|1068250"],
+["Camus'nün Yabancı'sı kimin ölüm haberiyle başlar?","Annesinin","Babasının","Kardeşinin","Eşinin","İlk cümleleri ünlüdür: \"Bugün annem öldü. Belki de dün, bilmiyorum.\"","Ne me quitte pas|Jacques Brel|2296855"],
+["Çavdar Tarlasında Çocuklar'ın anlatıcısı kimdir?","Holden Caulfield","Tom Sawyer","Jay Gatsby","Atticus Finch","Gatsby Fitzgerald'ın, Finch Harper Lee'nin kahramanıdır.","Catcher in the Rye|Guns N' Roses|120513054"],
+["Hayvan Çiftliği'nde yönetimi hangi hayvanlar ele geçirir?","Domuzlar","Köpekler","Atlar","Kazlar","\"Bütün hayvanlar eşittir ama bazıları daha eşittir.\"","Pigs (Three Different Ones)|Pink Floyd|116914080"],
+["Otostopçunun Galaksi Rehberi'nde her şeyin cevabı kaçtır?","42","7","13","1000","Bilgisayar Derin Düşünce bu cevabı 7,5 milyon yılda bulur.","Journey of the Sorcerer|Eagles|68094425"],
+["Dune evreninde en değerli madde hangisidir?","Baharat","Altın","Elmas","Petrol","Yalnızca çöl gezegeni Arrakis'te bulunur.","Paul's Dream|Hans Zimmer|1458338372"],
+["Fahrenheit 451'de itfaiyecilerin görevi nedir?","Kitap yakmak","Yangın söndürmek","Suçlu yakalamak","Su dağıtmak","Romanın yazarı Ray Bradbury'dir.","Burning Down the House|Talking Heads|4209675"],
+["\"Yaş otuz beş, yolun yarısı eder\" dizesi kimindir?","Cahit Sıtkı Tarancı","Orhan Veli Kanık","Attilâ İlhan","Necip Fazıl Kısakürek","Şair kendisi 46 yaşında öldü.","Otuz Beş Yaş|Hümeyra|86379655"],
+["Vahşetin Çağrısı ile Martin Eden'in yazarı kimdir?","Jack London","Ernest Hemingway","John Steinbeck","Herman Melville","London, altına hücum yıllarında Klondike'a gitti.","Guaranteed|Eddie Vedder|407644002"],
+["Aylak Adam'ın yazarı kimdir?","Yusuf Atılgan","Oğuz Atay","Bilge Karasu","Sait Faik Abasıyanık","Atılgan'ın diğer ünlü romanı Anayurt Oteli'dir.","Yalnızlık Senfonisi|Sezen Aksu|3518914721"]
 ],[
 ["Joyce'un Ulysses'i tek bir günde hangi şehirde geçer?","Dublin","Londra","Paris","Edinburgh","O gün 16 Haziran 1904'tür ve her yıl Bloomsday adıyla kutlanır.","Ulysses|Franz Ferdinand|4315490"],
 ["Türkçeye çevrilen ilk roman sayılan Telemak'ı kim çevirdi?","Yusuf Kâmil Paşa","Şemsettin Sami","Namık Kemal","Ahmet Mithat","Şemsettin Sami'nin Taaşşuk-ı Talat ve Fitnat'ı ise ilk yerli roman kabul edilir.","Nihavend Longa|3 Dem|3270981111"],
@@ -212,7 +382,17 @@ edebiyat:[[
 ["Nâzım Hikmet'in Memleketimden İnsan Manzaraları hangi garda başlar?","Haydarpaşa","Sirkeci","Ankara","Basmane","\"Haydarpaşa garında 1941 baharında saat on beş\" dizeleriyle açılır.","Karlı Kayın Ormanı|Zulfu Livaneli|3273301791"],
 ["\"Bütün mutlu aileler birbirine benzer\" diye başlayan roman hangisidir?","Anna Karenina","Madame Bovary","Savaş ve Barış","Gurur ve Önyargı","Cümlenin devamında her mutsuz ailenin kendine göre mutsuz olduğu söylenir.","Nocturne Op.9 - No.2|Frédéric Chopin|79034866"],
 ["Borges, görme yetisini büyük ölçüde yitirdiği yıllarda hangi göreve atandı?","Millî Kütüphane müdürlüğü","Opera müdürlüğü","Kültür bakanlığı","Gazete yönetmenliği","Kendisi buna kitaplarla karanlığın aynı anda verildiği bir ironi derdi.","Libertango|Astor Piazzolla|2184455747"],
-["Tanpınar'ın Huzur'unda Mümtaz kime âşıktır?","Nuran","Feride","Bihter","Maria Puder","Feride Çalıkuşu'nun, Bihter Aşk-ı Memnu'nun, Maria Puder Kürk Mantolu Madonna'nın kahramanı.","Mahur|Ahmet Kaya|7613280"]
+["Tanpınar'ın Huzur'unda Mümtaz kime âşıktır?","Nuran","Feride","Bihter","Maria Puder","Feride Çalıkuşu'nun, Bihter Aşk-ı Memnu'nun, Maria Puder Kürk Mantolu Madonna'nın kahramanı.","Mahur|Ahmet Kaya|7613280"],
+["Gılgamış Destanı'nda Gılgamış'ın en yakın dostu kimdir?","Enkidu","Utnapiştim","Humbaba","Marduk","Utnapiştim, tufandan kurtulup ölümsüz olan bilgedir.","The Epic of Gilgamesh|Peter Pringle|3568528551"],
+["Kayıp Zamanın İzinde'de anlatıcının anılarını hangi tat canlandırır?","Çaya batırılmış madlen","Sıcak çikolata","Taze kruvasan","Şekerli kestane","Marcel Proust'un romanı yedi ciltten oluşur.","Clair de lune|Claude Debussy|75123189"],
+["Samuel Beckett'in ünlü oyununda kim beklenir?","Godot","Hamm","Krapp","Pozzo","İki perde boyunca beklenir ama hiç gelmez.","Waiting Room|Fugazi|1717942497"],
+["Orhan Pamuk'un Kara Kitap'ında Galip kimi arar?","Karısını","Babasını","Kızını","Öğretmenini","Karısı Rüya'nın yanı sıra köşe yazarı Celâl de ortada yoktur.","Istanbul (Not Constantinople)|The Four Lads|66212333"],
+["İlahi Komedya'da Dante'ye Cehennem'de kim yol gösterir?","Vergilius","Homeros","Beatrice","Aristoteles","Beatrice ona Cennet'te eşlik eder.","A Dante Symphony: Inferno|Franz Liszt|6984581"],
+["Kutadgu Bilig'i kim yazdı?","Yusuf Has Hacib","Kaşgarlı Mahmud","Ahmed Yesevi","Edib Ahmed Yükneki","Kaşgarlı Mahmud, Dîvânu Lugâti't-Türk'ün yazarıdır.","Karajorga|HasSak|1261282602"],
+["Geleneksel bir haiku kaç heceden oluşur?","17","14","21","31","Dizeler 5, 7 ve 5 hecelidir. 31 hece tankanın ölçüsüdür.","Haru no Umi|Michio Miyagi|371855861"],
+["Karamazov Kardeşler'de babanın gerçek katili kimdir?","Smerdyakov","Dmitri","İvan","Alyoşa","Suç, mahkemede Dmitri'nin üstüne kalır.","Piano Concerto No. 2|Sergey Rahmaninov|65623955"],
+["Faulkner'ın Ses ve Öfke'si adını Shakespeare'in hangi oyunundan alır?","Macbeth","Hamlet","Kral Lear","Othello","Macbeth son perdede hayatı \"ses ve öfke dolu\" bir masala benzetir.","St. Louis Blues|Bessie Smith|99756278"],
+["İstanbul'a öfkeyle seslenen Sis şiirinin şairi kimdir?","Tevfik Fikret","Cenap Şahabettin","Ahmet Haşim","Ziya Gökalp","Fikret, Servetifünun topluluğunun önde gelen adıydı.","İstanbul|Levent Yüksel|66134968"]
 ]],
 
 tarih:[[
@@ -225,7 +405,17 @@ tarih:[[
 ["Ay'a ayak basan ilk insan kimdir?","Neil Armstrong","Buzz Aldrin","Yuri Gagarin","Michael Collins","Aldrin ikinci indi, Collins yörüngede kaldı. Gagarin uzaya çıkan ilk insandı.","Space Oddity|David Bowie|107465566"],
 ["Çanakkale'de \"Ben size taarruzu emretmiyorum, ölmeyi emrediyorum\" diyen kimdir?","Mustafa Kemal","Enver Paşa","Fevzi Çakmak","Kâzım Karabekir","Bu emri 25 Nisan 1915'te 57. Alay'a verdi.","Çanakkale|Ruhi Su|82051724"],
 ["Fransız Devrimi'nin simgesi hangi yapının basılmasıdır?","Bastille","Versay Sarayı","Notre-Dame","Louvre","Baskının yapıldığı 14 Temmuz bugün Fransa'nın ulusal günüdür.","La Marseillaise|Mireille Mathieu|4124505901"],
-["Atom bombası savaşta hangi iki şehre atıldı?","Hiroşima ve Nagasaki","Tokyo ve Osaka","Kyoto ve Kobe","Berlin ve Dresden","Bombalar 6 ve 9 Ağustos 1945'te atıldı.","Enola Gay|Orchestral Manoeuvres In The Dark|3153778"]
+["Atom bombası savaşta hangi iki şehre atıldı?","Hiroşima ve Nagasaki","Tokyo ve Osaka","Kyoto ve Kobe","Berlin ve Dresden","Bombalar 6 ve 9 Ağustos 1945'te atıldı.","Enola Gay|Orchestral Manoeuvres In The Dark|3153778"],
+["Mustafa Kemal 19 Mayıs 1919'da hangi şehre çıktı?","Samsun","Sinop","İzmir","Trabzon","Yolculuğu Bandırma Vapuru ile yaptı.","Gençlik Marşı|Kenan Doğulu|1272386802"],
+["23 Nisan 1920'de Ankara'da ne açıldı?","Büyük Millet Meclisi","Merkez Bankası","Ankara Üniversitesi","Anıtkabir","Bu gün çocuk bayramı olarak kutlanıyor.","Ankara'nın Taşına Bak|Ruhi Su|81855654"],
+["Kleopatra hangi ülkenin kraliçesiydi?","Mısır","Yunanistan","İran","Habeşistan","Mensup olduğu Ptolemaios hanedanı Makedon kökenliydi.","Cleopatra|The Lumineers|2863939442"],
+["Osmanlı Devleti'nin kurucusu kimdir?","Osman Bey","Orhan Bey","Ertuğrul Bey","I. Murad","Ertuğrul Bey babası, Orhan Bey oğludur.","Genç Osman|Mehter|102224250"],
+["Roma'da gladyatörlerin dövüştüğü ünlü yapı hangisidir?","Kolezyum","Panteon","Akropolis","Sistina Şapeli","Yaklaşık 50 bin seyirci alıyordu.","The Battle|Hans Zimmer|3055961"],
+["Vikingler hangi bölgeden geldi?","İskandinavya","Balkanlar","Sibirya","İber Yarımadası","Boynuzlu miğfer taktıkları bir söylencedir.","Immigrant Song|Led Zeppelin|78652582"],
+["Çin Seddi en çok ne için yapıldı?","Akınları durdurmak için","Nehri tutmak için","Ticaret yolu olsun diye","Tanrılara adamak için","Ay'dan çıplak gözle görüldüğü söylentisi doğru değildir.","Butterfly Lovers Violin Concerto|Joshua Bell|2323658805"],
+["İpek Yolu adını hangi ülkede üretilen maldan alır?","Çin","Hindistan","Japonya","İran","Çinliler ipeğin nasıl yapıldığını yüzyıllarca sır gibi sakladı.","Silk Road|Kitaro|10710164"],
+["İkinci Dünya Savaşı hangi yıl bitti?","1945","1918","1939","1950","1918 Birinci'nin bittiği, 1939 ikincisinin başladığı yıldır.","We'll Meet Again|Vera Lynn|4244324"],
+["ABD'nin ilk başkanı kimdir?","George Washington","Abraham Lincoln","Thomas Jefferson","Benjamin Franklin","Franklin 100 doların üstündedir ama hiç başkan olmadı.","Yankee Doodle|American Classics|2128549207"]
 ],[
 ["Malazgirt'te Alp Arslan hangi Bizans imparatorunu esir aldı?","Romen Diyojen","Justinianus","Herakleios","XI. Konstantin","Sultan bir antlaşma yapıp onu serbest bıraktı.","Hücum Marşı|Bursa Mehter Takımı|2543380831"],
 ["1215 tarihli Magna Carta hangi ülkede kabul edildi?","İngiltere","Fransa","İspanya","Venedik","Belge, Kral John'un yetkilerini sınırlıyordu.","Greensleeves|Julian Bream|71937435"],
@@ -236,7 +426,17 @@ tarih:[[
 ["1962'de dünyayı nükleer savaşın eşiğine getiren olay hangisidir?","Küba Füze Krizi","Süveyş Krizi","Berlin Ablukası","Domuzlar Körfezi Çıkarması","Çözümün bir parçası da ABD'nin Türkiye'deki Jüpiter füzelerini çekmesiydi.","A Hard Rain's A-Gonna Fall|Bob Dylan|68584650"],
 ["Kadeş Antlaşması hangi iki devlet arasında yapıldı?","Hititler ve Mısır","Asur ve Babil","Persler ve Yunanlar","Roma ve Kartaca","Kil tablete yazılmış bir örneği İstanbul Arkeoloji Müzeleri'ndedir.","The Gates Of Istanbul|Loreena McKennitt|1763030597"],
 ["Göbeklitepe hangi ilimizdedir?","Şanlıurfa","Mardin","Diyarbakır","Konya","Mısır piramitlerinden yaklaşık 7.000 yıl daha eskidir.","Adiemus|Karl Jenkins|609936412"],
-["Yüz Yıl Savaşları gerçekte kaç yıl sürdü?","116","87","99","130","İngiltere ile Fransa arasında 1337'den 1453'e kadar aralıklarla sürdü.","Joan Of Arc (Maid Of Orleans)|Orchestral Manoeuvres In The Dark|3156225"]
+["Yüz Yıl Savaşları gerçekte kaç yıl sürdü?","116","87","99","130","İngiltere ile Fransa arasında 1337'den 1453'e kadar aralıklarla sürdü.","Joan Of Arc (Maid Of Orleans)|Orchestral Manoeuvres In The Dark|3156225"],
+["II. Mehmed İstanbul'u aldığında kaç yaşındaydı?","21","17","30","35","1432'de doğdu, tahta ilk kez 12 yaşında çıktı.","Fetih Marşı|Kamil Reha Falay|85538332"],
+["Yıldırım Bayezid 1402'de Ankara Savaşı'nda kime yenildi?","Timur","Cengiz Han","Şah İsmail","Uzun Hasan","Yenilginin ardından Fetret Devri başladı.","Eski Ordu Marşı|Mehteran|3077937521"],
+["1917'deki Ekim Devrimi'nin önderi kimdir?","Lenin","Stalin","Kerenski","Gorbaçov","Bugünkü takvime göre devrim kasım ayına denk gelir.","Meadowlands (Polyushko Pole)|Red Army Choir|2788577882"],
+["Güney Afrika'nın ilk siyah devlet başkanı kimdir?","Nelson Mandela","Desmond Tutu","Thabo Mbeki","Steve Biko","Başkan olmadan önce 27 yıl hapis yattı.","Nelson Mandela|The Specials|1787666617"],
+["1930'daki Tuz Yürüyüşü'ne kim önderlik etti?","Mahatma Gandi","Cevahirlal Nehru","Muhammed Ali Cinnah","Rabindranath Tagore","Amaç, İngilizlerin tuz tekelini ve vergisini protesto etmekti.","Raghupati Raghava Raja Ram|Ravi Shankar|2821301232"],
+["14. yüzyılda Avrupa'yı kasıp kavuran \"Kara Ölüm\" hangi hastalıktı?","Veba","Kolera","Çiçek","Tifüs","Tahminlere göre Avrupa nüfusunun en az üçte biri öldü.","Danse macabre|Camille Saint-Saëns|134026176"],
+["Kanuni Sultan Süleyman hangi sefer sırasında öldü?","Zigetvar","Mohaç","Rodos","Belgrad","Ölümü, ordunun düzeni bozulmasın diye bir süre gizlendi.","Bismişah|Aytekin Ataş|67254594"],
+["İnka İmparatorluğu'nu yıkan İspanyol komutan kimdir?","Francisco Pizarro","Hernán Cortés","Vasco da Gama","Ferdinand Macellan","Cortés ise Aztek İmparatorluğu'nu yıktı.","Aguirre I|Popol Vuh|3299489421"],
+["Uzaya çıkan ilk insan kimdir?","Yuri Gagarin","Alan Shepard","Valentina Tereşkova","John Glenn","12 Nisan 1961'deki uçuşu 108 dakika sürdü.","Gagarin|Public Service Broadcasting|2725449701"],
+["Troya kazılarıyla ünlenen Alman kimdir?","Heinrich Schliemann","Howard Carter","Carl Humann","Arthur Evans","Carter Tutankamon'un mezarını, Humann Bergama Sunağı'nı buldu.","Cassandra|ABBA|76376906"]
 ],[
 ["1526'daki Mohaç Savaşı'nda Osmanlı hangi ülkeyi yendi?","Macaristan","Avusturya","Lehistan","Venedik","Savaş yaklaşık iki saat sürdü. Kral II. Lajos geri çekilirken öldü.","Estergon Kalesi|Mehter|102224254"],
 ["1618'de Prag'da görevlilerin pencereden atılması hangi savaşı başlattı?","Otuz Yıl Savaşları","Yüz Yıl Savaşları","Yedi Yıl Savaşları","Güller Savaşı","Yaklaşık yirmi metreden düşen üç kişi de hayatta kaldı.","Vltava (Smetana)|Boston Symphony Orchestra|1250162282"],
@@ -247,7 +447,17 @@ tarih:[[
 ["Hiperenflasyonun zirvesinde, Kasım 1923'te 1 dolar kaç Alman markıydı?","4,2 trilyon","4,2 milyar","4,2 milyon","42 bin","Para o kadar değersizdi ki çocuklar banknot desteleriyle kule yapıyordu.","Money, Money|Liza Minnelli|15388211"],
 ["Hammurabi hangi devletin kralıydı?","Babil","Asur","Akad","Urartu","Yasalarının yazılı olduğu taş bugün Louvre'dadır.","I Fought the Law|The Clash|69505564"],
 ["Kurtuluş Savaşı'nın silahlı dönemini bitiren ateşkes hangisidir?","Mudanya","Mondros","Gümrü","Moskova","Mondros, 1918'de Osmanlı'yı Birinci Dünya Savaşı'ndan çıkaran ateşkestir.","İzmir Marşı|Volkan Konak|130946722"],
-["Terracotta Ordusu hangi hükümdarın mezarı için yapıldı?","Qin Shi Huang","Kubilay Han","Cengiz Han","Puyi","Binlerce asker heykelini 1974'te kuyu kazan köylüler buldu.","For the World|Itzhak Perlman|610819"]
+["Terracotta Ordusu hangi hükümdarın mezarı için yapıldı?","Qin Shi Huang","Kubilay Han","Cengiz Han","Puyi","Binlerce asker heykelini 1974'te kuyu kazan köylüler buldu.","For the World|Itzhak Perlman|610819"],
+["Osmanlı'nın büyük toprak kaybettiği Karlofça Antlaşması hangi yıl imzalandı?","1699","1571","1774","1829","1774 Küçük Kaynarca'nın, 1829 Edirne Antlaşması'nın yılıdır.","Hanedanın Düşüşü|Aytekin Ataş|67254607"],
+["Kavimler Göçü'nü hangi halkın batıya ilerlemesi başlattı?","Hunlar","Vandallar","Franklar","Saksonlar","Başlangıcı genelde 375 yılı sayılır.","O Fortuna|Carl Orff|66887229"],
+["Fransız Devrimi'nde Terör Dönemi hangi önderin düşüşüyle bitti?","Robespierre","Danton","Marat","Napolyon","1794'te o da giyotinle idam edildi.","Viva la Vida|Coldplay|3157972"],
+["Japonya'da Meiji dönemi hangi yıl başladı?","1868","1603","1912","1945","1603, Tokugawa şogunluğunun başlangıcıdır.","Merry Christmas Mr. Lawrence|Ryuichi Sakamoto|889852092"],
+["Hannibal'ı Zama'da yenen Romalı komutan kimdir?","Scipio","Sezar","Pompeius","Crassus","MÖ 202'deki bu zafer ona \"Africanus\" unvanını kazandırdı.","Pines of Rome|Ottorino Respighi|63674920"],
+["Osmanlı'nın 1876'da ilan edilen ilk anayasasının adı nedir?","Kanun-ı Esasi","Sened-i İttifak","Islahat Fermanı","Tanzimat Fermanı","Hazırlanmasında Mithat Paşa öne çıktı.","Hamidiye Marşı|Seyit Yöre|1172896932"],
+["1086 tarihli Domesday Book'u hangi İngiliz kralı hazırlattı?","Fatih William","VIII. Henry","Aslan Yürekli Richard","Büyük Alfred","Kitap, ülkedeki toprakların ve malların kaydıdır.","Scarborough Fair / Canticle|Simon & Garfunkel|679958792"],
+["1956'da Süveyş Kanalı'nı millîleştiren Mısır lideri kimdir?","Cemal Abdünnasır","Enver Sedat","Kral Faruk","Hüsnü Mübarek","Sedat, 1978'de Nobel Barış Ödülü'nü paylaştı.","Alf Leila Wa Leila|Ümmü Gülsüm|3330264411"],
+["Orhun Yazıtları'nı 1893'te çözen Danimarkalı bilgin kimdir?","Vilhelm Thomsen","Jean-François Champollion","Henry Rawlinson","Niels Bohr","Champollion, Mısır hiyerogliflerini çözen kişidir.","Yuve Yuve Yu|The HU|2350095905"],
+["Mondros Mütarekesi'nin imzalandığı liman hangi adadadır?","Limni","Midilli","Sakız","Rodos","Belge, İngiliz gemisi Agamemnon'da imzalandı.","Hey Onbeşli|Kubat|144310554"]
 ]],
 
 cografya:[[
@@ -260,7 +470,17 @@ cografya:[[
 ["Machu Picchu hangi ülkededir?","Peru","Meksika","Bolivya","Şili","İnkalar burayı 15. yüzyılda, yaklaşık 2.400 metre yükseklikte kurdu.","El Condor Pasa (If I Could)|Simon & Garfunkel|13174765"],
 ["Bayrağında akçaağaç yaprağı olan ülke hangisidir?","Kanada","Lübnan","İsviçre","Yeni Zelanda","Lübnan'ın bayrağındaki ağaç sedirdir.","Autumn Leaves|Nat King Cole|3095157"],
 ["İstanbul Boğazı hangi iki denizi birleştirir?","Karadeniz ve Marmara","Marmara ve Ege","Ege ve Akdeniz","Karadeniz ve Ege","Marmara ile Ege'yi Çanakkale Boğazı birleştirir.","İstanbul İstanbul Olalı|Sezen Aksu|3518889141"],
-["Sahra Çölü hangi kıtadadır?","Afrika","Asya","Avustralya","Güney Amerika","Yüzölçümü neredeyse ABD kadardır.","Desert Rose|Sting|2525873"]
+["Sahra Çölü hangi kıtadadır?","Afrika","Asya","Avustralya","Güney Amerika","Yüzölçümü neredeyse ABD kadardır.","Desert Rose|Sting|2525873"],
+["Türkiye'nin en yüksek dağı hangisidir?","Ağrı Dağı","Erciyes","Uludağ","Süphan Dağı","Yüksekliği 5.137 metredir.","Dağlar Dağlar|Barış Manço|66133749"],
+["Eyfel Kulesi hangi şehirdedir?","Paris","Roma","Londra","Brüksel","1889'daki dünya fuarı için geçici olarak yapılmıştı.","La vie en rose|Édith Piaf|3129926"],
+["Eğik Pisa Kulesi hangi ülkededir?","İtalya","İspanya","Yunanistan","Portekiz","Zemin yumuşak olduğu için kule daha yapılırken eğilmeye başladı.","Nel blu dipinto di blu|Domenico Modugno|10180259"],
+["Dünyanın en büyük adası hangisidir?","Grönland","Madagaskar","Borneo","Büyük Britanya","Danimarka'ya bağlıdır ve büyük bölümü buzla kaplıdır.","Jóga|Björk|4306224"],
+["Penguenler doğada hangisinde yaşamaz?","Kuzey Kutbu","Antarktika","Güney Afrika","Yeni Zelanda","Penguenlerin neredeyse hepsi Güney Yarım Küre'de yaşar.","Somebody to Love|Brittany Murphy|662831"],
+["Türkiye'de çay en çok hangi ilde yetişir?","Rize","Adana","Konya","Çanakkale","Türkiye, kişi başına en çok çay içilen ülkelerin başında gelir.","Hayde|Kazım Koyuncu|89700307"],
+["Japonya'nın başkenti neresidir?","Tokyo","Kyoto","Osaka","Seul","1868'e kadar imparatorun oturduğu şehir Kyoto'ydu.","Tokyo Drift|Teriyaki Boyz|979002"],
+["Amazon Ormanları'nın en büyük bölümü hangi ülkededir?","Brezilya","Peru","Kolombiya","Bolivya","Ormanın yaklaşık yüzde 60'ı buradadır.","Mas Que Nada|Sergio Mendes|3051999"],
+["Kangurular doğada en çok hangi ülkede yaşar?","Avustralya","Güney Afrika","Arjantin","Hindistan","Bu ülkede kangurular insanlardan daha kalabalıktır.","Waltzing Matilda|Slim Dusty|3091536"],
+["Mimar Sinan'ın ustalık eseri Selimiye Camii hangi ildedir?","Edirne","İstanbul","Bursa","Konya","Sinan, Süleymaniye'yi kalfalık eseri sayardı.","Kırmızı Gülün Alı Var|Kadri Emir|751438212"]
 ],[
 ["Avustralya'nın başkenti neresidir?","Canberra","Sidney","Melbourne","Perth","Sidney ile Melbourne anlaşamayınca başkent olarak yeni bir şehir kuruldu.","Down Under|Men At Work|1030221"],
 ["2023'te Çin'i geçip dünyanın en kalabalık ülkesi olan hangisidir?","Hindistan","ABD","Endonezya","Nijerya","İki ülkenin de nüfusu 1,4 milyarın üzerindedir.","We Are The World|U.S.A. for Africa|11118881"],
@@ -271,7 +491,17 @@ cografya:[[
 ["Dünyanın en kurak yerlerinden Atacama Çölü hangi ülkededir?","Şili","Brezilya","Meksika","Kolombiya","Gökyüzü çok açık olduğu için dev teleskoplar buraya kuruluyor.","A Horse with No Name|America|727720"],
 ["Kapadokya'nın peribacaları nasıl oluştu?","Volkanik tüf aşınarak","Buzullar çekilerek","Mercanlar birikerek","Depremle kayalar yükselerek","Tüf, Erciyes ve Hasan Dağı gibi yanardağların püskürttüğü küllerden oluştu.","Dust in the Wind|Kansas|855863"],
 ["En çok göle sahip ülke hangisidir?","Kanada","Finlandiya","Rusya","İsveç","Bin göller ülkesi diye bilinen Finlandiya'dan kat kat fazla gölü var.","Smoke on the Water|Deep Purple|121716038"],
-["Ekvator hangi ülkeden geçmez?","Nijerya","Kenya","Brezilya","Endonezya","Nijerya'nın tamamı ekvatorun kuzeyindedir.","Around the World|Daft Punk|3129775"]
+["Ekvator hangi ülkeden geçmez?","Nijerya","Kenya","Brezilya","Endonezya","Nijerya'nın tamamı ekvatorun kuzeyindedir.","Around the World|Daft Punk|3129775"],
+["Türkiye'nin en kalabalık üçüncü ili hangisidir?","İzmir","Bursa","Antalya","Adana","İlk ikisi İstanbul ve Ankara, dördüncüsü Bursa'dır.","İzmir'in Kavakları|Tolga Çandar|1860342"],
+["Angkor Wat hangi ülkededir?","Kamboçya","Tayland","Vietnam","Endonezya","Tapınağın resmi ülkenin bayrağında yer alır.","Seeing Hands|Dengue Fever|71840643"],
+["Panama Kanalı hangi okyanusları birleştirir?","Atlas ve Büyük","Atlas ve Hint","Hint ve Büyük","Atlas ve Arktik","1914'te açılan kanal, gemileri Güney Amerika'yı dolaşmaktan kurtardı.","Pedro Navaja|Rubén Blades|688293422"],
+["Dünyanın en yüksek şelalesi Angel hangi ülkededir?","Venezuela","Brezilya","Zambiya","Kanada","979 metredir, adını üstünden uçan pilot Jimmie Angel'dan alır.","Orinoco Flow|Enya|917594892"],
+["Balıklıgöl hangi ilimizdedir?","Şanlıurfa","Mardin","Gaziantep","Diyarbakır","İnanışa göre Hz. İbrahim burada ateşe atılmıştır.","Urfa'nın Etrafı Dumanlı Dağlar|Kazancı Bedih|3594028632"],
+["Norveç'in başkenti neresidir?","Oslo","Bergen","Stockholm","Kopenhag","Şehrin adı 1925'e kadar Kristiania idi.","Take On Me|a-ha|412539792"],
+["Avrupa'nın en uzun nehri hangisidir?","Volga","Tuna","Ren","Dinyeper","Hazar Denizi'ne dökülür. Tuna ikinci sıradadır.","Song of the Volga Boatmen|Red Army Choir|877112722"],
+["Tac Mahal hangi şehirdedir?","Agra","Delhi","Mumbai","Jaipur","Şah Cihan onu ölen eşi Mümtaz Mahal için yaptırdı.","Taj Mahal|Jorge Ben Jor|6951800"],
+["Ortasından sınır hattı geçen başkent hangisidir?","Lefkoşa","Atina","Beyrut","Saraybosna","Lokmacı kapısı 2008'de yeniden açıldı.","Dillirga|Efkan Şeşen|1351323082"],
+["En çok saat dilimi kullanan ülke hangisidir?","Fransa","Rusya","ABD","Çin","Deniz aşırı toprakları sayesinde 12 dilimi var. Çin ise tek saat kullanır.","Rock Around the Clock|Bill Haley & His Comets|2182683"]
 ],[
 ["Dünyanın en derin gölü hangisidir?","Baykal","Tanganika","Superior","Hazar","1.642 metre derinliktedir. Yüzeydeki donmamış tatlı suyun yaklaşık beşte biri buradadır.","Under Pressure|Queen|4091932171"],
 ["Kazakistan'ın başkenti neresidir?","Astana","Almatı","Bişkek","Taşkent","Şehrin adı 2019 ile 2022 arasında Nur-Sultan'dı.","Dombıra|Arslanbek Sultanbekov|2233834237"],
@@ -282,7 +512,17 @@ cografya:[[
 ["Okyanusların bilinen en derin noktası hangisidir?","Challenger Çukuru","Porto Riko Çukuru","Java Çukuru","Molloy Çukuru","Mariana Çukuru'ndadır. Everest buraya konsa zirvesi yine su altında kalırdı.","Yellow Submarine|The Beatles|116348724"],
 ["Hem Atlas hem Büyük Okyanus tarafında kıyısı olan Güney Amerika ülkesi hangisidir?","Kolombiya","Venezuela","Ekvador","Peru","Atlas Okyanusu'na, onun bir parçası olan Karayip Denizi'nden açılır.","Oye Como Va|Santana|15437788"],
 ["Fiyortlar nasıl oluşur?","Buzul vadilerini deniz basınca","Yanardağ kraterleri çökünce","Nehirler delta yapınca","Mercan resifleri yükselince","Norveç'teki Sognefjord karanın 200 kilometreden fazla içine girer.","In the Hall of the Mountain King|Berliner Philharmoniker|67343982"],
-["Türkiye'nin en doğusu ile en batısı arasında kaç dakika yerel saat farkı vardır?","76","45","60","120","Arada 19 meridyen var ve her meridyen 4 dakikalık fark demek.","Clocks|Coldplay|3098841"]
+["Türkiye'nin en doğusu ile en batısı arasında kaç dakika yerel saat farkı vardır?","76","45","60","120","Arada 19 meridyen var ve her meridyen 4 dakikalık fark demek.","Clocks|Coldplay|3098841"],
+["Yüzölçümü en küçük ada ülkesi hangisidir?","Nauru","Malta","Palau","Barbados","Yaklaşık 21 kilometrekaredir ve resmî bir başkenti yoktur.","Over the Rainbow|Israel Kamakawiwoʻole|418130622"],
+["Özbekistan gibi, denize kıyısı olmayan ülkelerle çevrili diğer ülke hangisidir?","Lihtenştayn","Andorra","San Marino","Lüksemburg","Komşuları İsviçre ile Avusturya'nın da denize kıyısı yoktur.","Uchkuduk|Yalla|2754320951"],
+["Tabanından ölçülünce Everest'i geçen Mauna Kea hangi eyalettedir?","Hawaii","Alaska","Kaliforniya","Washington","Dağın büyük bölümü okyanusun altındadır.","Aloha Oe|Elvis Presley|92066354"],
+["Aral Gölü neden kurudu?","Nehirleri tarlalara verildiği için","Deprem tabanını yardığı için","Denize bağlandığı için","Volkan gölün suyunu ısıttığı için","Gölü besleyen Amuderya ile Siriderya pamuk tarlalarına çevrildi.","In the Steppes of Central Asia|Aleksandr Borodin|1926847507"],
+["Bhutan'ın başkenti neresidir?","Thimphu","Katmandu","Lhasa","Paro","Trafik ışığı olmayan başkent olarak ünlüdür.","Om Mani Padme Hum|Tibetan Buddhist Mantras|607327492"],
+["Krater gölüyle ünlü Nemrut yanardağı hangi ilimizdedir?","Bitlis","Adıyaman","Kars","Erzurum","Dev heykellerin bulunduğu öteki Nemrut Dağı Adıyaman'dadır.","Bitlis'te Beş Minare|Doğa İçin Çal|1238869372"],
+["İzlanda'da hangi iki levha birbirinden uzaklaşır?","Kuzey Amerika ve Avrasya","Pasifik ve Nazca","Afrika ve Arap","Hint ve Avustralya","Thingvellir'de iki levhanın arasındaki vadide yürünebilir.","Hoppípolla|Sigur Rós|607726822"],
+["Afrika kıyısındaki Ceuta ile Melilla hangi ülkeye bağlıdır?","İspanya","Portekiz","Fransa","İtalya","İki şehrin de çevresi Fas'tır.","Concierto de Aranjuez|Paco de Lucía|555712152"],
+["Bağımsız ülkeler içinde en kuzeydeki başkent hangisidir?","Reykjavik","Oslo","Helsinki","Tallinn","64. paralelin biraz kuzeyindedir.","Army of Me|Björk|14611473"],
+["Victoria Şelalesi hangi nehrin üzerindedir?","Zambezi","Kongo","Nijer","Limpopo","Yerel dildeki adı \"gürleyen duman\" anlamına gelir.","Nkosi Sikelel' iAfrika|Ladysmith Black Mambazo|1789032337"]
 ]],
 
 bilim:[[
@@ -295,7 +535,17 @@ bilim:[[
 ["Düşen elma hikâyesiyle anılan bilim insanı kimdir?","Isaac Newton","Galileo Galilei","Albert Einstein","Johannes Kepler","Elmanın düştüğünü gördüğünü kendisi anlattı. Kafasına düştüğü kısım sonradan eklendi.","Free Fallin'|Tom Petty|2303727"],
 ["Ses hangisinde yayılamaz?","Boşlukta","Suda","Çelikte","Camda","Ses ilerlemek için maddeye ihtiyaç duyar. Bu yüzden uzayda patlama sesi duyulmaz.","The Sound of Silence|Simon & Garfunkel|15275985"],
 ["Kana kırmızı rengini veren madde hangisidir?","Hemoglobin","Melanin","Klorofil","Keratin","İçindeki demir, oksijeni taşır.","Bleeding Love|Leona Lewis|365067"],
-["Güneş ışığı Dünya'ya yaklaşık ne kadar sürede ulaşır?","8 dakikada","8 saniyede","8 saatte","1 günde","Yani Güneş'i her zaman 8 dakika önceki hâliyle görürüz.","Blinding Lights|The Weeknd|908604612"]
+["Güneş ışığı Dünya'ya yaklaşık ne kadar sürede ulaşır?","8 dakikada","8 saniyede","8 saatte","1 günde","Yani Güneş'i her zaman 8 dakika önceki hâliyle görürüz.","Blinding Lights|The Weeknd|908604612"],
+["Karada en hızlı koşan hayvan hangisidir?","Çita","Aslan","At","Tazı","Kısa mesafede saatte 100 kilometreye yaklaşabilir.","Fast Car|Tracy Chapman|2271563"],
+["Su, deniz seviyesinde kaç santigrat derecede kaynar?","100","80","90","120","Everest'in tepesinde ise yaklaşık 70 derecede kaynar.","Heat Waves|Glass Animals|1040154662"],
+["Ay geceleri neden parlar?","Güneş ışığını yansıttığı için","İçinde ateş olduğu için","Yüzeyi buzla kaplı olduğu için","Dünya'ya çok yakın olduğu için","Ay'ın kendi ışığı yoktur.","Walking on the Moon|The Police|2525866"],
+["Güneş Sistemi'nin en büyük gezegeni hangisidir?","Jüpiter","Satürn","Neptün","Dünya","Üzerindeki Büyük Kırmızı Leke, Dünya'dan geniş bir fırtınadır.","Jupiter, the Bringer of Jollity|Gustav Holst|67943023"],
+["Bir örümceğin kaç bacağı vardır?","8","6","10","12","Böceklerin 6 bacağı olur, bu yüzden örümcek böcek sayılmaz.","Boris the Spider|The Who|4411341001"],
+["Suyun kimyasal formülü nedir?","H2O","CO2","O2","NaCl","CO2 karbondioksit, NaCl ise sofra tuzudur.","Water Music: Alla Hornpipe|Georg Friedrich Händel|38666361"],
+["Arılar balı çiçeklerden topladıkları neyden yapar?","Nektardan","Yapraktan","Çiyden","Tohumdan","Poleni ise yavrularını beslemek için toplarlar.","Flight of the Bumblebee|Rimsky-Korsakov|75694090"],
+["Mıknatıs hangisini çeker?","Demiri","Altını","Bakırı","Alüminyumu","Nikel ile kobalt da mıknatısa tepki verir.","Iron Man|Black Sabbath|141425867"],
+["Kelebek, kelebek olmadan önce nedir?","Tırtıl","Solucan","Çekirge","Salyangoz","Tırtıl, pupa dönemindeki büyük değişimle kelebeğe dönüşür.","Butterfly|Crazy Town|13144759"],
+["1876'da telefonun patentini kim aldı?","Alexander Graham Bell","Thomas Edison","Nikola Tesla","Guglielmo Marconi","Marconi, radyo iletişiminin öncüsüdür.","Telephone|Lady Gaga|734508702"]
 ],[
 ["Penisilini kim keşfetti?","Alexander Fleming","Louis Pasteur","Robert Koch","Edward Jenner","1928'de tatilden dönünce, küflenmiş bir kapta bakterilerin öldüğünü fark etti.","The Drugs Don't Work|The Verve|398570672"],
 ["Periyodik tabloda Au hangi elementtir?","Altın","Gümüş","Alüminyum","Argon","Simge, altının Latince adı aurum'dan gelir.","The Elements|Tom Lehrer|3642323812"],
@@ -306,7 +556,17 @@ bilim:[[
 ["Mutlak sıfır yaklaşık kaç santigrat derecedir?","−273","−100","−196","−459","−459 aynı sıcaklığın Fahrenheit karşılığıdır. −196'da ise azot kaynar.","Cold as Ice|Foreigner|3659065"],
 ["Schrödinger'in kedisi hangi alanla ilgilidir?","Kuantum mekaniği","Görelilik","Genetik","Termodinamik","Deney hiç yapılmadı. Schrödinger bir yorumun ne kadar tuhaf olduğunu göstermek istiyordu.","The Lovecats|The Cure|409670292"],
 ["Ekmek hamurunu kabartan gaz hangisidir?","Karbondioksit","Oksijen","Azot","Metan","Mayalar şekeri yerken bu gazı çıkarır.","Everything I Own|Bread|675098"],
-["Gök gürültüsü neden oluşur?","Hava aniden ısınıp genleştiği için","Bulutlar çarpıştığı için","Yağmur damlaları donduğu için","Rüzgâr yön değiştirdiği için","Yıldırımın geçtiği hava, Güneş'in yüzeyinden birkaç kat daha sıcak olur.","Thunderstruck|AC/DC|92720102"]
+["Gök gürültüsü neden oluşur?","Hava aniden ısınıp genleştiği için","Bulutlar çarpıştığı için","Yağmur damlaları donduğu için","Rüzgâr yön değiştirdiği için","Yıldırımın geçtiği hava, Güneş'in yüzeyinden birkaç kat daha sıcak olur.","Thunderstruck|AC/DC|92720102"],
+["Genel görelilik kuramını kim ortaya koydu?","Albert Einstein","Niels Bohr","Max Planck","Stephen Hawking","Nobel'i görelilikle değil, fotoelektrik etki çalışmasıyla aldı.","Einstein A Go-Go|Landscape|3657421222"],
+["Işık boşlukta saniyede yaklaşık kaç kilometre yol alır?","300 bin","30 bin","3 milyon","150 bin","Yani bir saniyede Dünya'nın çevresini yedi kez dolaşabilir.","Speed of Light|Iron Maiden|3806156732"],
+["Vücudumuzda insülini hangi organ üretir?","Pankreas","Karaciğer","Böbrek","Dalak","İnsülin 1921'de Toronto'da keşfedildi.","Sugar, Sugar|The Archies|1382508"],
+["Halley Kuyruklu Yıldızı yaklaşık kaç yılda bir görünür?","76","11","33","150","En son 1986'da geçti, sıradaki geçişi 2061'de.","Halley's Comet|Billie Eilish|1449740512"],
+["Elmas hangi elementten oluşur?","Karbon","Silisyum","Kalsiyum","Demir","Kurşun kalemin ucundaki grafit de aynı elementtendir.","Diamonds|Rihanna|60978718"],
+["1953'te DNA'nın ikili sarmal yapısını hangi ikili açıkladı?","Watson ve Crick","Banting ve Best","Marie ve Pierre Curie","Hodgkin ve Huxley","Rosalind Franklin'in çektiği X ışını görüntüsü belirleyici oldu.","DNA|Little Mix|1057370202"],
+["Oda sıcaklığında sıvı olan metal hangisidir?","Cıva","Kurşun","Kalay","Çinko","Bu yüzden eski termometrelerde kullanılırdı.","Mercury, the Winged Messenger|Gustav Holst|97495898"],
+["Depremlerin büyüklüğü için geliştirilen ünlü ölçek hangisidir?","Richter","Beaufort","Kelvin","Scoville","Beaufort rüzgârın, Scoville biberin acılığının ölçeğidir.","I Feel the Earth Move|Carole King|119819698"],
+["İnsanda kaç çift kromozom vardır?","23","21","24","46","Toplam sayı 46'dır. Şempanzelerde 24 çift bulunur.","Human|The Killers|71955252"],
+["James Webb Uzay Teleskobu en çok hangi ışığı gözler?","Kızılötesi","Morötesi","X ışını","Gama ışını","Aralık 2021'de fırlatıldı, Dünya'dan 1,5 milyon kilometre uzakta.","Arrival of the Birds|The Cinematic Orchestra|477362652"]
 ],[
 ["Evrenin yaşı yaklaşık kaç milyar yıldır?","13,8","4,5","9,2","21,6","4,5 milyar yıl, Dünya'nın yaşına yakındır.","Big Bang Theory Theme|Barenaked Ladies|13805986"],
 ["Aziz Sancar Nobel'i hangi konudaki çalışmasıyla aldı?","DNA onarımı","Gen düzenleme","mRNA aşıları","Protein katlanması","2015 kimya ödülünü Tomas Lindahl ve Paul Modrich ile paylaştı.","She Blinded Me With Science|Thomas Dolby|3803080602"],
@@ -317,7 +577,17 @@ bilim:[[
 ["Mohs ölçeği neyi ölçer?","Minerallerin sertliğini","Depremin şiddetini","Rüzgârın hızını","Biberin acılığını","En yüksek değer olan 10 elmasa aittir.","We Will Rock You|Queen|4092312801"],
 ["Hangi gezegen, diğerlerinin çoğuna göre ters yönde döner?","Venüs","Mars","Satürn","Merkür","Orada Güneş batıdan doğar. Bir günü de bir yılından uzundur.","You Spin Me Round (Like a Record)|Dead Or Alive|1270621792"],
 ["Entropinin artışını hangi yasa anlatır?","Termodinamiğin ikinci yasası","Termodinamiğin birinci yasası","Newton'ın üçüncü yasası","Kepler'in ikinci yasası","Sıcak çayın kendiliğinden soğuyup hiç kendiliğinden ısınmaması bu yüzdendir.","Disorder|Joy Division|797384"],
-["Ada Lovelace'ın 1843'te program yazdığı makine hangisiydi?","Analitik Makine","ENIAC","Enigma","Colossus","Babbage'ın tasarladığı makine hiç tamamlanmadı. Ada, şair Lord Byron'ın kızıydı.","Computer Love|Kraftwerk|1006811692"]
+["Ada Lovelace'ın 1843'te program yazdığı makine hangisiydi?","Analitik Makine","ENIAC","Enigma","Colossus","Babbage'ın tasarladığı makine hiç tamamlanmadı. Ada, şair Lord Byron'ın kızıydı.","Computer Love|Kraftwerk|1006811692"],
+["Evrende en bol bulunan element hangisidir?","Hidrojen","Helyum","Oksijen","Karbon","Sıradan maddenin kütlece yaklaşık dörtte üçüdür.","Champagne Supernova|Oasis|985985942"],
+["Fields Madalyası hangi alanda verilir?","Matematik","Astronomi","Fizik","Kimya","Dört yılda bir, 40 yaşını aşmamış kişilere verilir.","A Kaleidoscope of Mathematics|James Horner|557736492"],
+["2015'te kütleçekim dalgalarını ilk kez algılayan gözlemevi hangisidir?","LIGO","ALMA","Hubble","Arecibo","Sinyal, birleşen iki kara delikten geliyordu.","Supermassive Black Hole|Muse|3590186"],
+["Turing testini geçmek için makine ne yapmalıdır?","Kendini insan sandırmalıdır","Satrançta kazanmalıdır","Hatasız hesap yapmalıdır","Kendini onarmalıdır","Alan Turing bu düşünceyi 1950'de ortaya attı.","The Imitation Game|Alexandre Desplat|88725241"],
+["Avogadro sayısında 10'un üssü kaçtır?","23","19","34","8","Bir mol maddede yaklaşık 6,02 çarpı 10 üzeri 23 tanecik bulunur.","Numbers|Kraftwerk|3151220"],
+["Mitokondrinin atası olduğu düşünülen canlı hangisidir?","Bakteri","Virüs","Mantar","Yosun","Mitokondrinin kendine ait DNA'sı vardır.","Power|Kanye West|7667059"],
+["CRISPR gen düzenleme yöntemiyle 2020 Nobel'ini kimler aldı?","Charpentier ve Doudna","Karikó ve Weissman","Watson ve Crick","Yamanaka ve Gurdon","Karikó ile Weissman, 2023'te mRNA çalışmalarıyla kazandı.","Genetic Engineering|Orchestral Manoeuvres in the Dark|3153791"],
+["Kuşlarla dinozorların bağını gösteren Archaeopteryx fosilleri nerede bulundu?","Almanya","Arjantin","Moğolistan","Kanada","Fosiller Bavyera'daki Solnhofen kireç taşından çıktı.","Walk the Dinosaur|Was (Not Was)|41302171"],
+["Poincaré varsayımını kanıtlayıp 1 milyon dolarlık ödülü geri çeviren kimdir?","Grigori Perelman","Grigori Margulis","Paul Erdős","John Nash","2006'da Fields Madalyası'nı da kabul etmemişti.","Money|Pink Floyd|116914026"],
+["Altın oranın yaklaşık değeri kaçtır?","1,618","1,414","2,718","3,142","1,414 karekök 2, 2,718 e sayısı, 3,142 ise pidir.","Lateralus|TOOL|722078572"]
 ]],
 
 spor:[[
@@ -330,7 +600,17 @@ spor:[[
 ["Fransa Bisiklet Turu'nda lider hangi renk mayo giyer?","Sarı","Yeşil","Pembe","Kırmızı","Pembe mayo İtalya, kırmızı mayo İspanya Turu'nun liderine aittir.","Tour de France|Kraftwerk|4262861"],
 ["Wimbledon hangi zeminde oynanır?","Çim","Toprak","Sert zemin","Halı","Oyuncuların beyaz giymesi zorunludur.","Tennis Court|Lorde|70403435"],
 ["Filenin Sultanları hangi sporun millî takımıdır?","Voleybol","Basketbol","Hentbol","Tenis","2023'te hem Milletler Ligi'ni hem Avrupa Şampiyonası'nı kazandılar.","Girl On Fire|Alicia Keys|62082981"],
-["Muhammed Ali'nin doğumdaki adı neydi?","Cassius Clay","Joe Frazier","George Foreman","Sonny Liston","Diğer üçü ringde yendiği rakipleridir.","Eye of the Tiger|Survivor|576431"]
+["Muhammed Ali'nin doğumdaki adı neydi?","Cassius Clay","Joe Frazier","George Foreman","Sonny Liston","Diğer üçü ringde yendiği rakipleridir.","Eye of the Tiger|Survivor|576431"],
+["Futbolda bir takım sahaya kaç oyuncuyla çıkar?","11","10","9","12","Bir takım 7 kişinin altına düşerse maç oynanmaz.","Wavin' Flag|K'NAAN|6125481"],
+["Basketbolda yayın gerisinden atılan basket kaç sayıdır?","3","1","2","4","Üç sayı çizgisi NBA'e 1979'da geldi.","Sweet Georgia Brown|Brother Bones|2081222"],
+["Lionel Messi hangi ülkenin millî takımında oynar?","Arjantin","İspanya","Brezilya","Uruguay","2022'de Katar'da Dünya Kupası'nı kaldırdı.","Muchachos|La Mosca|3025750671"],
+["Fenerbahçe'nin renkleri hangileridir?","Sarı ve lacivert","Sarı ve kırmızı","Siyah ve beyaz","Bordo ve mavi","Sırayla diğerleri Galatasaray, Beşiktaş ve Trabzonspor'undur.","Yaşa Fenerbahçe|Fenerbahçe Taraftar Korosu|73214157"],
+["Formula 1'de yarışın bittiğini hangi bayrak gösterir?","Damalı","Kırmızı","Yeşil","Mavi","Kırmızı bayrak yarışı durdurur, mavi ise yol ver demektir.","Formula 1 Theme|Brian Tyler|475644542"],
+["Yaz Olimpiyatları kaç yılda bir yapılır?","4","2","3","5","Tokyo 2020 salgın yüzünden bir yıl geç yapıldı.","Summon the Heroes|John Williams|7436397"],
+["Teniste sıfır puana ne denir?","Love","Deuce","Ace","Set","Deuce, 40-40 beraberliğidir.","Love Is in the Air|John Paul Young|3818296301"],
+["Voleybolda bir takım sahada kaç oyuncu bulundurur?","6","5","7","8","Topa art arda en fazla üç kez vurabilirler.","FLY HIGH!!|BURNOUT SYNDROMES|976022032"],
+["Judo hangi ülkede doğdu?","Japonya","Çin","Güney Kore","Tayland","1882'de Jigoro Kano geliştirdi.","Big in Japan|Alphaville|698260"],
+["Boksta yere düşen boksör için kaça kadar sayılır?","10","3","5","20","On sayana kadar kalkamazsa nakavt olur.","Burning Heart|Survivor|576423"]
 ],[
 ["Bir maraton kaç kilometredir?","42,195","40,000","38,600","45,500","Bu mesafe ilk kez 1908 Londra Olimpiyatları'nda koşuldu.","Born to Run|Bruce Springsteen|132635408"],
 ["Toprak zeminde oynanan büyük tenis turnuvası hangisidir?","Roland Garros","Wimbledon","Avustralya Açık","ABD Açık","Rafael Nadal burada 14 kez şampiyon oldu.","Anyone For Tennis|Cream|1177282"],
@@ -341,7 +621,17 @@ spor:[[
 ["NBA'de bir maçta 100 sayı atan oyuncu kimdir?","Wilt Chamberlain","Kobe Bryant","Michael Jordan","Kareem Abdul-Jabbar","Maç 1962'de oynandı ve televizyondan yayımlanmadı.","Basketball|Kurtis Blow|1580535"],
 ["Olimpiyatlarda en çok altın madalya kazanan sporcu kimdir?","Michael Phelps","Carl Lewis","Usain Bolt","Mark Spitz","Phelps'in 23'ü altın, toplam 28 olimpiyat madalyası var.","Gold|Spandau Ballet|3130318"],
 ["Kırkpınar yağlı güreşleri hangi ilimizde yapılır?","Edirne","Bursa","Balıkesir","Kırklareli","Festival, 2010'dan beri UNESCO'nun kültürel miras listesinde.","Kırkpınar Senfonisi|Hasan Islattı|3773584002"],
-["Bowlingde bir oyunda alınabilecek en yüksek puan kaçtır?","300","200","250","500","Bunun için arka arkaya 12 strike atmak gerekir.","The Man in Me|Bob Dylan|56890761"]
+["Bowlingde bir oyunda alınabilecek en yüksek puan kaçtır?","300","200","250","500","Bunun için arka arkaya 12 strike atmak gerekir.","The Man in Me|Bob Dylan|56890761"],
+["Süper Lig'de İstanbul dışından şampiyon olan ilk takım hangisidir?","Trabzonspor","Bursaspor","Eskişehirspor","Göztepe","İlk şampiyonluğu 1976'da geldi. Bursaspor 2010'da kazandı.","Trabzonspor Marşı|Ediyana|3870581341"],
+["Cristiano Ronaldo profesyonelliğe hangi kulüpte başladı?","Sporting","Porto","Benfica","Manchester United","Manchester United'a 2003'te, 18 yaşındayken geçti.","Canção do Mar|Dulce Pontes|4271812382"],
+["Şampiyonlar Ligi'ni en çok kazanan kulüp hangisidir?","Real Madrid","Milan","Liverpool","Bayern Münih","İlk beş kupayı 1956'dan 1960'a üst üste aldı.","Zadok the Priest|Georg Friedrich Händel|71855272"],
+["Türkiye 2010'daki Dünya Basketbol Şampiyonası'nı kaçıncı bitirdi?","İkinci","Birinci","Üçüncü","Dördüncü","İstanbul'daki finalde ABD'ye yenildi.","12 Dev Adam|Athena|66370318"],
+["Mete Gazoz 2021'de Tokyo'da hangi dalda altın kazandı?","Okçuluk","Güreş","Halter","Atıcılık","Türkiye'nin bu daldaki ilk olimpiyat madalyasıydı.","(Everything I Do) I Do It for You|Bryan Adams|457273802"],
+["1988'de dört Grand Slam ile olimpiyat altınını aynı yıl kazanan tenisçi kimdir?","Steffi Graf","Serena Williams","Martina Navratilova","Monica Seles","Bu başarıya Golden Slam denir. Graf o yıl 19 yaşındaydı.","99 Luftballons|Nena|3786206112"],
+["Maçlardan önce haka dansı yapan \"All Blacks\" hangi ülkenin takımıdır?","Yeni Zelanda","Avustralya","Güney Afrika","Galler","Haka, Maori halkının geleneksel dansıdır.","Royals|Lorde|70403437"],
+["Super Bowl hangi sporun finalidir?","Amerikan futbolu","Beyzbol","Basketbol","Buz hokeyi","Devre arası konserleri en az maç kadar ünlüdür.","Seven Nation Army|The White Stripes|1153182282"],
+["Formula 1 efsanesi Ayrton Senna hangi ülkedendi?","Brezilya","Arjantin","İtalya","İspanya","Üç kez şampiyon oldu, 1994'te Imola'daki kazada öldü.","Tema da Vitória|Roupa Nova|780697482"],
+["Eliud Kipchoge 2019'da maratonu kaç saatin altında koştu?","2","2,5","3","1,5","Viyana'da 1:59:40 koştu ama özel koşullar yüzünden rekor sayılmadı.","Keep On Running|The Spencer Davis Group|41299171"]
 ],[
 ["Türkiye'ye ilk olimpiyat altınını kim kazandırdı?","Yaşar Erkan","Gazanfer Bilge","Yaşar Doğu","Celal Atik","1936 Berlin'de güreşte kazandı. Diğer üçünün altını 1948 Londra'da geldi.","Olympic Fanfare and Theme|Berliner Philharmoniker|1637414752"],
 ["1904 olimpiyat maratonunda bitişe ilk varan Fred Lorz neden ceza aldı?","Arabaya bindiği için","Sahte isimle yarıştığı için","Rakibini ittiği için","Yanlış yoldan koştuğu için","Tozlu ve kavurucu yarışı 32 koşucudan yalnızca 14'ü bitirdi.","Meet Me In St. Louis, Louis|Judy Garland|647367412"],
@@ -352,6 +642,16 @@ spor:[[
 ["1963'te Ballon d'Or kazanan kaleci kimdir?","Lev Yaşin","Dino Zoff","Gordon Banks","Sepp Maier","Koyu renk forması yüzünden ona Kara Panter ya da Kara Örümcek denirdi.","Three Lions (Football's Coming Home)|Baddiel, Skinner & Lightning Seeds|581041"],
 ["Antik Olimpiyatlarda kazanana ne verilirdi?","Zeytin dalından bir taç","Altın madalya","Defneden bir taç","Gümüş bir kupa","Defne tacı, Delfi'deki Pythia Oyunları'nın ödülüydü.","Zorba the Greek: Zorba's Dance|Mikis Theodorakis|15935606"],
 ["Ali ile Foreman'ın \"Rumble in the Jungle\" maçı nerede yapıldı?","Zaire","Filipinler","Jamaika","Nijerya","Bugünkü Kongo Demokratik Cumhuriyeti. Filipinler'deki maç Thrilla in Manila'dır.","In Zaire|Johnny Wakelin|1256359"],
-["Süreyya Ayhan 2002'de hangi mesafede Avrupa şampiyonu oldu?","1500 metre","400 metre","5000 metre","Maraton","Bir yıl sonra Paris'te dünya ikincisi oldu.","Running Up That Hill (A Deal With God)|Kate Bush|2173954687"]
+["Süreyya Ayhan 2002'de hangi mesafede Avrupa şampiyonu oldu?","1500 metre","400 metre","5000 metre","Maraton","Bir yıl sonra Paris'te dünya ikincisi oldu.","Running Up That Hill (A Deal With God)|Kate Bush|2173954687"],
+["Modern Olimpiyat Oyunları'nın kurucusu sayılan kimdir?","Pierre de Coubertin","Jules Rimet","Avery Brundage","Henri Delaunay","Rimet Dünya Kupası'nın, Delaunay Avrupa Şampiyonası'nın öncüsüdür.","One Moment in Time|Whitney Houston|61752310"],
+["1936 Berlin Olimpiyatları'nda dört altın kazanan atlet kimdir?","Jesse Owens","Carl Lewis","Paavo Nurmi","Jim Thorpe","Carl Lewis aynı dört dalı 1984'te kazandı.","Sing, Sing, Sing|Benny Goodman|13166665"],
+["Almanya, 1954'teki \"Bern Mucizesi\"nde finalde kimi yendi?","Macaristan","Brezilya","Uruguay","Avusturya","Macaristan grup maçında Almanya'yı 8-3 yenmişti.","Hungarian Dance No. 5|Johannes Brahms|6058117"],
+["1997'de Kasparov'u yenen satranç bilgisayarı hangisidir?","Deep Blue","AlphaZero","Stockfish","Watson","IBM'in yaptığı makine, 1996'daki ilk karşılaşmayı kaybetmişti.","The Robots|Kraftwerk|4262786"],
+["Fransa Bisiklet Turu'nda puantiyeli mayo kime verilir?","En iyi tırmanıcıya","En iyi sprintere","En genç yarışçıya","En son gelen yarışçıya","Yeşil mayo sprinterlerin, beyaz mayo en iyi gencindir.","Itsy Bitsy Teenie Weenie Yellow Polka Dot Bikini|Brian Hyland|456139672"],
+["Olimpiyat altını kazanan ilk Türk kadın sporcu kimdir?","Nurcan Taylan","Süreyya Ayhan","Hamide Bıkçın","Busenaz Sürmeneli","2004'te Atina'da halterde kazandı.","Stronger (What Doesn't Kill You)|Kelly Clarkson|14241674"],
+["99,94'lük ortalamasıyla ünlü Don Bradman hangi sporu yapardı?","Kriket","Ragbi","Golf","Snooker","Son maçında yalnızca 4 sayı yapsaydı ortalaması 100 olacaktı.","Dreadlock Holiday|10cc|23494861"],
+["1941'de 56 maç üst üste isabetli vuruş yapan beyzbolcu kimdir?","Joe DiMaggio","Babe Ruth","Lou Gehrig","Jackie Robinson","Bir dönem Marilyn Monroe ile evliydi.","Mrs. Robinson|Simon & Garfunkel|717247842"],
+["Türkiye A Millî Futbol Takımı ilk maçını hangi ülkeyle oynadı?","Romanya","Bulgaristan","Yunanistan","Macaristan","Maç 26 Ekim 1923'te 2-2 bitti. Üç gün sonra Cumhuriyet ilan edildi.","Ciocârlia|Gheorghe Zamfir|854594952"],
+["Hangisi dekatlonda yer almaz?","Üç adım atlama","Sırıkla atlama","Disk atma","Uzun atlama","Dekatlon iki güne yayılan on daldan oluşur.","Gonna Make You Sweat|C+C Music Factory|1065728"]
 ]]
 };
