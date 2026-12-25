@@ -5,7 +5,7 @@
    window.ODA_SUNUCU={host:"...",port:443,path:"/",secure:true} yazmak yeterli.
    Hiçbir yerde kayıt tutulmaz: kurucu odadan çıkınca oda ve puanlar biter. */
 window.ODA=(()=>{
-const SUN=window.ODA_SUNUCU||{},ON="yeiyi-oda-",HARF="BCDFGHJKLMNRTVYZ",SURE=BSN*1000,COK=20,SURUM=2,TEK=20,TEKK=4; // TEK: soruyu yalnız bir kişi bilirse ona ek puan, en az TEKK kişilik oyunda
+const SUN=window.ODA_SUNUCU||{},ON="yeiyi-oda-",HARF="BCDFGHJKLMNRTVYZ",SURE=BSN*1000,COK=20,SURUM=2,TEK=50,TEKK=4; // TEK: soruyu yalnız bir kişi bilirse ona ek puan, en az TEKK kişilik oyunda
 const rast=n=>Array.from(crypto.getRandomValues(new Uint8Array(n)),b=>(b%36).toString(36)).join("");
 const kodYap=()=>{let s="";while(s.length<4){const h=HARF[Math.random()*HARF.length|0];if(!s.endsWith(h))s+=h}return s};
 const kodTem=s=>[...String(s||"").toUpperCase()].filter(h=>HARF.includes(h)).join("").slice(0,4);
