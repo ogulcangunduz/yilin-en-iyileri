@@ -180,7 +180,7 @@ img.ok{opacity:1!important}
 #vSec h1{position:absolute;left:34px;top:26px;z-index:3;font:800 clamp(20px,1.9vw,32px)/1.2 var(--D);pointer-events:none}
 .brand{display:flex;align-items:center;gap:16px}
 /* yarışma: kategori ve zorluk */
-#bNav>button{font-size:clamp(22px,min(2.6vw,4.5vh),48px)}
+#bNav>button{font-size:clamp(20px,min(2.6vw,4.1vh),46px)}
 #bPan .pn{background:var(--s1)}#bPan .pn::after{display:none}
 .zp i{position:absolute;inset:0;background:var(--acc);clip-path:polygon(0 calc(100% - var(--h1)),100% calc(100% - var(--h2)),100% 100%,0 100%);transition:clip-path .45s cubic-bezier(.2,.9,.2,1)}
 .zp:hover i,.zp:focus-visible i{clip-path:polygon(0 calc(94% - var(--h1)),100% calc(94% - var(--h2)),100% 100%,0 100%)}
@@ -3355,13 +3355,13 @@ $("#mb").addEventListener("click",e=>{
 
 /* ---------- BİLGİ YARIŞMASI ---------- Sorular sorular.js içinde. [kod, ad, renk, arkada dönen görseller]
    Görsel: tt… film ya da dizi (IMDb numarası), s… oyun (Steam numarası). @ sonrası telefonda ortalanacak yatay yer (yüzde). */
-const BK=[["film","Sinema","#ff5a3c","tt0120737 tt0468569 tt1375666"],["dizi","Diziler","#f5dc3d","tt0903747 tt4574334 tt2442560"],["anime","Anime","#ff5fa8","tt0245429 tt0347149 tt9335498"],["oyun","Oyunlar","#9d7bff","s1245620 s1174180@74 s1593500"],["muzik","Müzik","#2fdc8c","tt2582802 tt1727824@36 tt3783958"],["edebiyat","Edebiyat","#ffb938","tt0414387 tt1343092 tt0241527"],["tarih","Tarih","#e9cda4","tt0172495 tt0332452 tt8579674@63"],["cografya","Coğrafya","#46b6ff","tt2719848 tt0359950 tt0454876"],["bilim","Bilim","#5fe8dc","tt0816692@15 tt3659388@74 tt2084970"],["spor","Spor","#b9f04a","tt1950186 tt3076658@68 tt0082158@16"]];
+const BK=[["film","Sinema","#ff5a3c","tt0120737 tt0468569 tt1375666"],["dizi","Diziler","#f5dc3d","tt0903747 tt4574334 tt2442560"],["anime","Anime","#ff5fa8","tt0245429 tt0347149 tt9335498"],["oyun","Oyunlar","#9d7bff","s1245620 s1174180@74 s1593500"],["muzik","Müzik","#2fdc8c","tt2582802 tt1727824@36 tt3783958"],["edebiyat","Edebiyat","#ffb938","tt0414387 tt1343092 tt0241527"],["tarih","Tarih","#e9cda4","tt0172495 tt0332452 tt8579674@63"],["cografya","Coğrafya","#46b6ff","tt2719848 tt0359950 tt0454876"],["bilim","Bilim","#5fe8dc","tt0816692@15 tt3659388@74 tt2084970"],["spor","Spor","#b9f04a","tt1950186 tt3076658@68 tt0082158@16"],["genel","Genel kültür","#ea80ff","tt0120737 s1174180@74 tt0903747 tt0245429 tt0172495 tt0816692@15 tt1950186 tt0454876 tt2582802 tt0414387"]];
 const BZ=["Kolay","Orta","Zor"],BTUR=10,BSN=20,SORU=window.SORULAR||{};
 /* Kategorinin görselleri arkada yavaşça döner. Hareketi azalt açıksa yalnız ilki durur. */
-function donen(i){if(dnY===i)return;stage.dur();const L=BK[i][3].split(" "),az=matchMedia("(prefers-reduced-motion:reduce)").matches;let n=0,hata=0;dnY=i;
+function donen(i,bas=0){if(dnY===i)return;stage.dur();const L=BK[i][3].split(" "),az=matchMedia("(prefers-reduced-motion:reduce)").matches;let n=0,hata=0;dnY=i;
   const uy=()=>dnY===i&&["bil","oda","soru","son"].includes(view);
   const sira=()=>{if(!uy()){if(dnY===i)dnY=-1;return}if(document.hidden&&n){dnT=setTimeout(sira,3000);return}
-    const[id,x]=L[n%L.length].split("@"),U=id[0]==="s"?["_2x",""].map(e=>`${ST}${id.slice(1)}/library_hero${e}.jpg`):[MH("background","big",id)];
+    const[id,x]=L[(n+bas)%L.length].split("@"),U=id[0]==="s"?["_2x",""].map(e=>`${ST}${id.slice(1)}/library_hero${e}.jpg`):[MH("background","big",id)];
     const yukle=()=>{const im=new Image(),u=U.shift();im.onload=()=>{if(!uy())return;hata=0;$(".stage").classList.toggle("yav",n>0);stage.koy(u,x);n++;if(!az)dnT=setTimeout(sira,15000)};
       im.onerror=()=>{if(!uy())return;if(U.length)return yukle();n++;if(++hata<L.length)sira()};im.src=u};yukle()};
   dnT=setTimeout(sira,120)}
@@ -3379,9 +3379,14 @@ $("#bNav").addEventListener("pointerover",e=>{const b=e.target.closest("#bNav>bu
 $("#bNav").addEventListener("pointerleave",()=>clearTimeout(bM));
 $("#bNav").addEventListener("focusin",e=>{const b=e.target.closest("#bNav>button");if(b&&!phone()&&b.matches(":focus-visible"))bAc($$("#bNav>button").indexOf(b),true)});
 $("#vBil").addEventListener("click",e=>{const z=e.target.closest("[data-z]");if(z)return bBasla(bi,+z.dataset.z);const b=e.target.closest("#bNav>button");if(b){clearTimeout(bM);bAc($$("#bNav>button").indexOf(b),true)}});
+/* Turun soruları. Genel kültür: rastgele üç kategoriden üçer, dördüncüden bir soru, karışık sırayla. */
+function bSoru(k,z){
+  const al=(j,n)=>shuf((SORU[BK[j][0]]||[])[z]||[]).slice(0,n).map(q=>({s:q[0],d:q[1],o:shuf(q.slice(1,5)),a:q[5],m:q[6],k:j}));
+  return BK[k][0]!=="genel"?al(k,BTUR):shuf(shuf(BK.map((x,j)=>j).filter(j=>j!==k)).slice(0,4).flatMap((j,n)=>al(j,n<3?3:BTUR-9)));
+}
 function bBasla(k,z){
-  const L=(SORU[BK[k][0]]||[])[z]||[];if(!L.length)return toast("Sorular yüklenemedi, sayfayı yenile");
-  B={k,z,i:0,c:[],q:shuf(L).slice(0,BTUR).map(q=>({s:q[0],d:q[1],o:shuf(q.slice(1,5)),a:q[5],m:q[6]}))};bP={};
+  const L=bSoru(k,z);if(!L.length)return toast("Sorular yüklenemedi, sayfayı yenile");
+  B={k,z,i:0,c:[],q:L};bP={};
   perde(BZ[z],()=>{go("soru");soru()}).then(()=>{if(view==="soru"&&bA)bA.play()});
 }
 /* Sorunun konusuyla ilgili parça arkada kısık sesle çalar. İpucu olmasın diye adı cevaptan sonra yazılır. */
@@ -3396,7 +3401,7 @@ async function bCal(){
   clearInterval(fT);cur=q;curEl=null;au.src=u;au.volume=0;au.muted=V.m;try{await au.play();if(cur===q){fade(vol());bAd()}}catch(e){if(cur===q){cur=null;delete bP[q.m]}}
 }
 function soru(){
-  const q=B.q[B.i];$("#sK").textContent=BK[B.k][1];$("#sI").textContent=`${BZ[B.z]} · Soru ${B.i+1} / ${B.q.length}`;$("#sS").textContent=q.s;$("#sS").focus({preventScroll:true});$("#sA").textContent="";$("#sG").hidden=true;bCiz();stop();bCal();
+  const q=B.q[B.i];BK[B.k][0]==="genel"&&BK[q.k]?donen(q.k,B.i):donen(B.k);$("#sK").textContent=BK[B.k][1];$("#sI").textContent=`${BZ[B.z]} · Soru ${B.i+1} / ${B.q.length}`;$("#sS").textContent=q.s;$("#sS").focus({preventScroll:true});$("#sA").textContent="";$("#sG").hidden=true;bCiz();stop();bCal();
   $("#sO").innerHTML=q.o.map((o,i)=>`<button class="sk" data-o="${i}"><u>${"ABCD"[i]}</u>${esc(o)}</button>`).join("");if(!B.oda)$$("#sO .sk").forEach((e,i)=>q.o[i]!==q.d&&tikla(e));
   /* Kalan süre: arkadaki renkli perde sola kayar, bitince süre dolar */
   if(bA)bA.cancel();bA=$("#sP").animate([{transform:"translateX(0) skewX(-12deg)"},{transform:"translateX(-100%) skewX(-12deg)"}],{duration:BSN*1000,fill:"both"});const A=bA;A.onfinish=()=>{if(bA===A)cevap(-1)};if(trans||document.hidden&&!B.oda)A.pause();
