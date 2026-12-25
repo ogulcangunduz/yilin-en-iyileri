@@ -43,7 +43,7 @@ svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke
 .pn{position:relative;overflow:hidden;border-radius:16px;background:var(--s1);text-align:left}
 .in2{animation:open .55s cubic-bezier(.2,.9,.2,1) backwards;animation-delay:calc(var(--i)*45ms)}
 @keyframes open{from{clip-path:inset(0 100% 0 0 round 16px);transform:translateX(-70px)}to{clip-path:inset(0 0 0 0 round 16px);transform:none}}
-.pn img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .4s,transform .6s cubic-bezier(.2,.9,.2,1)}
+.pn img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 18%;opacity:0;transition:opacity .4s,transform .6s cubic-bezier(.2,.9,.2,1)}
 .pn::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 30%,#0a0a0ce8)}
 .pn:hover img{transform:scale(1.07)}
 .pn:hover{box-shadow:0 0 0 3px var(--acc)}
@@ -382,6 +382,8 @@ html.mbsiz{--mb:0px}html.mbsiz #mb{display:none}
 @media(max-width:900px) and (max-height:560px){#mbL{display:grid;grid-template-columns:1fr 1fr;column-gap:40px}}
 @media(max-width:380px){#mbE{padding:0 18px 0 14px}#mbA{font-size:14px}.mbs{gap:4px}}
 @media(max-width:340px){#mb [data-fs]{display:none}}
+/* telefonda bölüm kartları: afişin üstü kesilmesin diye daha uzun */
+@media(max-width:600px){#pan{grid-auto-rows:auto}#pan .pn{aspect-ratio:4/5}#pan .pn img{object-position:50% 12%}}
 /* telefonda yıl ekranının başlığı iki satır */
 @media(max-width:700px){
  #vYear .top{gap:8px 10px}#vYear .top>.btns{display:contents}#vYear .yr{flex:1 1 0;white-space:nowrap}#vYear .ttl{flex:1 1 0;order:5;min-width:0}#vYear .top>.btns .btn{order:1}#vYear .top #bRes{order:6;flex:none;padding:0 16px}
