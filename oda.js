@@ -17,7 +17,7 @@ let O=null,yk=null,uyan=null;
 /* ---------- EKRAN ---------- */
 document.head.insertAdjacentHTML("beforeend",`<style>
 #bOda{align-self:flex-start;min-height:52px;padding:0 20px;font-size:17px;background:#fff;color:#0a0a0c}#bOda:hover{background:var(--acc)}#bOda svg{width:22px;height:22px}
-#vOda{min-height:100vh;min-height:100dvh;padding:26px 34px 34px;display:flex;flex-direction:column;gap:26px}#vOda[hidden]{display:none}
+#vOda{min-height:calc(100vh - var(--mb));min-height:calc(100dvh - var(--mb));padding:26px 34px 34px;display:flex;flex-direction:column;gap:26px}#vOda[hidden]{display:none}
 #vOda label,.oet{display:block;font-weight:700;font-size:16px;color:#d6d6dc;margin-bottom:8px}
 #vOda input{width:100%;min-width:0;border:0;border-radius:14px;background:var(--s2);color:#fff;font:900 clamp(24px,2.6vw,40px)/1 var(--D);height:clamp(64px,10vh,92px);padding:0 20px;letter-spacing:-.01em}
 #vOda input::placeholder{color:#ffffff40}#vOda input:focus{outline:3px solid var(--acc);outline-offset:0}

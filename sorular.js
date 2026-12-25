@@ -407,7 +407,7 @@ anime:[[
 ["Weathering with You'da Hina ne yapabilir?","Havayı açtırabilir","Zamanı durdurabilir","Hayvanlarla konuşabilir","Geleceği görebilir","Film, hiç durmayan yağmur altındaki Tokyo'da geçer.","Grand Escape|RADWIMPS|795202322"],
 ["Dr. Stone'da insanlığa ne olur?","Taşa dönüşür","Uykuya dalar","Görünmez olur","Hafızasını yitirir","Senku, binlerce yıl sonra uyanıp uygarlığı bilimle yeniden kurar.","Good Morning World!|BURNOUT SYNDROMES|975929972"],
 ["Food Wars'ta (Shokugeki no Soma) anlaşmazlıklar neyle çözülür?","Yemek düellosuyla","Kılıç dövüşüyle","Satrançla","Koşu yarışıyla","Düellonun adı \"Shokugeki\"dir.","Eat It|Weird Al Yankovic|7266596"],
-["Assassination Classroom'da sınıfın öldürmeye çalıştığı kişi kimdir?","Öğretmenleri","Okul müdürü","Sınıf başkanı","Bekçi","Ahtapota benzeyen Koro-sensei saatte Mach 20 hızla hareket eder.","Hello, shooting-star|moumoon|2493057051"],
+["Assassination Classroom'da sınıfın öldürmeye çalıştığı kişi kimdir?","Öğretmenleri","Okul müdürü","Sınıf başkanı","Bekçi","Ahtapota benzeyen Koro-sensei Mach 20 hızla hareket eder.","Hello, shooting-star|moumoon|2493057051"],
 ["Parasyte'ta uzaylı yaratık Shinichi'nin neresine yerleşir?","Sağ eline","Beynine","Sol gözüne","Sırtına","Yaratığın adı Migi, Japoncada \"sağ\" demektir.","Let Me Hear|Fear, and Loathing in Las Vegas|2665262552"],
 ["Psycho-Pass'ta insanların neyi ölçülür?","Suç işleme olasılığı","Zekâsı","Ömrü","Serveti","Ölçümü Sibyl Sistemi yapar.","abnormalize|Ling Tosite Sigure|976078922"],
 ["Mob Psycho 100'ün yazarı, hangi serinin de yaratıcısıdır?","One Punch Man","Gintama","Trigun","Dorohedoro","ONE takma adını kullanan yazar ilk serisini internette yayımladı.","99|MOB CHOIR|4381161651"],
