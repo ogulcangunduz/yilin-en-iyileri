@@ -358,6 +358,13 @@ img.ok{opacity:1!important}
  .hud{grid-template-columns:1fr 1fr;gap:10px;padding:12px}.hud>.back{justify-self:start}.rd{font-size:16px;text-align:right;grid-column:2;grid-row:1}.hud>.hp{grid-row:2}.hud>.sp{display:none}
  .dmf{bottom:10px}.dmf .btn{padding:0 13px}
 }
+/* bilgisayarda: fareyle gelinen kartın altında bilgi düğmesi. "fare" sınıfını gerçek fare hareketi koyar, telefonda çıkmaz */
+.bo{position:absolute;left:10px;right:62px;bottom:12px;z-index:3;height:44px;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:12px;background:#fff;color:#0a0a0c;font-weight:800;font-size:15px;opacity:0;pointer-events:none;transition:opacity .2s,background .15s}
+.bo svg{stroke-width:3}.bo:hover{background:var(--acc)}.bo:focus-visible{opacity:1}
+.fare .card:hover .bo{opacity:1;pointer-events:auto}
+.card .cap{transition:padding .28s cubic-bezier(.2,.8,.2,1)}.fare .card:hover:not(:has(.bo[hidden])) .cap{padding-bottom:66px;padding-right:16px}
+.fare .card:hover .bo svg{animation:zip 3.4s .5s infinite}
+@keyframes zip{0%,26%,100%{translate:0 0}7%{translate:0 -7px}14%{translate:0 0}20%{translate:0 -4px}}
 /* üst menü: soru, dövüş ve şampiyon ekranlarında gizlenir */
 #mb{position:sticky;top:0;z-index:25;height:var(--mb);display:flex;align-items:stretch;gap:6px;padding:0 var(--pad) 0 0;background:#0a0a0c;box-shadow:inset 0 -1px var(--line)}
 html.mbsiz{--mb:0px}html.mbsiz #mb{display:none}
@@ -3029,14 +3036,14 @@ function show(y){
   $("#grid").innerHTML=list.map((f,k)=>`<article class="card${k%5===0||k%5===4?" edge":""}" data-id="${f[3]}"><div class="in">
     <button class="in" data-win aria-label="${esc(f[0])}: kazanan seç"><span class="ph">${esc(f[0])}</span><img alt=""><span class="rib">Birinci</span><span class="score">${pt(f)}</span>
     <div class="cap"><b>${esc(f[0])}</b><span data-tr></span><small>${esc(f[4])}${f[2]?" · "+oy(f[2]):""}</small><div class="song"><div class="eq"><u></u><u></u><u></u></div><span></span></div></div></button>
-    <div class="tools"><button data-play title="Müziği çal" aria-label="Müziği çal">♪</button><button data-ed title="Şarkıyı veya afişi değiştir" aria-label="Şarkıyı veya afişi değiştir">✎</button><a href="${link(f)}" target="_blank" rel="noopener" title="Sayfasını aç" aria-label="Sayfasını aç">↗</a></div><button class="lb" data-lb="${f[3]}">${BM}</button></div></article>`).join("");$$("#grid [data-lb]").forEach(b=>lDug(b,b.dataset.lb));
+    <div class="tools"><button data-play title="Müziği çal" aria-label="Müziği çal">♪</button><button data-ed title="Şarkıyı veya afişi değiştir" aria-label="Şarkıyı veya afişi değiştir">✎</button><a href="${link(f)}" target="_blank" rel="noopener" title="Sayfasını aç" aria-label="Sayfasını aç">↗</a></div><button class="bo" data-bo aria-label="${esc(f[0])}: kısa bilgi"><svg viewBox="0 0 24 24"><path d="M5 15l7-7 7 7"/></svg>Bilgi</button><button class="lb" data-lb="${f[3]}">${BM}</button></div></article>`).join("");$$("#grid [data-lb]").forEach(b=>lDug(b,b.dataset.lb));
   mark();const ids=list.map(f=>f[3]);ids.forEach(d=>paint(d));loadMeta(ids);prefetch(ids);stage(S.win[y]);oyKart();setTimeout(()=>S.year===y&&view==="year"&&bgYuk(bgT(ids[0])),900);
   const n=YEARS[i+1];if(n)setTimeout(()=>S.year===y&&DATA[n]&&(()=>{const L=noms(n).map(f=>f[3]);L.forEach(d=>{if(!GOOD[d]&&(isF(d)||isM(d)||sid(d)||T(d)==="kitap")&&chain(d)[0])new Image().src=chain(d)[0]});loadMeta(L.filter(d=>/yemek|tekno|ses|oyun|wiki|trdizi/.test(T(d))))})(),1500);
 }
 const link=f=>isF(f[3])?`https://www.imdb.com/title/${f[3]}/`:isM(f[3])?`https://myanimelist.net/anime/${f[3].slice(1)}`:sid(f[3])?"https://store.steampowered.com/app/"+sid(f[3]):T(f[3])==="kitap"?"https://www.goodreads.com/search?q="+encodeURIComponent((/^\?/.test(f[5]||"")?f[5].slice(1):f[0])+" "+f[4].split(" · ")[0]):/sarki|album/.test(T(f[3]))?"https://www.youtube.com/results?search_query="+encodeURIComponent(f[0]+" "+f[4].split(" · ")[0]):T(f[3])==="trdizi"?"https://tr.wikipedia.org/w/index.php?search="+encodeURIComponent(f[5]):"https://en.wikipedia.org/w/index.php?search="+encodeURIComponent(/^s:/.test(f[5]||"s:")?f[0]:f[5]);
 function mark(){const w=S.win[S.year];$$("#grid .card").forEach(c=>c.classList.toggle("win",c.dataset.id===w));$("#ttl").textContent=w?FILM[w][0]:C.grp?"Bu turun birincisini seç":"Yılın en iyisini seç";$("#tl .on").classList.toggle("done",!!w)}
 const HOV=matchMedia("(hover:hover)").matches;
-$("#grid").addEventListener("pointerover",e=>{if(e.pointerType!=="mouse"||noHov())return;const c=e.target.closest(".card");if(!c||c.contains(e.relatedTarget))return;hover(c.dataset.id,c);stage(c.dataset.id)});
+$("#grid").addEventListener("pointerover",e=>{if(e.pointerType!=="mouse"||noHov())return;const c=e.target.closest(".card");if(!c||c.contains(e.relatedTarget))return;hover(c.dataset.id,c);stage(c.dataset.id);document.documentElement.classList.add("fare");bgYuk(bgT(c.dataset.id)).then(()=>c.querySelector(".bo").hidden=!bgD(c.dataset.id))});
 $("#grid").addEventListener("pointerout",e=>{if(e.pointerType!=="mouse"||noHov())return;const c=e.target.closest(".card");if(c&&!c.contains(e.relatedTarget)&&!trans){stop();stage(S.win[S.year])}});
 let ptr="mouse";addEventListener("pointerdown",e=>{ptr=e.pointerType||"mouse"},true);
 /* ---------- KART BİLGİSİ ---------- Yapım hakkında bir iki cümle. Metinler bilgi-*.js içinde, biçimi o dosyaların başında yazıyor. */
@@ -3070,7 +3077,7 @@ async function bilgi(id){
   const o=x&&ozet(x,v[0]==="&"?230-ek.length:230);if(!o)return ek?{t:ek}:null;
   return{t:v[0]==="@"&&(o.length>61||!ek)?o:v[0]==="@"?o+" "+ek:(ek+" "+o).trim(),w:bgS(v)}}
 /* Telefonda dokunulan kart öne gelir ve müziği çalar. Boşluğa dokununca müzik susar, kart yerine döner. */
-let fo=null,foR=null,tT=0;addEventListener("pointerdown",e=>{if(e.pointerType!=="mouse")tT=Date.now()},true);
+let fo=null,foR=null,tT=0;addEventListener("pointerdown",e=>{if(e.pointerType!=="mouse"){tT=Date.now();document.documentElement.classList.remove("fare")}},true);
 /* Dokunmanın ardından tarayıcının ürettiği sahte fare hareketi müziği açıp kapatmasın */
 const noHov=()=>!HOV||fo||Date.now()-tT<1200;
 const foDrop=()=>{if(!fo)return;const f=fo;fo=null;f.src.style.visibility="";f.el.remove()};
@@ -3096,12 +3103,13 @@ const focusY=(c,id,b)=>openF(c.querySelector("div.in"),id,async f=>{if(S.win[S.y
 const focusD=(el,k,b)=>{const id=el.dataset.f;openF(el.querySelector(".pw"),id,async()=>{await closeF(true);kill(k)},"Bu kazansın",[where(id),puan(FILM[id])].filter(Boolean).join(" · "),b)};
 $("#grid").onclick=e=>{const c=e.target.closest(".card");if(!c)return;const id=c.dataset.id;
   const lb=e.target.closest("[data-lb]");if(lb)return lDegis(id,lb);
+  if(e.target.closest("[data-bo]"))return trans||focusY(c,id,true);
   if(e.target.closest("[data-ed]"))return edit(id);
   if(e.target.closest("[data-play]"))return ptr!=="mouse"?focusY(c,id):cur===id&&!au.paused?stop():(stage(id),play(id,c));
   if(e.target.closest("[data-win]")){if(ptr!=="mouse")return trans||focusY(c,id);pickY(c,id)}};
 /* Kart hafif yukarı çekilince ya da basılı tutulunca bilgi açılır, bırakınca açık kalır. Kısa dokunuş eskisi gibi seçer. */
 function bilKur(me,id,sec,acik){
-  const C=me.card,p=C.querySelector(".bi p"),ip=C.querySelector(".ip"),ac=v=>{me.bi=v;C.classList.toggle("acik",v);ip.setAttribute("aria-expanded",v);ip.lastChild.textContent=v?"Kapat":"Yukarı çek: bilgi"};
+  const C=me.card,p=C.querySelector(".bi p"),ip=C.querySelector(".ip"),ac=v=>{me.bi=v;C.classList.toggle("acik",v);ip.setAttribute("aria-expanded",v);ip.lastChild.textContent=v?"Kapat":ptr==="mouse"?"Bilgi":"Yukarı çek: bilgi"};
   let y0=null,bitti=false,son=0,hd;ac(false);p.textContent="Bilgi aranıyor…";
   bilgi(id).catch(()=>null).then(r=>{if(fo!==me)return;p.textContent=r?r.t+" ":"Bunun için henüz kısa bilgi yok.";ip.hidden=!r;
     if(r&&r.w){const a=document.createElement("a");a.href="https://tr.wikipedia.org/wiki/"+encodeURIComponent(r.w.replace(/ /g,"_"));a.target="_blank";a.rel="noopener";a.textContent="Vikipedi";p.append(a)}});
@@ -3115,11 +3123,10 @@ function bilKur(me,id,sec,acik){
   C.onclick=e=>{if(e.target.closest("a")||Date.now()-son<350)return;if(me.bi)return ac(false);sec()};
   if(acik)requestAnimationFrame(()=>ac(true));
 }
-/* Bilgisayarda: listedeki karta basılı tutunca ya da onu yukarı çekince aynı kart bilgisi açık gelir, seçim yapılmaz */
+/* Bilgisayarda deathmatch: afişe basılı tutunca ya da onu yukarı çekince aynı kart bilgisi açık gelir, seçim yapılmaz. Yıl listesinde bunun için kartın altında "Bilgi" düğmesi var. */
 function bilTut(e,f){
   if(e.pointerType!=="mouse"||e.button||trans||lock||fo)return;const y=e.clientY,bit=()=>{clearTimeout(t);removeEventListener("pointermove",mv);removeEventListener("pointerup",bit);removeEventListener("pointercancel",bit)},ac=()=>{bit();if(!trans&&!lock&&!fo)f()},mv=x=>{if(y-x.clientY>24)ac()},t=setTimeout(ac,380);
   addEventListener("pointermove",mv);addEventListener("pointerup",bit);addEventListener("pointercancel",bit)}
-$("#grid").addEventListener("pointerdown",e=>{const c=e.target.closest(".card");if(c&&e.target.closest("[data-win]"))bilTut(e,()=>focusY(c,c.dataset.id,true))});
 for(const s of["#grid","#dm"])$(s).addEventListener("dragstart",e=>{if(e.target.tagName==="IMG")e.preventDefault()});
 /* Seçimden sonra: afiş ortaya uçar, perde kayar, sonraki yıl gelir. Tıklayınca hızlı geçer. */
 let trans=false;
