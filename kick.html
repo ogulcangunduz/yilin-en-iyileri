@@ -207,6 +207,15 @@ img.ok{opacity:1!important}
 .sa{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:76px}
 .sa p{font-size:clamp(15px,1.25vw,20px);font-weight:600;color:#e3e3e8;max-width:46em}.sa p b{color:#fff;font-weight:800}
 .sa .btn{flex:none;min-height:56px;padding:0 30px;font-size:18px;border-radius:16px}
+/* bilgisayarda soru ve seçenekler ortadaki sütunda toplanır, ekranın iki ucuna yayılmaz */
+@media(hover:hover) and (min-width:901px) and (min-height:561px){
+ #sS,.sk4,.sa{width:min(100%,clamp(860px,66vw,1360px));margin-inline:auto}
+ #sS{flex:1 1 0;max-width:none;padding-bottom:14px;font-size:clamp(23px,min(2.6vw,5vh),48px)}
+ .sk{min-height:clamp(54px,8.6vh,84px);padding-right:52px;font-size:clamp(16px,1.25vw,23px)}
+ .sk u{width:clamp(50px,3.9vw,72px);font-size:clamp(17px,1.4vw,25px)}
+ .sk svg{width:22px;height:22px;margin-top:-11px}
+ .sa{flex:.7 1 0;align-items:flex-start;padding-top:4px}.sa p{padding-top:10px;font-size:clamp(15px,1.1vw,19px)}.sa .btn{min-height:52px;padding:0 26px;font-size:17px}
+}
 /* yarışma: sonuç */
 #vSon{min-height:calc(100vh - var(--mb));min-height:calc(100dvh - var(--mb));padding:14px var(--pad) 40px}
 .sw{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px;align-items:start;padding-top:14px}
