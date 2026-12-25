@@ -367,13 +367,19 @@ img.ok{opacity:1!important}
  .hud{grid-template-columns:1fr 1fr;gap:10px;padding:12px}.hud>.back{justify-self:start}.rd{font-size:16px;text-align:right;grid-column:2;grid-row:1}.hud>.hp{grid-row:2}.hud>.sp{display:none}
  .dmf{bottom:10px}.dmf .btn{padding:0 13px}
 }
-/* bilgisayarda: fareyle gelinen kartın altında bilgi düğmesi. "fare" sınıfını gerçek fare hareketi koyar, telefonda çıkmaz */
-.bo{position:absolute;left:10px;right:62px;bottom:12px;z-index:3;height:44px;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:12px;background:#fff;color:#0a0a0c;font-weight:800;font-size:15px;opacity:0;pointer-events:none;transition:opacity .2s,background .15s}
-.bo svg{stroke-width:3}.bo:hover{background:var(--acc)}.bo:focus-visible{opacity:1}
-.fare .card:hover .bo{opacity:1;pointer-events:auto}
-.card .cap{transition:padding .28s cubic-bezier(.2,.8,.2,1)}.fare .card:hover:not(:has(.bo[hidden])) .cap{padding-bottom:66px;padding-right:16px}
-.fare .card:hover .bo svg{animation:zip 3.4s .5s infinite}
-@keyframes zip{0%,26%,100%{translate:0 0}7%{translate:0 -7px}14%{translate:0 0}20%{translate:0 -4px}}
+/* bilgisayarda: fareyle gelinen kart büyür, bilgi oku kartın altında, dışında durur. "fare" sınıfını gerçek fare hareketi koyar, telefonda çıkmaz.
+   Boy, ok da sığsın diye iki satırlık alanla sınırlı. Alt sıradaki kart oka yer açmak için biraz yukarı kalkar. */
+.bo{position:absolute;left:50%;bottom:0;z-index:3;width:120px;height:40px;margin-left:-60px;display:grid;place-items:center;color:#fff;opacity:0;pointer-events:none;transition:opacity .2s,color .15s}
+.bo svg{width:34px;height:34px;stroke-width:3;filter:drop-shadow(0 1px 3px #000) drop-shadow(0 0 8px #000)}.bo:hover{color:var(--acc)}.bo:focus-visible{opacity:1}
+@media(hover:hover) and (min-width:901px){
+ .fare .card:hover .in{height:max(100cqh,min(150cqw,200cqh - 34px))}
+ .fare .card:hover .bo{opacity:1;pointer-events:auto;transition-delay:.12s,0s;bottom:auto;top:calc(max(100cqh,min(150cqw,200cqh - 34px))*1.015 - 1px)}
+ .fare .card.edge:hover .bo{top:calc(max(100cqh,min(150cqw,200cqh - 34px)) - 1px)}
+ .card:nth-child(n+6)>.in{transition:height .28s cubic-bezier(.2,.8,.2,1),bottom .28s cubic-bezier(.2,.8,.2,1),transform .28s,box-shadow .28s,filter .28s}
+ .fare .card:nth-child(n+6):hover:not(:has(.bo[hidden]))>.in{bottom:44px}.fare .card:nth-child(n+6):hover .bo{top:auto;bottom:0}
+ .fare .card:hover .bo svg{animation:zip 3.4s .5s infinite}
+}
+@keyframes zip{0%,26%,100%{translate:0 0}7%{translate:0 7px}14%{translate:0 0}20%{translate:0 4px}}
 /* üst menü: soru, dövüş ve şampiyon ekranlarında gizlenir */
 #mb{position:sticky;top:0;z-index:25;height:var(--mb);display:flex;align-items:stretch;gap:6px;padding:0 var(--pad) 0 0;background:#0a0a0c;box-shadow:inset 0 -1px var(--line)}
 html.mbsiz{--mb:0px}html.mbsiz #mb{display:none}
@@ -3045,7 +3051,7 @@ function show(y){
   $("#grid").innerHTML=list.map((f,k)=>`<article class="card${k%5===0||k%5===4?" edge":""}" data-id="${f[3]}"><div class="in">
     <button class="in" data-win aria-label="${esc(f[0])}: kazanan seç"><span class="ph">${esc(f[0])}</span><img alt=""><span class="rib">Birinci</span><span class="score">${pt(f)}</span>
     <div class="cap"><b>${esc(f[0])}</b><span data-tr></span><small>${esc(f[4])}${f[2]?" · "+oy(f[2]):""}</small><div class="song"><div class="eq"><u></u><u></u><u></u></div><span></span></div></div></button>
-    <div class="tools"><button data-play title="Müziği çal" aria-label="Müziği çal">♪</button><button data-ed title="Şarkıyı veya afişi değiştir" aria-label="Şarkıyı veya afişi değiştir">✎</button><a href="${link(f)}" target="_blank" rel="noopener" title="Sayfasını aç" aria-label="Sayfasını aç">↗</a></div><button class="bo" data-bo aria-label="${esc(f[0])}: kısa bilgi"><svg viewBox="0 0 24 24"><path d="M5 15l7-7 7 7"/></svg>Bilgi</button><button class="lb" data-lb="${f[3]}">${BM}</button></div></article>`).join("");$$("#grid [data-lb]").forEach(b=>lDug(b,b.dataset.lb));
+    <div class="tools"><button data-play title="Müziği çal" aria-label="Müziği çal">♪</button><button data-ed title="Şarkıyı veya afişi değiştir" aria-label="Şarkıyı veya afişi değiştir">✎</button><a href="${link(f)}" target="_blank" rel="noopener" title="Sayfasını aç" aria-label="Sayfasını aç">↗</a></div><button class="lb" data-lb="${f[3]}">${BM}</button></div><button class="bo" data-bo title="Kısa bilgi" aria-label="${esc(f[0])}: kısa bilgi"><svg viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg></button></article>`).join("");$$("#grid [data-lb]").forEach(b=>lDug(b,b.dataset.lb));
   mark();const ids=list.map(f=>f[3]);ids.forEach(d=>paint(d));loadMeta(ids);prefetch(ids);stage(S.win[y]);oyKart();setTimeout(()=>S.year===y&&view==="year"&&bgYuk(bgT(ids[0])),900);
   const n=YEARS[i+1];if(n)setTimeout(()=>S.year===y&&DATA[n]&&(()=>{const L=noms(n).map(f=>f[3]);L.forEach(d=>{if(!GOOD[d]&&(isF(d)||isM(d)||sid(d)||T(d)==="kitap")&&chain(d)[0])new Image().src=chain(d)[0]});loadMeta(L.filter(d=>/yemek|tekno|ses|oyun|wiki|trdizi/.test(T(d))))})(),1500);
 }
