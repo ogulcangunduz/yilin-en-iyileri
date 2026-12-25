@@ -2939,7 +2939,7 @@ spor:[[
 ["Teniste sayılar neden 15, 30, 40 diye gider?","Eski saat kadranından geldiği sanılır","Kort 40 metre olduğu için","Bir kral istediği için","Top sayısı yüzünden","45'in söylemesi uzun diye 40'a kısaldığı anlatılır.","Clocks|Coldplay|3098841"],
 ["Teniste kendi servis attığın oyunu kaybetmene ne denir?","Servis kırılması (break)","Ace","Let","Volley","Rakibin değemediği servise \"ace\" denir.","Another Brick in the Wall|Pink Floyd|116914090"],
 ["Novak Djokovic hangi ülkedendir?","Sırbistan","Hırvatistan","Slovenya","Karadağ","Çocukken bombardıman sırasında boş bir havuzda çalışmıştı.","Ederlezi|Goran Bregovic|2425674"],
-["Golfte sahayı par sayısından bir vuruş eksik bitirmeye ne denir?","Birdie","Bogey","Eagle","Albatros","İki eksik \"eagle\", üç eksik \"albatros\"tur.","Three Little Birds|Bob Marley|530300641"],
+["Golfte bir deliği par sayısından bir vuruş eksik bitirmeye ne denir?","Birdie","Bogey","Eagle","Albatros","İki eksik \"eagle\", üç eksik \"albatros\"tur.","Three Little Birds|Bob Marley|530300641"],
 ["Buz hokeyinde oynanan sert diske ne denir?","Pak (puck)","Top","Disk","Taş","Daha az zıplasın diye maçtan önce dondurulur.","The Hockey Song|Stompin' Tom Connors|376207471"],
 ["Cirit oyunu ne üzerinde oynanır?","At","Bisiklet","Buz","Kum","Geleneksel Türk oyununda değnek fırlatılır.","Cavalleria Rusticana Intermezzo|Pietro Mascagni|56953831"],
 ["Kabaddi'de oyuncu rakip sahada durmadan ne yapar?","\"Kabaddi\" der","Şarkı söyler","Zıplar","El çırpar","Nefes almadığını göstermek içindir, oyun Hindistan'da çok sevilir.","Mundian To Bach Ke|Panjabi MC|2139840647"],
