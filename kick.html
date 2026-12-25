@@ -379,7 +379,7 @@ img.ok{opacity:1!important}
  .fare .card:nth-child(n+6):hover:not(:has(.bo[hidden]))>.in{bottom:44px}.fare .card:nth-child(n+6):hover .bo{top:auto;bottom:0}
  .fare .card:hover .bo svg{animation:zip 3.4s .5s infinite}
 }
-@keyframes zip{0%,26%,100%{translate:0 0}7%{translate:0 7px}14%{translate:0 0}20%{translate:0 4px}}
+@keyframes zip{0%,26%,100%{translate:0 0}7%{translate:0 -7px}14%{translate:0 0}20%{translate:0 -4px}}
 /* üst menü: soru, dövüş ve şampiyon ekranlarında gizlenir */
 #mb{position:sticky;top:0;z-index:25;height:var(--mb);display:flex;align-items:stretch;gap:6px;padding:0 var(--pad) 0 0;background:#0a0a0c;box-shadow:inset 0 -1px var(--line)}
 html.mbsiz{--mb:0px}html.mbsiz #mb{display:none}
@@ -3082,7 +3082,7 @@ function show(y){
   $("#grid").innerHTML=list.map((f,k)=>`<article class="card${k%5===0||k%5===4?" edge":""}" data-id="${f[3]}"><div class="in">
     <button class="in" data-win aria-label="${esc(f[0])}: kazanan seç"><span class="ph">${esc(f[0])}</span><img alt=""><span class="rib">Birinci</span><span class="score">${pt(f)}</span>
     <div class="cap"><b>${esc(f[0])}</b><span data-tr></span><small>${esc(f[4])}${f[2]?" · "+oy(f[2]):""}</small><div class="song"><div class="eq"><u></u><u></u><u></u></div><span></span></div></div></button>
-    <div class="tools"><button data-play title="Müziği çal" aria-label="Müziği çal">♪</button><button data-ed title="Şarkıyı veya afişi değiştir" aria-label="Şarkıyı veya afişi değiştir">✎</button><a href="${link(f)}" target="_blank" rel="noopener" title="Sayfasını aç" aria-label="Sayfasını aç">↗</a></div><button class="lb" data-lb="${f[3]}">${BM}</button></div><button class="bo" data-bo title="Kısa bilgi" aria-label="${esc(f[0])}: kısa bilgi"><svg viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg></button></article>`).join("");$$("#grid [data-lb]").forEach(b=>lDug(b,b.dataset.lb));
+    <div class="tools"><button data-play title="Müziği çal" aria-label="Müziği çal">♪</button><button data-ed title="Şarkıyı veya afişi değiştir" aria-label="Şarkıyı veya afişi değiştir">✎</button><a href="${link(f)}" target="_blank" rel="noopener" title="Sayfasını aç" aria-label="Sayfasını aç">↗</a></div><button class="lb" data-lb="${f[3]}">${BM}</button></div><button class="bo" data-bo title="Kısa bilgi" aria-label="${esc(f[0])}: kısa bilgi"><svg viewBox="0 0 24 24"><path d="M5 15l7-7 7 7"/></svg></button></article>`).join("");$$("#grid [data-lb]").forEach(b=>lDug(b,b.dataset.lb));
   mark();const ids=list.map(f=>f[3]);ids.forEach(d=>paint(d));loadMeta(ids);prefetch(ids);stage(S.win[y]);oyKart();setTimeout(()=>S.year===y&&view==="year"&&bgYuk(bgT(ids[0])),900);
   const n=YEARS[i+1];if(n)setTimeout(()=>S.year===y&&DATA[n]&&(()=>{const L=noms(n).map(f=>f[3]);L.forEach(d=>{if(!GOOD[d]&&(isF(d)||isM(d)||sid(d)||T(d)==="kitap")&&chain(d)[0])new Image().src=chain(d)[0]});loadMeta(L.filter(d=>/yemek|tekno|ses|oyun|wiki|trdizi/.test(T(d))))})(),1500);
 }
