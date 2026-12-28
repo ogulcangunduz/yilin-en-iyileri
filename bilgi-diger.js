@@ -1768,7 +1768,7 @@
 "zolay2021messibarcelonadanayrildi":"@Lionel Messi~",
 "zolay2021jameswebbfirlatildi":"@James Webb Uzay Teleskobu~",
 "zolay2021ingenuitymarstauctu":"@Ingenuity~",
-"zolay2021batikaradenizselleri":"@2021 Avrupa selleri~",
+"zolay2021batikaradenizselleri":"@Bozkurt, Kastamonu~",
 "zolay2021squidgamecilginligi":"@Squid Game~",
 "zolay2022rusyaukraynasavasi":"@Rusya'nın Ukrayna'yı işgali~",
 "zolay2022kraliceelizabetholdu":"@II. Elizabeth'in ölümü ve devlet cenaze töreni~",
