@@ -3109,8 +3109,8 @@ function openF(src,id,pick,txt,info,acik){
 }
 async function closeF(keep){
   const f=fo;if(!f||f.shut)return;f.shut=true;if(!keep){stop();if(view==="year")stage(S.win[S.year])}
-  const o={duration:300,easing:"cubic-bezier(.4,0,.2,1)",fill:"forwards"},from=getComputedStyle(f.card).transform;f.card.getAnimations().forEach(a=>a.cancel());f.el.style.pointerEvents="none";
-  f.card.animate([{transform:from},{transform:foFrom(f,f.src.getBoundingClientRect())}],o);f.el.querySelector(".dim").animate([{opacity:1},{opacity:0}],o);f.el.querySelector(".fb").animate([{opacity:1},{opacity:0}],{duration:120,fill:"forwards"});
+  const o={duration:300,easing:"cubic-bezier(.4,0,.2,1)",fill:"forwards"},from=getComputedStyle(f.card).transform,D=f.el.querySelector(".dim"),B=f.el.querySelector(".fb"),dO=D.style.opacity||1,bO=B.style.opacity||1;f.card.getAnimations().forEach(a=>a.cancel());f.card.style.transform="";f.el.style.pointerEvents="none";
+  f.card.animate([{transform:from},{transform:foFrom(f,f.src.getBoundingClientRect())}],o);D.animate([{opacity:dO},{opacity:0}],o);B.animate([{opacity:bO},{opacity:0}],{duration:120,fill:"forwards"});
   await wait(300);if(fo===f)foDrop();
 }
 const pickY=(c,id)=>{const off=S.win[S.year]===id;if(off)delete S.win[S.year];else S.win[S.year]=id;save();oyKaydet(K,S.year,off?"":id);mark();if(!off)advance(id,c);else oyKart();return off};
@@ -3122,18 +3122,23 @@ $("#grid").onclick=e=>{const c=e.target.closest(".card");if(!c)return;const id=c
   if(e.target.closest("[data-ed]"))return edit(id);
   if(e.target.closest("[data-play]"))return ptr!=="mouse"?focusY(c,id):cur===id&&!au.paused?stop():(stage(id),play(id,c));
   if(e.target.closest("[data-win]")){if(ptr!=="mouse")return trans||focusY(c,id);pickY(c,id)}};
-/* Kart hafif yukarı çekilince ya da basılı tutulunca bilgi açılır, bırakınca açık kalır. Kısa dokunuş eskisi gibi seçer. */
+/* Kart hafif yukarı çekilince ya da basılı tutulunca bilgi açılır, bırakınca açık kalır. Kısa dokunuş eskisi gibi seçer.
+   Telefonda bilgi kapalıyken aşağı kaydırınca kart parmağı izleyip küçülür: yeterince çekilirse listedeki yerine döner, azsa geri açılır. */
 function bilKur(me,id,sec,acik){
   const C=me.card,p=C.querySelector(".bi p"),ip=C.querySelector(".ip"),ac=v=>{me.bi=v;C.classList.toggle("acik",v);ip.setAttribute("aria-expanded",v);ip.lastChild.textContent=v?"Kapat":ptr==="mouse"?"Bilgi":"Yukarı çek: bilgi"};
-  let y0=null,bitti=false,son=0,hd;ac(false);p.textContent="Bilgi aranıyor…";
+  const dim=me.el.querySelector(".dim"),fb=me.el.querySelector(".fb");let y0=null,x0=0,sur=false,y1=0,t0=0,bitti=false,son=0,hd;ac(false);p.textContent="Bilgi aranıyor…";
   bilgi(id).catch(()=>null).then(r=>{if(fo!==me)return;p.textContent=r?r.t+" ":"Bunun için henüz kısa bilgi yok.";ip.hidden=!r;
     if(r&&r.w){const a=document.createElement("a");a.href="https://tr.wikipedia.org/wiki/"+encodeURIComponent(r.w.replace(/ /g,"_"));a.target="_blank";a.rel="noopener";a.textContent="Vikipedi";p.append(a)}});
-  const bir=()=>{clearTimeout(hd);C.classList.remove("tut");C.style.translate="";y0=null};
-  C.onpointerdown=e=>{if(e.button||me.shut||e.target.closest(".ip,a"))return;y0=e.clientY;bitti=false;try{C.setPointerCapture(e.pointerId)}catch(x){}clearTimeout(hd);hd=setTimeout(()=>{if(y0!==null&&!me.bi){bitti=true;ac(true)}},380)};
-  C.onpointermove=e=>{if(y0===null)return;const d=e.clientY-y0;if(Math.abs(d)>6)C.classList.add("tut");
+  const bir=()=>{clearTimeout(hd);C.classList.remove("tut");C.style.translate="";y0=null;if(!sur)return;sur=false;if(me.shut)return;
+    const o={duration:260,easing:"cubic-bezier(.2,.9,.25,1)"};C.animate([{transform:C.style.transform},{transform:"none"}],o);C.style.transform="";for(const x of[dim,fb]){x.animate([{opacity:x.style.opacity},{opacity:1}],o);x.style.opacity=""}};
+  C.onpointerdown=e=>{if(e.button||me.shut||e.target.closest(".ip,a"))return;y0=y1=e.clientY;x0=e.clientX;t0=e.timeStamp;bitti=sur=false;try{C.setPointerCapture(e.pointerId)}catch(x){}clearTimeout(hd);hd=setTimeout(()=>{if(y0!==null&&!me.bi){bitti=true;ac(true)}},380)};
+  C.onpointermove=e=>{if(y0===null||me.shut)return;const d=e.clientY-y0,dx=e.clientX-x0;
+    if(!sur&&!bitti&&!me.bi&&e.pointerType!=="mouse"&&d>12&&d>Math.abs(dx)){sur=true;clearTimeout(hd);C.getAnimations().forEach(a=>a.finish());C.style.translate=""}
+    if(sur){const m=Math.max(0,d-12),k=Math.min(1,m/(innerHeight*.5));y1=Math.max(y1,e.clientY);C.style.transform=`translate(${dx*.8}px,${m}px) scale(${1-k*.5})`;dim.style.opacity=1-k*.8;fb.style.opacity=Math.max(0,1-k*4);return}
+    if(Math.abs(d)>6)C.classList.add("tut");
     C.style.translate=`0 ${Math.max(-54,Math.min(me.bi?54:0,d*.6))-(me.bi&&innerHeight>560?10:0)}px`;
     if(!bitti&&(d<-30&&!me.bi||d>30&&me.bi)){bitti=true;clearTimeout(hd);ac(!me.bi)}else if(Math.abs(d)>12&&!bitti)son=Date.now()};
-  C.onpointerup=()=>{if(bitti)son=Date.now();bir()};C.onpointercancel=bir;C.oncontextmenu=e=>{if(!e.target.closest("a"))e.preventDefault()};C.ondragstart=e=>e.preventDefault();
+  C.onpointerup=e=>{if(bitti||sur)son=Date.now();if(sur){const d=e.clientY-y0;if(y1-e.clientY<24&&(d>innerHeight*.14||d>36&&d/(e.timeStamp-t0)>.3))closeF()}bir()};C.onpointercancel=bir;C.oncontextmenu=e=>{if(!e.target.closest("a"))e.preventDefault()};C.ondragstart=e=>e.preventDefault();
   ip.onclick=e=>{e.stopPropagation();ac(!me.bi)};
   C.onclick=e=>{if(e.target.closest("a")||Date.now()-son<350)return;if(me.bi)return ac(false);sec()};
   if(acik)requestAnimationFrame(()=>ac(true));
