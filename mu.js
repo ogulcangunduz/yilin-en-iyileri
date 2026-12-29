@@ -40,7 +40,7 @@ function muAc(i,elle){
 /* Kaç adayla başlanacağını soran pencere */
 function muSor(k){
   const h=muHavuz(k).length,B=MUB.filter(n=>n<=h),y=muYari(k);$("#uT").textContent=CATS[k].ad;
-  $("#uB").innerHTML=B.map(n=>`<button class="mb${n===(B.includes(muN)?muN:B[B.length-1]>32?32:B[B.length-1])?" on":""}" data-n="${n}"><b>${n}</b><span>${n-1} seçim</span></button>`).join("");
+  $("#uB").innerHTML=B.map(n=>`<button class="mb${n===(B.includes(muN)?muN:B[B.length-1]>32?32:B[B.length-1])?" on":""}" data-n="${n}"><b>${n}</b></button>`).join("");
   $("#uB").style.setProperty("--n",B.length);const d=$("#uD");d.hidden=!y;if(y)d.textContent=`Devam et: ${y.n-y.log.length} aday kaldı`;
   $("#uB").onclick=e=>{const b=e.target.closest("[data-n]");if(!b||trans)return;muN=+b.dataset.n;$("#mMu").classList.remove("show");muBasla(k,muN)};
   d.onclick=()=>{if(trans)return;$("#mMu").classList.remove("show");muBasla(k,0,true)};
